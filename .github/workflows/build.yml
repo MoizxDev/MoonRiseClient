@@ -1,0 +1,22 @@
+name: Build Moon Rise Client
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: jdx/mise-action@v3
+      - run: cp packages/app-lib/.env.prod packages/app-lib/.env
+        shell: bash
+      - run: mise exec -- pnpm install --frozen-lockfile
+      - run: mise exec -- pnpm --filter @modrinth/app tauri build --bundles nsis
+      - uses: actions/upload-artifact@v4
+        with:
+          name: MoonRiseClient-Windows
+          path: target/release/bundle/nsis/*.exe
+          if-no-files-found: error
