@@ -81,7 +81,7 @@
     "defaultMessage": "{interval, select, fiveDays {5 днів} monthly {місяць} quarterly {3 місяці} yearly {рік} other {{interval}}}"
   },
   "billing.resubscribe-modal.plan-item": {
-    "defaultMessage": "Modrinth Hosting ({plan})"
+    "defaultMessage": "Hosting ({plan})"
   },
   "billing.resubscribe-modal.plan.custom": {
     "defaultMessage": "Власний"
@@ -108,7 +108,7 @@
     "defaultMessage": "Податок"
   },
   "billing.resubscribe-modal.title": {
-    "defaultMessage": "Відновити передплату на Modrinth Hosting"
+    "defaultMessage": "Відновити передплату на Hosting"
   },
   "browse.advanced-filters.apply-saved-preferences": {
     "defaultMessage": "Застосувати збережені налаштування"
@@ -126,7 +126,7 @@
     "defaultMessage": "Не знайдено результатів за вашим запитом!"
   },
   "browse.offline": {
-    "defaultMessage": "Ви не в мережі. Підʼєднайтеся до інтернету, щоб дослідити Modrinth!"
+    "defaultMessage": "Ви не в мережі. Підʼєднайтеся до інтернету, щоб дослідити the mod library!"
   },
   "browse.search.placeholder": {
     "defaultMessage": "Шукати {projectType}…"
@@ -267,7 +267,7 @@
     "defaultMessage": "Відкрити в теці"
   },
   "button.open-in-modrinth": {
-    "defaultMessage": "Відкрити в Modrinth"
+    "defaultMessage": "Відкрити в the mod library"
   },
   "button.play": {
     "defaultMessage": "Грати"
@@ -1344,7 +1344,7 @@
     "defaultMessage": "посилання-на-роботу"
   },
   "external-files.permissions-card.editor.modrinth-link-to-work": {
-    "defaultMessage": "Схоже, що це посилання від Modrinth. Якщо цей уміст доступний на Modrinth, ваш пакет, імовірно, експортовано неправильно. Якщо ви завантажили його з іншого сайту, спробуйте завантажити версію Modrinth: інколи вони не є ідентичними файлами."
+    "defaultMessage": "Схоже, що це посилання від Modrinth. Якщо цей уміст доступний на the mod library, ваш пакет, імовірно, експортовано неправильно. Якщо ви завантажили його з іншого сайту, спробуйте завантажити версію the mod library: інколи вони не є ідентичними файлами."
   },
   "external-files.permissions-card.editor.notes-label": {
     "defaultMessage": "Нотатки"
@@ -1368,7 +1368,7 @@
     "defaultMessage": "Якщо ми виявимо, що ви відправили несправжні чи змінені зображення, то ваш проєкт та обліковий запис можуть стати заблокованими."
   },
   "external-files.permissions-card.editor.proof-warning.title": {
-    "defaultMessage": "Персонал Modrinth може перевіряти відправлені докази"
+    "defaultMessage": "Персонал the mod library може перевіряти відправлені докази"
   },
   "external-files.permissions-card.editor.save": {
     "defaultMessage": "Зберегти атрибуцію"
@@ -1461,7 +1461,7 @@
     "defaultMessage": "Автоматично додано атрибуцію"
   },
   "external-files.permissions-card.reason.globally-allowed.description": {
-    "defaultMessage": "Ми вже бачили цей файл і підготували для вас атрибуцію. Якщо щось не так, зверніться до підтримки Modrinth через довідковий центр"
+    "defaultMessage": "Ми вже бачили цей файл і підготували для вас атрибуцію. Якщо щось не так, зверніться до підтримки the mod library через довідковий центр"
   },
   "external-files.permissions-card.reason.license": {
     "defaultMessage": "Ліцензія"
@@ -2730,7 +2730,7 @@
     "defaultMessage": "Динаміт"
   },
   "instance.icon-editor.symbol.wrenth-rinth": {
-    "defaultMessage": "Гайковий ключ Modrinth"
+    "defaultMessage": "Гайковий ключ the mod library"
   },
   "instance.icon-editor.symbol.zombie": {
     "defaultMessage": "Зомбі"
@@ -3510,16 +3510,16 @@
     "defaultMessage": "Зберігання файлів оновленими, попри зміни сервера"
   },
   "modal.open-in-app.get-app": {
-    "defaultMessage": "Отримати Moon Rise Client"
+    "defaultMessage": "Отримати MoonRise Client"
   },
   "modal.open-in-app.opening-automatically": {
-    "defaultMessage": "Moon Rise Client відкриється автоматично…"
+    "defaultMessage": "MoonRise Client відкриється автоматично…"
   },
   "modal.open-in-app.title": {
-    "defaultMessage": "Відкриття Moon Rise Client"
+    "defaultMessage": "Відкриття MoonRise Client"
   },
   "modal.open-in-app.why-use": {
-    "defaultMessage": "Навіщо використовувати Moon Rise Client"
+    "defaultMessage": "Навіщо використовувати MoonRise Client"
   },
   "modal.tabbed.collapse": {
     "defaultMessage": "Згорнути"
@@ -3603,7 +3603,7 @@
     "defaultMessage": "Модератор"
   },
   "omorphia.component.badge.label.modrinth-team": {
-    "defaultMessage": "Команда Modrinth"
+    "defaultMessage": "Команда the mod library"
   },
   "omorphia.component.badge.label.pending": {
     "defaultMessage": "На розгляді"
@@ -3729,7 +3729,7 @@
     "defaultMessage": "Користувач Modrinth."
   },
   "profile.block-user.admonition-body": {
-    "defaultMessage": "{username} не зможе надсилати вам запити в друзі, запрошувати до спільних збірок чи на сервери Modrinth Hosting."
+    "defaultMessage": "{username} не зможе надсилати вам запити в друзі, запрошувати до спільних збірок чи на сервери the mod library Hosting."
   },
   "profile.block-user.admonition-title": {
     "defaultMessage": "Справді бажаєте заблокувати цього користувача?"
@@ -3804,7 +3804,7 @@
     "defaultMessage": "{count, plural, one {# проєкт} few {# проєкти} many {# проєктів} other {# проєкту}}"
   },
   "profile.details.error.github-popup-blocked": {
-    "defaultMessage": "Дозвольте спливні вікна для Modrinth, тоді спробуйте ще раз."
+    "defaultMessage": "Дозвольте спливні вікна для the mod library, тоді спробуйте ще раз."
   },
   "profile.details.error.github-profile-message": {
     "defaultMessage": "Не вдалося отримати профіль GitHub. Спробуйте ще раз."
@@ -3915,7 +3915,7 @@
     "defaultMessage": "Обмежено"
   },
   "profile.official-account": {
-    "defaultMessage": "Офіційний обліковий запис Modrinth"
+    "defaultMessage": "Офіційний обліковий запис the mod library"
   },
   "profile.official-account.bio": {
     "defaultMessage": "Офіційний обліковий запис Modrinth. Звернутися до підтримки можна за <support-link></support-link> або через електронну пошту за <email></email>"
@@ -4413,7 +4413,7 @@
     "defaultMessage": "{count} {countPlural, plural, one {нещодавно грав} few {нещодавно грали} many {нещодавно грали} other {нещодавно грали}}"
   },
   "project.recent-plays.tooltip": {
-    "defaultMessage": "{count} {countPlural, plural, one {нещодавно грав} other {нещодавно грали}} з Modrinth за останні 2 тижні"
+    "defaultMessage": "{count} {countPlural, plural, one {нещодавно грав} other {нещодавно грали}} з the mod library за останні 2 тижні"
   },
   "project.server.customModpackTooltip": {
     "defaultMessage": "Цей проєкт використовує власну збірку"
@@ -4758,7 +4758,7 @@
     "defaultMessage": "Ваш проєкт має кілька середовищ"
   },
   "project.settings.environment.notice.review-options.description": {
-    "defaultMessage": "Нещодавно ми оновили систему середовищ у Modrinth і вам тепер доступні нові налаштування. Переконайтесь, що вибрано правильні налаштування й натисніть «Підтвердити» коли закінчите!"
+    "defaultMessage": "Нещодавно ми оновили систему середовищ у the mod library і вам тепер доступні нові налаштування. Переконайтесь, що вибрано правильні налаштування й натисніть «Підтвердити» коли закінчите!"
   },
   "project.settings.environment.notice.review-options.title": {
     "defaultMessage": "Перегляньте налаштування нижче"
@@ -5130,13 +5130,13 @@
     "defaultMessage": "Завантажувач"
   },
   "search.photosensitivity-warning-modal.body.1": {
-    "defaultMessage": "Ми не можемо гарантувати, що весь вміст на Modrinth позначено належним чином."
+    "defaultMessage": "Ми не можемо гарантувати, що весь вміст на the mod library позначено належним чином."
   },
   "search.photosensitivity-warning-modal.body.2": {
     "defaultMessage": "Інформація щодо наявности спалахів світла встановлюється самими авторами. Ці проєкти не проходили жодних перевірок безпеки."
   },
   "search.photosensitivity-warning-modal.body.3": {
-    "defaultMessage": "Використання будь-якого вмісту з Modrinth здійснюється на ваш власний ризик. Бережіть себе! 💚"
+    "defaultMessage": "Використання будь-якого вмісту з the mod library здійснюється на ваш власний ризик. Бережіть себе! 💚"
   },
   "search.photosensitivity-warning-modal.dont-show-again": {
     "defaultMessage": "Більше не показувати"
@@ -5172,7 +5172,7 @@
     "defaultMessage": "Це видалить спільний примірник та його запрошення. Гравці більше не отримуватимуть оновлення спільного вмісту. Ваш сервер і його вміст залишаться доступними."
   },
   "server.settings.sharing.unpublish-description": {
-    "defaultMessage": "Видалить спільний примірник цього сервера з Modrinth та припинить відправляти оновлення гравцям. Ваш сервер та його вміст не будуть змінені."
+    "defaultMessage": "Видалить спільний примірник цього сервера з the mod library та припинить відправляти оновлення гравцям. Ваш сервер та його вміст не будуть змінені."
   },
   "servers.access-page.activity-log-filter.action-group.backups": {
     "defaultMessage": "Резервні копії"
@@ -6165,7 +6165,7 @@
     "defaultMessage": "Триває оновлення вмісту сервера"
   },
   "servers.curseforge-files-review.body": {
-    "defaultMessage": "{count, plural, one {# файл у цій збірці не опублікований} few {# файли в цій збірці не опубліковані} many {# файлів у цій збірці не опубліковані} other {# файлу в цій збірці не опубліковані}} на Modrinth, або ми не можемо визначити, чи встановлювати {count, plural, one {його} other {їх}} для сервера, гравців, чи обох. Перегляньте {count, plural, one {його} other {їх}} та доповніть колонку <bold>Увімкнено для</bold>."
+    "defaultMessage": "{count, plural, one {# файл у цій збірці не опублікований} few {# файли в цій збірці не опубліковані} many {# файлів у цій збірці не опубліковані} other {# файлу в цій збірці не опубліковані}} на the mod library, або ми не можемо визначити, чи встановлювати {count, plural, one {його} other {їх}} для сервера, гравців, чи обох. Перегляньте {count, plural, one {його} other {їх}} та доповніть колонку <bold>Увімкнено для</bold>."
   },
   "servers.curseforge-files-review.header": {
     "defaultMessage": "Перегляньте файли збірки"
@@ -6249,13 +6249,13 @@
     "defaultMessage": "Не використовуйте їхнє ім’я користувача Minecraft."
   },
   "servers.grant-access-modal.target.label": {
-    "defaultMessage": "Ім’я користувача Modrinth"
+    "defaultMessage": "Ім’я користувача the mod library"
   },
   "servers.grant-access-modal.target.no-suggestions": {
     "defaultMessage": "За вашим запитом користувачів не знайдено."
   },
   "servers.grant-access-modal.target.placeholder": {
-    "defaultMessage": "Уведіть ім’я користувача Modrinth"
+    "defaultMessage": "Уведіть ім’я користувача the mod library"
   },
   "servers.grant-access-modal.target.searching": {
     "defaultMessage": "Пошук…"
@@ -6375,13 +6375,13 @@
     "defaultMessage": "Детальніше"
   },
   "servers.list-empty.modrinth-hosting-label": {
-    "defaultMessage": "Modrinth Hosting"
+    "defaultMessage": "Hosting"
   },
   "servers.list-empty.new-server-button": {
     "defaultMessage": "Новий сервер"
   },
   "servers.list-empty.no-servers-description": {
-    "defaultMessage": "Установлюйте моди, запрошуйте друзів і грайте разом із Moon Rise Client."
+    "defaultMessage": "Установлюйте моди, запрошуйте друзів і грайте разом із MoonRise Client."
   },
   "servers.list-empty.one-click-mod-installs-description": {
     "defaultMessage": "Виберіть свої улюблені моди, а ми подбаємо про решту."
@@ -6390,13 +6390,13 @@
     "defaultMessage": "Установлення в одне натискання"
   },
   "servers.list-empty.play-with-friends-description": {
-    "defaultMessage": "Запросіть друзів пограти на вашому сервері в один клац з Moon Rise Client."
+    "defaultMessage": "Запросіть друзів пограти на вашому сервері в один клац з MoonRise Client."
   },
   "servers.list-empty.play-with-friends-title": {
     "defaultMessage": "Грайте з друзями"
   },
   "servers.list-empty.sign-in-button": {
-    "defaultMessage": "Увійти до Modrinth"
+    "defaultMessage": "Увійти до the mod library"
   },
   "servers.list-empty.simple-setup-description": {
     "defaultMessage": "Налаштуйте свій сервер так само, як світ для гри наодинці."
@@ -6516,7 +6516,7 @@
     "defaultMessage": "Вивантаження триває"
   },
   "servers.manage.contact-support-button": {
-    "defaultMessage": "Звернутися до підтримки Modrinth"
+    "defaultMessage": "Звернутися до підтримки the mod library"
   },
   "servers.manage.error.alert-notice": {
     "defaultMessage": "Наші системи автоматично сповіщають нашу команду про проблему. Ми вже працюємо над тим, щоб повернути їх у мережу."
@@ -6528,7 +6528,7 @@
     "defaultMessage": "Подробиці помилки:"
   },
   "servers.manage.error.queue-notice": {
-    "defaultMessage": "Якщо ви недавно придбали сервер Modrinth Hosting, то він у черзі та з’явиться тут, щойно буде готовий. <warning>Не намагайтеся придбати новий сервер.</warning>"
+    "defaultMessage": "Якщо ви недавно придбали сервер Hosting, то він у черзі та з’явиться тут, щойно буде готовий. <warning>Не намагайтеся придбати новий сервер.</warning>"
   },
   "servers.manage.error.support-notice": {
     "defaultMessage": "Якщо вам потрібна персональна підтримка щодо стану вашого сервера, зверніться до підтримки Modrinth."
@@ -6579,7 +6579,7 @@
     "defaultMessage": "Перезавантажити"
   },
   "servers.manage.resubscribe-error.text": {
-    "defaultMessage": "Під час поновлення передплати на сервер Modrinth сталася помилка."
+    "defaultMessage": "Під час поновлення передплати на сервер the mod library сталася помилка."
   },
   "servers.manage.resubscribe-error.title": {
     "defaultMessage": "Помилка поновлення передплати"
@@ -6600,7 +6600,7 @@
     "defaultMessage": "Пошук {count} {count, plural, one {сервера} few {серверів} many {серверів} other {серверів}}…"
   },
   "servers.manage.servers-title": {
-    "defaultMessage": "Modrinth Hosting"
+    "defaultMessage": "Hosting"
   },
   "servers.manage.shared-servers-title": {
     "defaultMessage": "Спільні сервери"
@@ -6639,10 +6639,10 @@
     "defaultMessage": "Пробна версія вашого сервера Medal закінчилася, а роботу сервера призупинено. Покращте, щоб продовжувати використовувати свій сервер."
   },
   "servers.medal-listing.notice.suspended": {
-    "defaultMessage": "Ваш сервер призупинено. Оновіть свою платіжну інформацію або зверніться до підтримки Modrinth, щоб дізнатися більше."
+    "defaultMessage": "Ваш сервер призупинено. Оновіть свою платіжну інформацію або зверніться до підтримки the mod library, щоб дізнатися більше."
   },
   "servers.medal-listing.notice.suspended-with-reason": {
-    "defaultMessage": "Ваш сервер призупинено: {reason}. Оновіть свою платіжну інформацію або зверніться до підтримки Modrinth, щоб дізнатися більше."
+    "defaultMessage": "Ваш сервер призупинено: {reason}. Оновіть свою платіжну інформацію або зверніться до підтримки the mod library, щоб дізнатися більше."
   },
   "servers.medal-listing.notice.upgrading": {
     "defaultMessage": "Апаратне забезпечення вашого сервера в цю мить поліпшують і незабаром відновлять."
@@ -6756,7 +6756,7 @@
     "defaultMessage": "Скопіювати адресу сервера"
   },
   "servers.play.card.app.description": {
-    "defaultMessage": "Найпростіше грати з Moon Rise Client, який автоматично встановлює весь необхідний уміст для вас і всіх гравців на вашому сервері."
+    "defaultMessage": "Найпростіше грати з MoonRise Client, який автоматично встановлює весь необхідний уміст для вас і всіх гравців на вашому сервері."
   },
   "servers.play.card.app.invite-button": {
     "defaultMessage": "Запросити гравців"
@@ -6765,7 +6765,7 @@
     "defaultMessage": "Запустити сервер"
   },
   "servers.play.card.app.title": {
-    "defaultMessage": "Грати через Moon Rise Client"
+    "defaultMessage": "Грати через MoonRise Client"
   },
   "servers.play.card.launcher.description": {
     "defaultMessage": "Установіть обовʼязковий уміст через бажаний запускач та додайте адресу сервера в грі, щоб приєднатися."
@@ -6885,7 +6885,7 @@
     "defaultMessage": "Запуск сервера призведе до того, що його зміни опублікуються. Гравцям доведеться оновити свій примірник наступного разу, коли вони гратимуть."
   },
   "servers.purchase.notification.success.text": {
-    "defaultMessage": "Ваша покупка Modrinth Hosting була успішно завершена."
+    "defaultMessage": "Ваша покупка Hosting була успішно завершена."
   },
   "servers.purchase.notification.success.title": {
     "defaultMessage": "Успішна покупка"
@@ -6987,7 +6987,7 @@
     "defaultMessage": "Де б ви хотіли розмістити свій сервер?"
   },
   "servers.region.region-unsupported": {
-    "defaultMessage": "Регіону немає в списку? <link>Повідомте нам, де ви ще хотіли б побачити Modrinth Hosting!</link>"
+    "defaultMessage": "Регіону немає в списку? <link>Повідомте нам, де ви ще хотіли б побачити Hosting!</link>"
   },
   "servers.region.southeast-asia": {
     "defaultMessage": "Сингапур"
@@ -7173,7 +7173,7 @@
     "defaultMessage": "Налаштування сервера"
   },
   "servers.setup.onboarding.step.choose.description": {
-    "defaultMessage": "Виберіть свою улюблену збірку із Modrinth або виберіть завантажувач і додайте потрібні моди."
+    "defaultMessage": "Виберіть свою улюблену збірку із the mod library або виберіть завантажувач і додайте потрібні моди."
   },
   "servers.setup.onboarding.step.choose.title": {
     "defaultMessage": "Виберіть в що грати"
@@ -7185,7 +7185,7 @@
     "defaultMessage": "Налаштуйте свій світ"
   },
   "servers.setup.onboarding.step.invite-friends.description": {
-    "defaultMessage": "Запросіть друзів на свій сервер за допомогою посилання, щоб вони могли легко приєднатися через Moon Rise Client."
+    "defaultMessage": "Запросіть друзів на свій сервер за допомогою посилання, щоб вони могли легко приєднатися через MoonRise Client."
   },
   "servers.setup.onboarding.step.invite-friends.title": {
     "defaultMessage": "Запросіть своїх друзів"
@@ -7197,7 +7197,7 @@
     "defaultMessage": "Ваш сервер готовий. Ось що вам потрібно зробити, щоб почати грати!"
   },
   "servers.setup.onboarding.welcome.title": {
-    "defaultMessage": "Ласкаво просимо до Modrinth Hosting"
+    "defaultMessage": "Ласкаво просимо до Hosting"
   },
   "servers.setup.rate-limit.text": {
     "defaultMessage": "Ви відправляєте надто багато запитів. Спробуйте пізніше."
@@ -7239,7 +7239,7 @@
     "defaultMessage": "Призупинити відео"
   },
   "servers.sharing-update.purchase-description": {
-    "defaultMessage": "Отримайте сервер та діліться ним із друзями. Коли вони отримають його в Moon Rise Client, ми створимо для них примірник, який керується вашим сервером."
+    "defaultMessage": "Отримайте сервер та діліться ним із друзями. Коли вони отримають його в MoonRise Client, ми створимо для них примірник, який керується вашим сервером."
   },
   "servers.sharing-update.resume": {
     "defaultMessage": "Продовжити"
@@ -7344,7 +7344,7 @@
     "defaultMessage": "Розширене промальовування"
   },
   "settings.display.sidebar.external-links-new-tab.description": {
-    "defaultMessage": "Посилання, які ведуть за межі Modrinth, відкриватимуться в новій вкладці. Незалежно від значення цього налаштування, посилання в цьому домені та в описах із Markdown відкриватимуться в тій самій вкладці, а посилання в рекламах і на сторінках редагування — у новій."
+    "defaultMessage": "Посилання, які ведуть за межі the mod library, відкриватимуться в новій вкладці. Незалежно від значення цього налаштування, посилання в цьому домені та в описах із Markdown відкриватимуться в тій самій вкладці, а посилання в рекламах і на сторінках редагування — у новій."
   },
   "settings.display.sidebar.external-links-new-tab.title": {
     "defaultMessage": "Відкривати зовнішні посилання в новій вкладці"
@@ -7365,7 +7365,7 @@
     "defaultMessage": "Темна"
   },
   "settings.display.theme.description": {
-    "defaultMessage": "Оберіть бажану колірну тему для Moon Rise Client."
+    "defaultMessage": "Оберіть бажану колірну тему для MoonRise Client."
   },
   "settings.display.theme.light": {
     "defaultMessage": "Світла"
@@ -7389,7 +7389,7 @@
     "defaultMessage": "Використовуватиме цю тему всюди, де ви ввійшли. Вимкніть її, щоб зберегти окрему тему на цьому пристрої."
   },
   "settings.display.theme.sync-across-devices.sign-in-tooltip": {
-    "defaultMessage": "Увійдіть до Modrinth, щоб синхронізувати тему"
+    "defaultMessage": "Увійдіть до the mod library, щоб синхронізувати тему"
   },
   "settings.display.theme.system": {
     "defaultMessage": "Системна"
@@ -7410,7 +7410,7 @@
     "defaultMessage": "Результати пошуку"
   },
   "settings.language.coverage.app-tooltip": {
-    "defaultMessage": "Близько {percentage}% Moon Rise Client доступно цією мовою."
+    "defaultMessage": "Близько {percentage}% MoonRise Client доступно цією мовою."
   },
   "settings.language.coverage.label": {
     "defaultMessage": "Підтримується на {percentage}%"
@@ -7464,7 +7464,7 @@
     "defaultMessage": "Зображення профілю"
   },
   "settings.profile.public-information.description": {
-    "defaultMessage": "Інформація з вашого профілю є <profile-link>загальнодоступною на Modrinth</profile-link> та через <docs-link>Modrinth API</docs-link>."
+    "defaultMessage": "Інформація з вашого профілю є <profile-link>загальнодоступною на the mod library</profile-link> та через <docs-link>the mod library API</docs-link>."
   },
   "settings.profile.refresh": {
     "defaultMessage": "Оновити профіль"
@@ -7476,10 +7476,10 @@
     "defaultMessage": "Виникла помилка під час оновлення вашого профілю. Спробуйте ще раз."
   },
   "settings.profile.sign-in-required.description": {
-    "defaultMessage": "Увійдіть за допомогою облікового запису Modrinth, щоб налаштувати свій публічний профіль."
+    "defaultMessage": "Увійдіть за допомогою облікового запису the mod library, щоб налаштувати свій публічний профіль."
   },
   "settings.profile.sign-in-required.title": {
-    "defaultMessage": "Потрібен обліковий запис Modrinth"
+    "defaultMessage": "Потрібен обліковий запис the mod library"
   },
   "settings.profile.username.change": {
     "defaultMessage": "Змінити імʼя користувача"
@@ -7512,7 +7512,7 @@
     "defaultMessage": "Надсилати вам запити в друзі"
   },
   "settings.social.blocked-users.restriction.hosting": {
-    "defaultMessage": "Запрошувати вас керувати сервером Modrinth Hosting"
+    "defaultMessage": "Запрошувати вас керувати сервером Hosting"
   },
   "settings.social.blocked-users.restriction.shared-instances": {
     "defaultMessage": "Запрошувати вас до спільних примірників"
@@ -7542,7 +7542,7 @@
     "defaultMessage": "Запити в друзі"
   },
   "settings.social.hosting-access.description": {
-    "defaultMessage": "Укажіть, хто може надсилати вам запрошення до керування сервером у Modrinth Hosting."
+    "defaultMessage": "Укажіть, хто може надсилати вам запрошення до керування сервером у the mod library Hosting."
   },
   "settings.social.hosting-access.title": {
     "defaultMessage": "Запрошення до керування серверами"
@@ -7575,10 +7575,10 @@
     "defaultMessage": "Запрошення до примірників"
   },
   "settings.social.sign-in-required.description": {
-    "defaultMessage": "З обліковим записом Modrinth ви можете налаштувати, хто може взаємодіяти з вами, або керувати заблокованими користувачами"
+    "defaultMessage": "З обліковим записом the mod library ви можете налаштувати, хто може взаємодіяти з вами, або керувати заблокованими користувачами"
   },
   "settings.social.sign-in-required.title": {
-    "defaultMessage": "Потрібен обліковий запис Modrinth"
+    "defaultMessage": "Потрібен обліковий запис the mod library"
   },
   "settings.social.title": {
     "defaultMessage": "Взаємодія"
@@ -8409,13 +8409,13 @@
     "defaultMessage": "Редагувати версії й додавати файли до версій"
   },
   "user.profile.badge.alpha.about.1": {
-    "defaultMessage": "Цей користувач з нами ще з альфа-версії Modrinth, яка завершилася в листопаді 2020."
+    "defaultMessage": "Цей користувач з нами ще з альфа-версії the mod library, яка завершилася в листопаді 2020."
   },
   "user.profile.badge.alpha.name": {
     "defaultMessage": "Альфа-тестувальник"
   },
   "user.profile.badge.beta.about.1": {
-    "defaultMessage": "Цей користувач з нами ще з бета-версії Modrinth, яка завершилася в лютому 2022."
+    "defaultMessage": "Цей користувач з нами ще з бета-версії the mod library, яка завершилася в лютому 2022."
   },
   "user.profile.badge.beta.link": {
     "defaultMessage": "Натисніть, щоб прочитати про запуск бета-версії Modrinth."
@@ -8430,64 +8430,64 @@
     "defaultMessage": "{download_sum} завантажень"
   },
   "user.profile.badge.early-datapack-adopter.about.1": {
-    "defaultMessage": "Цей користувач допомагав нам тестувати пакети даних на Modrinth перед їхнім запуском у січні 2023."
+    "defaultMessage": "Цей користувач допомагав нам тестувати пакети даних на the mod library перед їхнім запуском у січні 2023."
   },
   "user.profile.badge.early-datapack-adopter.name": {
     "defaultMessage": "Ранній тестувальник пакетів даних"
   },
   "user.profile.badge.early-modpack-adopter.about.1": {
-    "defaultMessage": "Цей користувач допомагав нам тестувати збірки на Modrinth перед їхнім запуском у травні 2022."
+    "defaultMessage": "Цей користувач допомагав нам тестувати збірки на the mod library перед їхнім запуском у травні 2022."
   },
   "user.profile.badge.early-modpack-adopter.name": {
     "defaultMessage": "Ранній тестувальник збірок"
   },
   "user.profile.badge.early-plugin-adopter.about.1": {
-    "defaultMessage": "Цей користувач допомагав нам тестувати плагіни на Modrinth перед їхнім запуском у серпні 2022."
+    "defaultMessage": "Цей користувач допомагав нам тестувати плагіни на the mod library перед їхнім запуском у серпні 2022."
   },
   "user.profile.badge.early-plugin-adopter.name": {
     "defaultMessage": "Ранній тестувальник плагінів"
   },
   "user.profile.badge.early-resourcepack-adopter.about.1": {
-    "defaultMessage": "Цей користувач допомагав нам тестувати пакети ресурсів на Modrinth перед їхнім запуском у серпні 2022."
+    "defaultMessage": "Цей користувач допомагав нам тестувати пакети ресурсів на the mod library перед їхнім запуском у серпні 2022."
   },
   "user.profile.badge.early-resourcepack-adopter.name": {
     "defaultMessage": "Ранній тестувальник пакетів ресурсів"
   },
   "user.profile.badge.early-server-adopter.about.1": {
-    "defaultMessage": "Цей користувач допомагав нам тестувати сервери на Modrinth перед їхнім запуском у березні 2026."
+    "defaultMessage": "Цей користувач допомагав нам тестувати сервери на the mod library перед їхнім запуском у березні 2026."
   },
   "user.profile.badge.early-server-adopter.name": {
     "defaultMessage": "Ранній тестувальник серверів"
   },
   "user.profile.badge.early-shader-adopter.about.1": {
-    "defaultMessage": "Цей користувач допомагав нам тестувати шейдери на Modrinth перед їхнім запуском у січні 2023."
+    "defaultMessage": "Цей користувач допомагав нам тестувати шейдери на the mod library перед їхнім запуском у січні 2023."
   },
   "user.profile.badge.early-shader-adopter.name": {
     "defaultMessage": "Ранній тестувальник шейдерів"
   },
   "user.profile.badge.hosting-alpha.about.1": {
-    "defaultMessage": "Цей користувач брав участь у закритому альфа-тестуванні Modrinth Hosting перед запуском бета-тестування в листопаді 2024."
+    "defaultMessage": "Цей користувач брав участь у закритому альфа-тестуванні Hosting перед запуском бета-тестування в листопаді 2024."
   },
   "user.profile.badge.hosting-alpha.name": {
-    "defaultMessage": "Альфа-тестувальник Modrinth Hosting"
+    "defaultMessage": "Альфа-тестувальник Hosting"
   },
   "user.profile.badge.moderator.about.1": {
-    "defaultMessage": "Цей користувач працює на Modrinth як модератор умісту."
+    "defaultMessage": "Цей користувач працює на the mod library як модератор умісту."
   },
   "user.profile.badge.moderator.about.2": {
-    "defaultMessage": "Модератори вмісту на Modrinth розглядають проєкти, опрацьовують скарги та допомагають тримати Modrinth у безпеці."
+    "defaultMessage": "Модератори вмісту на the mod library розглядають проєкти, опрацьовують скарги та допомагають тримати the mod library у безпеці."
   },
   "user.profile.badge.moderator.name": {
     "defaultMessage": "Упорядник умісту"
   },
   "user.profile.badge.plus.about.1": {
-    "defaultMessage": "Цей користувач активно підтримує Modrinth і творців на платформі."
+    "defaultMessage": "Цей користувач активно підтримує the mod library і творців на платформі."
   },
   "user.profile.badge.plus.link": {
     "defaultMessage": "Натисніть, щоб дізнатися, як стати нашим учасником."
   },
   "user.profile.badge.plus.name": {
-    "defaultMessage": "Учасник Modrinth+"
+    "defaultMessage": "Учасник the mod library+"
   },
   "user.profile.badge.pride.about.1": {
     "defaultMessage": "Цей користувач брав участь в одному із благодійних зборів на підтримку спільноти ЛГБТК+ від Modrinth."
@@ -8502,13 +8502,13 @@
     "defaultMessage": "Цей користувач працює на Modrinth."
   },
   "user.profile.badge.staff.name": {
-    "defaultMessage": "Команда Modrinth"
+    "defaultMessage": "Команда the mod library"
   },
   "user.role.moderator": {
     "defaultMessage": "Модератор умісту"
   },
   "user.role.modrinth-team": {
-    "defaultMessage": "Команда Modrinth"
+    "defaultMessage": "Команда the mod library"
   },
   "version.content.name": {
     "defaultMessage": "Назва"

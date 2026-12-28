@@ -60,7 +60,7 @@
     "defaultMessage": "Nenhum resultado encontrado para a tua procura!"
   },
   "browse.offline": {
-    "defaultMessage": "Estás offline. Conecta-te à internet para navegar o Modrinth!"
+    "defaultMessage": "Estás offline. Conecta-te à internet para navegar o the mod library!"
   },
   "browse.search.placeholder": {
     "defaultMessage": "Procurar {projectType}..."
@@ -198,7 +198,7 @@
     "defaultMessage": "Abrir pasta"
   },
   "button.open-in-modrinth": {
-    "defaultMessage": "Abrir no Modrinth"
+    "defaultMessage": "Abrir no the mod library"
   },
   "button.play": {
     "defaultMessage": "Jogar"
@@ -1233,16 +1233,16 @@
     "defaultMessage": "Mantém ficheiros atualizados quando o servidor muda"
   },
   "modal.open-in-app.get-app": {
-    "defaultMessage": "Obter a Moon Rise Client"
+    "defaultMessage": "Obter a MoonRise Client"
   },
   "modal.open-in-app.opening-automatically": {
-    "defaultMessage": "A Moon Rise Client vai abrir automaticamente..."
+    "defaultMessage": "A MoonRise Client vai abrir automaticamente..."
   },
   "modal.open-in-app.title": {
-    "defaultMessage": "A abrir a Moon Rise Client"
+    "defaultMessage": "A abrir a MoonRise Client"
   },
   "modal.open-in-app.why-use": {
-    "defaultMessage": "Razões para usar a Moon Rise Client"
+    "defaultMessage": "Razões para usar a MoonRise Client"
   },
   "notification.error.title": {
     "defaultMessage": "Ocorreu um erro"
@@ -1272,7 +1272,7 @@
     "defaultMessage": "Moderador"
   },
   "omorphia.component.badge.label.modrinth-team": {
-    "defaultMessage": "Equipa do Modrinth"
+    "defaultMessage": "Equipa do the mod library"
   },
   "omorphia.component.badge.label.pending": {
     "defaultMessage": "Pendente"
@@ -1956,7 +1956,7 @@
     "defaultMessage": "O teu projeto tem múltiplos ambientes"
   },
   "project.settings.environment.notice.review-options.description": {
-    "defaultMessage": "Reformulámos o sistema de Ambientes no Modrinth e estão agora disponíveis novas opções. Certifica-te de que a opção correta está selecionada abaixo e clica em \"Verificar\" quando terminares!"
+    "defaultMessage": "Reformulámos o sistema de Ambientes no the mod library e estão agora disponíveis novas opções. Certifica-te de que a opção correta está selecionada abaixo e clica em \"Verificar\" quando terminares!"
   },
   "project.settings.environment.notice.review-options.title": {
     "defaultMessage": "Por favor, revê as opções abaixo"
@@ -2337,7 +2337,7 @@
     "defaultMessage": "Onde queres que o teu servidor esteja localizado?"
   },
   "servers.region.region-unsupported": {
-    "defaultMessage": "Região não listada? <link>Deixa-nos saber onde gostarias de ver Modrinth Hosting a seguir!</link>"
+    "defaultMessage": "Região não listada? <link>Deixa-nos saber onde gostarias de ver Hosting a seguir!</link>"
   },
   "settings.account.title": {
     "defaultMessage": "Conta e segurança"
@@ -2436,7 +2436,7 @@
     "defaultMessage": "Foto de perfil"
   },
   "settings.profile.public-information.description": {
-    "defaultMessage": "Imagem de perfil: As informações do seu perfil estão publicamente <profile-link>visíveis no Modrinth</profile-link> e através da <docs-link>API do Modrinth</docs-link>."
+    "defaultMessage": "Imagem de perfil: As informações do seu perfil estão publicamente <profile-link>visíveis no the mod library</profile-link> e através da <docs-link>API do the mod library</docs-link>."
   },
   "settings.profile.username.description": {
     "defaultMessage": "Um nome único sem distinção de maiúsculas ou minúsculas para identificar o teu perfil."
@@ -2466,7 +2466,7 @@
     "defaultMessage": "Controla quem te pode enviar pedidos de amizade no Modrinth."
   },
   "settings.social.hosting-access.description": {
-    "defaultMessage": "Controle quem pode convidá-lo para gerir um servidor da Modrinth Alojamento."
+    "defaultMessage": "Controle quem pode convidá-lo para gerir um servidor da the mod library Alojamento."
   },
   "settings.social.hosting-access.title": {
     "defaultMessage": "Convites para acesso ao alojamento"

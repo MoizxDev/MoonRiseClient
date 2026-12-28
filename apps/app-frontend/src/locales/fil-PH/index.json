@@ -75,7 +75,7 @@
     "message": "Pumalpak ang pag-ayos ng Minecraft."
   },
   "app.action-bar.install.summary.modrinth-unreachable": {
-    "message": "Hindi maabot ang Modrinth"
+    "message": "Hindi maabot ang the mod library"
   },
   "app.action-bar.install.summary.no-write-permission": {
     "message": "Walang permiso magsulat"
@@ -147,7 +147,7 @@
     "message": "Itago ang nametag"
   },
   "app.appearance-settings.minimize-launcher.description": {
-    "message": "Itago ang Moon Rise Client pag nagsimula ang Minecraft."
+    "message": "Itago ang MoonRise Client pag nagsimula ang Minecraft."
   },
   "app.appearance-settings.minimize-launcher.title": {
     "message": "Itago ang aplikasyon"
@@ -171,7 +171,7 @@
     "message": "Itago ang kanang sidebar"
   },
   "app.appearance-settings.unknown-pack-warning.description": {
-    "message": "Magpakita ng babala sa kaligtasan bago i-install ang isang Modrinth Pack (.mrpack) na hindi naka-host sa Modrinth."
+    "message": "Magpakita ng babala sa kaligtasan bago i-install ang isang the mod library Pack (.mrpack) na hindi naka-host sa Modrinth."
   },
   "app.appearance-settings.unknown-pack-warning.title": {
     "message": "Pakipaalala bago ko ma-install ang mga di-kilalang modpack"
@@ -189,7 +189,7 @@
     "message": "Tahanan at nilalaman"
   },
   "app.behavior-settings.refocus-on-game-close.description": {
-    "message": "Ilitaw ang Moon Rise Client kapag nagsara ang Minecraft."
+    "message": "Ilitaw ang MoonRise Client kapag nagsara ang Minecraft."
   },
   "app.behavior-settings.refocus-on-game-close.title": {
     "message": "Ibabalik ang pokus sa aplikasyon kapag nagsara ang Minecraft"
@@ -201,7 +201,7 @@
     "message": "Gamitin ang mga setting ng gawi na ito saanman ka naka-sign in. I-off ito upang magkaroon ng magkakahiwalay na setting sa device na ito."
   },
   "app.behavior-settings.sync-across-devices.signed-out-tooltip": {
-    "message": "Mag sign-in sayong Modrinth account para pagsabayin ang setting"
+    "message": "Mag sign-in sayong online account para pagsabayin ang setting"
   },
   "app.behavior-settings.sync-across-devices.title": {
     "message": "Ipagsabay ang gawi sa iba't ibang device"
@@ -408,19 +408,19 @@
     "message": "Texture"
   },
   "app.skins.section.modrinth": {
-    "message": "Modrinth"
+    "message": "The mod library"
   },
   "app.skins.section.modrinth-pride": {
-    "message": "Modrinth Pride"
+    "message": "The mod library Pride"
   },
   "app.update-popup.body.download-complete": {
-    "message": "Tapos nang ma-download ang Moon Rise Client v{version}. Mag-reload upang ma-update ngayon, o awtomatiko sa pagsara ng Moon Rise Client."
+    "message": "Tapos nang ma-download ang MoonRise Client v{version}. Mag-reload upang ma-update ngayon, o awtomatiko sa pagsara ng MoonRise Client."
   },
   "app.update-popup.body.linux": {
-    "message": "Magagamit na ngayon ang Moon Rise Client v{version}. Gamitin ang iyong package manager upang i-update sa pinabagong tampok at pag-aayos!"
+    "message": "Magagamit na ngayon ang MoonRise Client v{version}. Gamitin ang iyong package manager upang i-update sa pinabagong tampok at pag-aayos!"
   },
   "app.update-popup.body.metered": {
-    "message": "Magagamit na ngayon ang Moon Rise Client v{version}! Hindi namin dinanload kaagad dahil naka-metro ang inyong network."
+    "message": "Magagamit na ngayon ang MoonRise Client v{version}! Hindi namin dinanload kaagad dahil naka-metro ang inyong network."
   },
   "app.update-popup.changelog": {
     "message": "Changelog"
@@ -474,7 +474,7 @@
     "message": "Ilagay ang username sa Modrinth..."
   },
   "friends.add-friend.username.title": {
-    "message": "Ano ang pangalan ng iyong kaibigan sa Modrinth?"
+    "message": "Ano ang pangalan ng iyong kaibigan sa the mod library?"
   },
   "friends.add-friends-to-share": {
     "message": "<link>Magdagdag ng mga kaibigan</link> upang makita ang kanilang nilalaro!"
@@ -516,7 +516,7 @@
     "message": "{title} - {count}"
   },
   "friends.sign-in-to-add-friends": {
-    "message": "<link>Mag-sign in sa Modrinth account</link> upang maidagdag ang mga kaibigan at malaman ang kanilang nilalaro!"
+    "message": "<link>Mag-sign in sa online account</link> upang maidagdag ang mga kaibigan at malaman ang kanilang nilalaro!"
   },
   "instance.add-server.add-and-play": {
     "message": "Idagdag at laruin"

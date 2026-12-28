@@ -55,7 +55,7 @@ const messages = defineMessages({
 	},
 	appCoverageTooltip: {
 		id: 'settings.language.coverage.app-tooltip',
-		defaultMessage: 'About {percentage}% of the Moon Rise Client is available in this language.',
+		defaultMessage: 'About {percentage}% of the MoonRise Client is available in this language.',
 	},
 	websiteCoverageTooltip: {
 		id: 'settings.language.coverage.website-tooltip',

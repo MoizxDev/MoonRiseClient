@@ -34,15 +34,15 @@ const isRateLimited = computed(
 const messages = defineMessages({
 	loading: {
 		id: 'astralrinth.app.news.loading',
-		defaultMessage: 'Loading Moon Rise Client news…',
+		defaultMessage: 'Loading MoonRise Client news…',
 	},
 	empty: {
 		id: 'astralrinth.app.news.empty',
-		defaultMessage: 'No Moon Rise Client news yet.',
+		defaultMessage: 'No MoonRise Client news yet.',
 	},
 	error: {
 		id: 'astralrinth.app.news.error',
-		defaultMessage: 'Could not load Moon Rise Client news.',
+		defaultMessage: 'Could not load MoonRise Client news.',
 	},
 	rateLimited: {
 		id: 'astralrinth.app.news.rate-limited',

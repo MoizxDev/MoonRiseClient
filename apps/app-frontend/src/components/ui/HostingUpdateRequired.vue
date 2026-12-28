@@ -15,11 +15,11 @@ const { formatMessage } = useVIntl()
 const messages = defineMessages({
 	title: {
 		id: 'app.hosting.update-required.title',
-		defaultMessage: 'Moon Rise Client update required',
+		defaultMessage: 'MoonRise Client update required',
 	},
 	description: {
 		id: 'app.hosting.update-required.description',
-		defaultMessage: 'You need to update to use Modrinth Hosting through the Moon Rise Client',
+		defaultMessage: 'You need to update to use Modrinth Hosting through the MoonRise Client',
 	},
 	downloadToUpdate: {
 		id: 'app.hosting.update-required.download',

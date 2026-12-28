@@ -49,7 +49,7 @@ const messages = defineMessages({
 	admonitionBody: {
 		id: 'app.settings.resource-management.app-directory.modal.admonition-body',
 		defaultMessage:
-			"You won't be able to use Moon Rise Client while we move your data. This may take a while.",
+			"You won't be able to use MoonRise Client while we move your data. This may take a while.",
 	},
 	currentLabel: {
 		id: 'app.settings.resource-management.app-directory.modal.current',

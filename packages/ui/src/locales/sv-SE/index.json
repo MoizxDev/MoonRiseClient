@@ -84,7 +84,7 @@
     "defaultMessage": "Inga resultat hittades för din sökning!"
   },
   "browse.offline": {
-    "defaultMessage": "Du är för nuvarande offline. Koppla upp dig till internet för att bläddra bland Modrinth!"
+    "defaultMessage": "Du är för nuvarande offline. Koppla upp dig till internet för att bläddra bland the mod library!"
   },
   "browse.search.placeholder": {
     "defaultMessage": "Sök {projectType}..."
@@ -225,7 +225,7 @@
     "defaultMessage": "Öppna i mapp"
   },
   "button.open-in-modrinth": {
-    "defaultMessage": "Öppna i Modrinth"
+    "defaultMessage": "Öppna i the mod library"
   },
   "button.play": {
     "defaultMessage": "Spela"
@@ -531,7 +531,7 @@
     "defaultMessage": "{count} borttagna"
   },
   "content.diff-modal.reviewed-files": {
-    "defaultMessage": "Filer som inte publiceras på Modrinth granskas inte."
+    "defaultMessage": "Filer som inte publiceras på the mod library granskas inte."
   },
   "content.diff-modal.unknown-content-body": {
     "defaultMessage": "Något innehåll på din server kunde inte analyseras och kommer kanske påverkas av denna ändring."
@@ -1182,7 +1182,7 @@
     "defaultMessage": "länk-till-arbete"
   },
   "external-files.permissions-card.editor.modrinth-link-to-work": {
-    "defaultMessage": "Det här verkar vara en Modrinth-länk. Om det här innehållet är tillgängligt på Modrinth, har ditt paket troligen exporterats inkorrekt. Om du har laddat ner det från en annan webbplats, försök att ladda ner Modrinth-versionen istället; ibland är de inte identiska filer."
+    "defaultMessage": "Det här verkar vara en Modrinth-länk. Om det här innehållet är tillgängligt på the mod library, har ditt paket troligen exporterats inkorrekt. Om du har laddat ner det från en annan webbplats, försök att ladda ner Modrinth-versionen istället; ibland är de inte identiska filer."
   },
   "external-files.permissions-card.editor.notes-label": {
     "defaultMessage": "Anteckningar"
@@ -1290,7 +1290,7 @@
     "defaultMessage": "Automatiskt tillskriven"
   },
   "external-files.permissions-card.reason.globally-allowed.description": {
-    "defaultMessage": "Vi har sett den här filen tidigare och har förberett en tillskrivning för dig. Om något verkar fel, vänligen kontakta Modrinth support genom hjälpcentret"
+    "defaultMessage": "Vi har sett den här filen tidigare och har förberett en tillskrivning för dig. Om något verkar fel, vänligen kontakta the mod library support genom hjälpcentret"
   },
   "external-files.permissions-card.reason.license": {
     "defaultMessage": "Licens"
@@ -3018,16 +3018,16 @@
     "defaultMessage": "Håll filer uppdaterade när servern ändras"
   },
   "modal.open-in-app.get-app": {
-    "defaultMessage": "Skaffa Moon Rise Client"
+    "defaultMessage": "Skaffa MoonRise Client"
   },
   "modal.open-in-app.opening-automatically": {
-    "defaultMessage": "Moon Rise Client kommer att öppnas automatiskt..."
+    "defaultMessage": "MoonRise Client kommer att öppnas automatiskt..."
   },
   "modal.open-in-app.title": {
-    "defaultMessage": "Öppnar Moon Rise Client"
+    "defaultMessage": "Öppnar MoonRise Client"
   },
   "modal.open-in-app.why-use": {
-    "defaultMessage": "Varför använda Moon Rise Client"
+    "defaultMessage": "Varför använda MoonRise Client"
   },
   "modal.tabbed.collapse": {
     "defaultMessage": "Fäll ihop"
@@ -3222,7 +3222,7 @@
     "defaultMessage": "En Modrinth-användare."
   },
   "profile.block-user.admonition-body": {
-    "defaultMessage": "{username} kommer inte att kunna skicka vänförfrågningar eller bjuda in dig till delade instanser och Modrinth Hosting-servrar."
+    "defaultMessage": "{username} kommer inte att kunna skicka vänförfrågningar eller bjuda in dig till delade instanser och the mod library Hosting-servrar."
   },
   "profile.block-user.admonition-title": {
     "defaultMessage": "Är du säker på att du vill blocka den här användaren?"
@@ -3282,7 +3282,7 @@
     "defaultMessage": "{count} projekt"
   },
   "profile.details.error.github-popup-blocked": {
-    "defaultMessage": "Tillåt popup-fönster på Modrinth, försök sedan igen."
+    "defaultMessage": "Tillåt popup-fönster på the mod library, försök sedan igen."
   },
   "profile.details.error.github-profile-message": {
     "defaultMessage": "GitHub-profilen kunde inte hämtas. Vänligen försök igen."
@@ -3864,7 +3864,7 @@
     "defaultMessage": "Spelades senast {count} {countPlural, plural, one {gång} other {gånger}}"
   },
   "project.recent-plays.tooltip": {
-    "defaultMessage": "Spelades på Modrinth {count} {countPlural, plural, one {gång} other {gånger}} i de 2 sista veckorna"
+    "defaultMessage": "Spelades på the mod library {count} {countPlural, plural, one {gång} other {gånger}} i de 2 sista veckorna"
   },
   "project.server.customModpackTooltip": {
     "defaultMessage": "Detta projektet använder ett modpaket"
@@ -4197,7 +4197,7 @@
     "defaultMessage": "Ditt projekt har flera miljöer"
   },
   "project.settings.environment.notice.review-options.description": {
-    "defaultMessage": "Vi har just gjort om miljösystemet på Modrinth och nya alternativ finns nu tillgängliga. Vänligen kontrollera att rätt alternativ är valt nedan och klicka sedan på 'Verifiera' när du är klar!"
+    "defaultMessage": "Vi har just gjort om miljösystemet på the mod library och nya alternativ finns nu tillgängliga. Vänligen kontrollera att rätt alternativ är valt nedan och klicka sedan på 'Verifiera' när du är klar!"
   },
   "project.settings.environment.notice.review-options.title": {
     "defaultMessage": "Vänligen granska alternativen nedan"
@@ -4542,13 +4542,13 @@
     "defaultMessage": "Shaderläsare"
   },
   "search.photosensitivity-warning-modal.body.1": {
-    "defaultMessage": "Vi kan inte garantera att allt innehåll på Modrinth har lämpliga etiketter."
+    "defaultMessage": "Vi kan inte garantera att allt innehåll på the mod library har lämpliga etiketter."
   },
   "search.photosensitivity-warning-modal.body.2": {
     "defaultMessage": "Innehållsetiketter för ljuskänslighetsutlösare är självtilldelade av skaparna som laddar upp deras innehåll på Modrinth. De här projekten har inte gått igenom någon säkerhetstest."
   },
   "search.photosensitivity-warning-modal.body.3": {
-    "defaultMessage": "Att använda innehåll på Modrinth görs på egen risk. Håll dig säker! 💚"
+    "defaultMessage": "Att använda innehåll på the mod library görs på egen risk. Håll dig säker! 💚"
   },
   "search.photosensitivity-warning-modal.dont-show-again": {
     "defaultMessage": "Visa inte det här igen"
@@ -5466,13 +5466,13 @@
     "defaultMessage": "Läs mer"
   },
   "servers.list-empty.modrinth-hosting-label": {
-    "defaultMessage": "Modrinth Hosting"
+    "defaultMessage": "Hosting"
   },
   "servers.list-empty.new-server-button": {
     "defaultMessage": "Ny server"
   },
   "servers.list-empty.no-servers-description": {
-    "defaultMessage": "Installera moddar, bjud in vänner och spela tillsammans, allt från Moon Rise Client."
+    "defaultMessage": "Installera moddar, bjud in vänner och spela tillsammans, allt från MoonRise Client."
   },
   "servers.list-empty.one-click-mod-installs-description": {
     "defaultMessage": "Välj dina favorit moddar så hanterar vi resten."
@@ -5484,7 +5484,7 @@
     "defaultMessage": "Spela med vänner"
   },
   "servers.list-empty.sign-in-button": {
-    "defaultMessage": "Logga in på Modrinth"
+    "defaultMessage": "Logga in på the mod library"
   },
   "servers.list-empty.simple-setup-description": {
     "defaultMessage": "Ställ in din server precis som en enspelarvärld."
@@ -5643,7 +5643,7 @@
     "defaultMessage": "Ladda om"
   },
   "servers.manage.resubscribe-error.text": {
-    "defaultMessage": "Ett fel inträffade när du återprenumererade till din Modrinth server."
+    "defaultMessage": "Ett fel inträffade när du återprenumererade till din the mod library server."
   },
   "servers.manage.resubscribe-error.title": {
     "defaultMessage": "Fel vid återprenumerering"
@@ -5655,7 +5655,7 @@
     "defaultMessage": "Sök {count} {count, plural,one {server}other {servrar}}..."
   },
   "servers.manage.servers-title": {
-    "defaultMessage": "Modrinth Hosting"
+    "defaultMessage": "Hosting"
   },
   "servers.manage.shared-servers-title": {
     "defaultMessage": "Delade servrar"
@@ -5754,7 +5754,7 @@
     "defaultMessage": "Spela server"
   },
   "servers.play.card.app.title": {
-    "defaultMessage": "Spela med Moon Rise Client"
+    "defaultMessage": "Spela med MoonRise Client"
   },
   "servers.play.card.launcher.download-button": {
     "defaultMessage": "Ladda ner modpaket"
@@ -5796,7 +5796,7 @@
     "defaultMessage": "Försök igen"
   },
   "servers.purchase.notification.success.text": {
-    "defaultMessage": "Ditt Modrinth Hosting-köp slutfördes."
+    "defaultMessage": "Ditt the mod library Hosting-köp slutfördes."
   },
   "servers.purchase.notification.success.title": {
     "defaultMessage": "Lyckat köp"
@@ -5892,7 +5892,7 @@
     "defaultMessage": "Vart vill du att din server ska vara placerad?"
   },
   "servers.region.region-unsupported": {
-    "defaultMessage": "Är området inte med i listan? <link>Berätta vart du vill se Modrinth Hosting härnäst!</link>"
+    "defaultMessage": "Är området inte med i listan? <link>Berätta vart du vill se Hosting härnäst!</link>"
   },
   "servers.region.southeast-asia": {
     "defaultMessage": "Singapore"
@@ -5967,7 +5967,7 @@
     "defaultMessage": "Ställ in server"
   },
   "servers.setup.onboarding.step.choose.description": {
-    "defaultMessage": "Välj ditt favoritmodpaket från Modrinth eller välj en moddläsare och lägg till moddarna du vill ha."
+    "defaultMessage": "Välj ditt favoritmodpaket från the mod library eller välj en moddläsare och lägg till moddarna du vill ha."
   },
   "servers.setup.onboarding.step.choose.title": {
     "defaultMessage": "Välj vad du vill spela"
@@ -5985,7 +5985,7 @@
     "defaultMessage": "Din server är redo. Här är vad du behöver göra för att börja spela!"
   },
   "servers.setup.onboarding.welcome.title": {
-    "defaultMessage": "Välkommen till Modrinth Hosting"
+    "defaultMessage": "Välkommen till Hosting"
   },
   "servers.setup.rate-limit.text": {
     "defaultMessage": "Du blir hastighetsbegränsad. Vänligen försök igen senare."
@@ -6108,7 +6108,7 @@
     "defaultMessage": "Synkronisera tema mellan enheter"
   },
   "settings.display.theme.sync-across-devices.sign-in-tooltip": {
-    "defaultMessage": "Logga in på Modrinth för att synkronisera tema"
+    "defaultMessage": "Logga in på the mod library för att synkronisera tema"
   },
   "settings.display.theme.system": {
     "defaultMessage": "Synka med system"
@@ -6126,7 +6126,7 @@
     "defaultMessage": "Sökresultat"
   },
   "settings.language.coverage.app-tooltip": {
-    "defaultMessage": "Runt {percentage} % av Moon Rise Client finns tillgängligt i det här språket."
+    "defaultMessage": "Runt {percentage} % av MoonRise Client finns tillgängligt i det här språket."
   },
   "settings.language.coverage.label": {
     "defaultMessage": "{percentage} % stött"
@@ -6180,7 +6180,7 @@
     "defaultMessage": "Profilbild"
   },
   "settings.profile.public-information.description": {
-    "defaultMessage": "Din profilinformation är offentligt <profile-link>synlig på Modrinth</profile-link> och genom <docs-link>Modrinth API</docs-link>:et."
+    "defaultMessage": "Din profilinformation är offentligt <profile-link>synlig på the mod library</profile-link> och genom <docs-link>the mod library API</docs-link>:et."
   },
   "settings.profile.save-error": {
     "defaultMessage": "Kunde inte att uppdatera profil"
@@ -6945,7 +6945,7 @@
     "defaultMessage": "Okända filvarningar"
   },
   "unknown-file-warning-modal.reviewed-files": {
-    "defaultMessage": "Filer som inte publiceras på Modrinth granskas inte."
+    "defaultMessage": "Filer som inte publiceras på the mod library granskas inte."
   },
   "unknown-file-warning-modal.unrecognized-files": {
     "defaultMessage": "Okända filer"
@@ -7053,16 +7053,16 @@
     "defaultMessage": "Ladda upp nya versioner"
   },
   "user.profile.badge.alpha.about.1": {
-    "defaultMessage": "Den här användaren har varit med sedan Modrinth alfa, som avslutades i november 2020."
+    "defaultMessage": "Den här användaren har varit med sedan the mod library alfa, som avslutades i november 2020."
   },
   "user.profile.badge.alpha.name": {
     "defaultMessage": "Alfa-testare"
   },
   "user.profile.badge.beta.about.1": {
-    "defaultMessage": "Den här användaren har varit med sedan Modrinth beta, som avslutades i februari 2022."
+    "defaultMessage": "Den här användaren har varit med sedan the mod library beta, som avslutades i februari 2022."
   },
   "user.profile.badge.beta.link": {
-    "defaultMessage": "Klicka för att läsa om lanseringen av Modrinth Beta."
+    "defaultMessage": "Klicka för att läsa om lanseringen av the mod library Beta."
   },
   "user.profile.badge.beta.name": {
     "defaultMessage": "Beta-testare"
@@ -7074,7 +7074,7 @@
     "defaultMessage": "{download_sum} nedladdningar"
   },
   "user.profile.badge.moderator.about.1": {
-    "defaultMessage": "Den här användaren arbetar för Modrinth som en innehållsmoderator."
+    "defaultMessage": "Den här användaren arbetar för the mod library som en innehållsmoderator."
   },
   "user.profile.badge.moderator.name": {
     "defaultMessage": "Innehållsmoderator"
@@ -7083,7 +7083,7 @@
     "defaultMessage": "Klicka för att läsa mer om hur du kan bli en medlem."
   },
   "user.profile.badge.plus.name": {
-    "defaultMessage": "Modrinth+ medlem"
+    "defaultMessage": "The mod library+ medlem"
   },
   "user.profile.badge.pride.about.1": {
     "defaultMessage": "Denna användare deltog i minst en av Modrinths Pride-insamlingar för HBTQ+-communityn."

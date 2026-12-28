@@ -38,11 +38,11 @@ const messages = defineMessages({
 	},
 	description: {
 		id: 'app.settings.resource-management.app-directory.description',
-		defaultMessage: 'Where Moon Rise Client stores instances and other files.',
+		defaultMessage: 'Where MoonRise Client stores instances and other files.',
 	},
 	pending: {
 		id: 'app.settings.resource-management.app-directory.pending',
-		defaultMessage: 'Your app directory will move to {path} the next time Moon Rise Client opens.',
+		defaultMessage: 'Your app directory will move to {path} the next time MoonRise Client opens.',
 	},
 	cancelMove: {
 		id: 'app.settings.resource-management.app-directory.cancel-move',

@@ -75,7 +75,7 @@
     "message": "Pemasangan Minecraft gagal"
   },
   "app.action-bar.install.summary.modrinth-unreachable": {
-    "message": "Tidak dapat menjangkau Modrinth"
+    "message": "Tidak dapat menjangkau the mod library"
   },
   "app.action-bar.install.summary.no-write-permission": {
     "message": "Tidak ada izin untuk menulis"
@@ -144,7 +144,7 @@
     "message": "Sembunyikan label nama"
   },
   "app.appearance-settings.minimize-launcher.description": {
-    "message": "Minimalkan aplikasi Modrinth saat Minecraft diluncurkan."
+    "message": "Minimalkan aplikasi the mod library saat Minecraft diluncurkan."
   },
   "app.appearance-settings.minimize-launcher.title": {
     "message": "Minimalkan aplikasi"
@@ -165,7 +165,7 @@
     "message": "Sembunyikan bilah sisi kanan"
   },
   "app.appearance-settings.unknown-pack-warning.description": {
-    "message": "Tampilkan peringatan sebelum memasang sebuah paket Modrinth (.mrpack) yang tidak dihoskan di Modrinth."
+    "message": "Tampilkan peringatan sebelum memasang sebuah paket the mod library (.mrpack) yang tidak dihoskan di Modrinth."
   },
   "app.appearance-settings.unknown-pack-warning.title": {
     "message": "Peringatkan saya sebelum memasang paket mod tidak dikenal"
@@ -183,7 +183,7 @@
     "message": "Beranda dan konten"
   },
   "app.behavior-settings.sync-across-devices.signed-out-tooltip": {
-    "message": "Masuk ke akun Modrinth untuk menyinkronkan pengaturan."
+    "message": "Masuk ke akun the mod library untuk menyinkronkan pengaturan."
   },
   "app.behavior-settings.sync-across-devices.title": {
     "message": "Sinkronkan perilaku antarperangkat"
@@ -327,7 +327,7 @@
     "message": "Lihat instans"
   },
   "app.hosting.update-required.title": {
-    "message": "Moon Rise Client membutuhkan pembaruan"
+    "message": "MoonRise Client membutuhkan pembaruan"
   },
   "app.install.phase.downloading_content": {
     "message": "Mengunduh konten"
@@ -639,13 +639,13 @@
     "message": "MINECON Earth 2017"
   },
   "app.skins.section.modrinth": {
-    "message": "Modrinth"
+    "message": "The mod library"
   },
   "app.skins.section.modrinth-pride": {
-    "message": "Modrinth Pride"
+    "message": "The mod library Pride"
   },
   "app.skins.section.modrinth-pride.tooltip": {
-    "message": "Anda mendapat rupa ini karena telah berdonasi ke penggalangan dana Modrinth Pride saat Pride Month."
+    "message": "Anda mendapat rupa ini karena telah berdonasi ke penggalangan dana the mod library Pride saat Pride Month."
   },
   "app.skins.section.mounts-of-mayhem": {
     "message": "Mounts of Mayhem"
@@ -669,13 +669,13 @@
     "message": "Pemilih rupa"
   },
   "app.update-popup.body.download-complete": {
-    "message": "Moon Rise Client v{version} telah selesai mengunduh. Muat ulang untuk memperbarui sekarang, atau secara otomatis saat Anda menutup Moon Rise Client."
+    "message": "MoonRise Client v{version} telah selesai mengunduh. Muat ulang untuk memperbarui sekarang, atau secara otomatis saat Anda menutup MoonRise Client."
   },
   "app.update-popup.body.linux": {
-    "message": "Moon Rise Client v{version} tersedia. Gunakan pengelola paket Anda untuk memperbarui dan mendapatkan fitur-fitur dan perbaikan terbaru!"
+    "message": "MoonRise Client v{version} tersedia. Gunakan pengelola paket Anda untuk memperbarui dan mendapatkan fitur-fitur dan perbaikan terbaru!"
   },
   "app.update-popup.body.metered": {
-    "message": "Moon Rise Client v{version} sudah tersedia! Karena Anda saat ini sedang berada dalam jaringan terukur, kami tidak mengunduhnya secara otomatis."
+    "message": "MoonRise Client v{version} sudah tersedia! Karena Anda saat ini sedang berada dalam jaringan terukur, kami tidak mengunduhnya secara otomatis."
   },
   "app.update-popup.changelog": {
     "message": "Catatan perubahan"
@@ -732,7 +732,7 @@
     "message": "Masukkan nama pengguna Modrinth..."
   },
   "friends.add-friend.username.title": {
-    "message": "Apa nama pengguna Modrinth teman Anda?"
+    "message": "Apa nama pengguna the mod library teman Anda?"
   },
   "friends.add-friends-to-share": {
     "message": "<link>Tambah teman</link> untuk melihat apa yang mereka mainkan!"
@@ -774,7 +774,7 @@
     "message": "{title} - {count}"
   },
   "friends.sign-in-to-add-friends": {
-    "message": "<link>Masuk ke akun Modrinth</link> untuk menambah teman dan melihat apa yang mereka mainkan!"
+    "message": "<link>Masuk ke akun the mod library</link> untuk menambah teman dan melihat apa yang mereka mainkan!"
   },
   "instance.add-server.add-and-play": {
     "message": "Tambah dan mainkan"

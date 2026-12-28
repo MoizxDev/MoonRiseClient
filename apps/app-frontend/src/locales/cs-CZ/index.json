@@ -75,7 +75,7 @@
     "message": "Nastavení Minecraftu se nezdařilo"
   },
   "app.action-bar.install.summary.modrinth-unreachable": {
-    "message": "Nepodařilo se připojit k Modrinth"
+    "message": "Nepodařilo se připojit k the mod library"
   },
   "app.action-bar.install.summary.no-write-permission": {
     "message": "Nemáte oprávnění k zápisu"
@@ -147,7 +147,7 @@
     "message": "Skrýt jmenovku"
   },
   "app.appearance-settings.minimize-launcher.description": {
-    "message": "Minimalizovat Modrinth aplikaci při spuštění Minecraftu."
+    "message": "Minimalizovat the mod library aplikaci při spuštění Minecraftu."
   },
   "app.appearance-settings.minimize-launcher.title": {
     "message": "Minimalizovat aplikaci"
@@ -171,7 +171,7 @@
     "message": "Skrýt pravý postranní panel"
   },
   "app.appearance-settings.unknown-pack-warning.description": {
-    "message": "Zobrazit bezpečnostní varování před instalací Modrinth Pack (.mrpack), který není hostován v Modrinth."
+    "message": "Zobrazit bezpečnostní varování před instalací the mod library Pack (.mrpack), který není hostován v Modrinth."
   },
   "app.appearance-settings.unknown-pack-warning.title": {
     "message": "Upozorni mě před instalací neznámých modpacků"
@@ -189,7 +189,7 @@
     "message": "Domovská stránka a kontent"
   },
   "app.behavior-settings.hidden-instances.description": {
-    "message": "Instance, které jste skryli z knihovny na tomto zařízení. Skryté instance nejsou synchronizovány s vaším Modrinth účtem."
+    "message": "Instance, které jste skryli z knihovny na tomto zařízení. Skryté instance nejsou synchronizovány s vaším the mod library účtem."
   },
   "app.behavior-settings.hidden-instances.empty": {
     "message": "Zatím jste neskryli žádné instance."
@@ -204,7 +204,7 @@
     "message": "Skryté príležitosti"
   },
   "app.behavior-settings.refocus-on-game-close.description": {
-    "message": "Zobrazit Moon Rise Client na popředí po opuštění Minecraftu."
+    "message": "Zobrazit MoonRise Client na popředí po opuštění Minecraftu."
   },
   "app.behavior-settings.refocus-on-game-close.title": {
     "message": "Přenést aplikaci na popředí po opuštění Minecraftu"
@@ -216,7 +216,7 @@
     "message": "Používejte toto nastavení všude, kde jste přihlášeni. Vypněte ho, pokud chcete různé nastavení na různých zařízeních."
   },
   "app.behavior-settings.sync-across-devices.signed-out-tooltip": {
-    "message": "Přihlašte se do vašeho Modrinth účtu aby jste si mohli synchronizovat nastavení."
+    "message": "Přihlašte se do vašeho the mod library účtu aby jste si mohli synchronizovat nastavení."
   },
   "app.behavior-settings.sync-across-devices.title": {
     "message": "Synchronizovat nastavení mezi různými zařízeními"
@@ -471,7 +471,7 @@
     "message": "Použije tyto nastavení všude, kde jste přihlášeni. Vypněte toto pro zachování oddělených nastavení na tomto zařízení."
   },
   "app.features-settings.sync-across-devices.signed-out-tooltip": {
-    "message": "Přihlaste se Modrinth účtem pro synchronizaci nastavení."
+    "message": "Přihlaste se the mod library účtem pro synchronizaci nastavení."
   },
   "app.features-settings.sync-across-devices.title": {
     "message": "Synchronizovat nastavení napříč zařízeními"
@@ -513,16 +513,16 @@
     "message": "Zobrazit instanci"
   },
   "app.hosting.update-required.description": {
-    "message": "Musíte aktualizovat Modrinth Hosting přes Moon Rise Client"
+    "message": "Musíte aktualizovat Hosting přes MoonRise Client"
   },
   "app.hosting.update-required.download": {
     "message": "Stáhnout novou aktualizaci"
   },
   "app.hosting.update-required.rinthbot-alt": {
-    "message": "Nadšený Modrinth Bot"
+    "message": "Nadšený the mod library Bot"
   },
   "app.hosting.update-required.title": {
-    "message": "Moon Rise Client potřebuje být aktualizovaná"
+    "message": "MoonRise Client potřebuje být aktualizovaná"
   },
   "app.install.phase.downloading_content": {
     "message": "Stahování obsahu"
@@ -630,7 +630,7 @@
     "message": "Vaše změny ještě nebyly sdíleny"
   },
   "app.instance.admonitions.shared-instance.owner-update-body": {
-    "message": "Odeslali jste aktualizaci do této sdílené instance z jiné instalace Modrinth aplikace. Stáhněte si nejnovější změny, abyste ji mohli nadále spravovat zde."
+    "message": "Odeslali jste aktualizaci do této sdílené instance z jiné instalace the mod library aplikace. Stáhněte si nejnovější změny, abyste ji mohli nadále spravovat zde."
   },
   "app.instance.admonitions.shared-instance.owner-update-button": {
     "message": "Stáhnout aktualizaci"
@@ -885,7 +885,7 @@
     "message": "dostávat aktualizace pro tuto sdílenou instanci."
   },
   "app.instance.shared-instance-wrong-account.warning-header": {
-    "message": "Používate nesprávný Modrinth účet"
+    "message": "Používate nesprávný the mod library účet"
   },
   "app.instance.shortcut.created": {
     "message": "Zkratka vytvořena"
@@ -1350,7 +1350,7 @@
     "message": "Knihovna"
   },
   "app.library.unpublish-and-leave-shared-instances.modal.admonition-body": {
-    "message": "{unpublishCount, plural, one {# sdílená instance, kterou vlastníte, bude smazána ze serverů Modrinth a uživatelé, kteří ji používají,} other {# sdílených instancí, které vlastníte, bude smazáno ze serverů Modrinth a uživatelé, kteří je používají,}} přestanou dostávat aktualizace. {leaveCount, plural, one {Ztratíte přístup k dané sdílené instanci a pro opětovné připojení budete potřebovat novou pozvánku.} other {Ztratíte přístup k těmto # sdíleným instancím a pro opětovné připojení k nim budete potřebovat novou pozvánku.}} Všechny budou odstraněny z vaší knihovny."
+    "message": "{unpublishCount, plural, one {# sdílená instance, kterou vlastníte, bude smazána ze serverů the mod library a uživatelé, kteří ji používají,} other {# sdílených instancí, které vlastníte, bude smazáno ze serverů the mod library a uživatelé, kteří je používají,}} přestanou dostávat aktualizace. {leaveCount, plural, one {Ztratíte přístup k dané sdílené instanci a pro opětovné připojení budete potřebovat novou pozvánku.} other {Ztratíte přístup k těmto # sdíleným instancím a pro opětovné připojení k nim budete potřebovat novou pozvánku.}} Všechny budou odstraněny z vaší knihovny."
   },
   "app.library.unpublish-and-leave-shared-instances.modal.admonition-header": {
     "message": "Zrušení zveřejnění a opuštění sdílených instancí"
@@ -1359,7 +1359,7 @@
     "message": "Zrušit zveřejnění a ponechat {count} sdílených instancí"
   },
   "app.library.unpublish-shared-instance.modal.admonition-body": {
-    "message": "{count, plural, one {Odstraní sdílenou instanci ze serverů Modrinth. Lidé, kteří jej používají v Modrinth aplikaci, přestanou dostávat aktualizace, a budou odstraněni z vaší knihovny.} few {Odstraní tyto sdílené instance ze serverů Modrinthu. Lidé, kteří je používají v Modrinth aplikaci, přestanou dostávat aktualizace, a budou odstraněni z vaší knihovny.} many {Odstraní tyto sdílené instance ze serverů Modrinthu. Lidé, kteří je používají v Modrinth aplikaci, přestanou dostávat aktualizace, a budou odstraněni z vaší knihovny.} other {Odstraní tyto sdílené instance ze serverů Modrinthu. Lidé, kteří je používají v Modrinth aplikaci, přestanou dostávat aktualizace, a budou odstraněni z vaší knihovny.}}"
+    "message": "{count, plural, one {Odstraní sdílenou instanci ze serverů Modrinth. Lidé, kteří jej používají v the mod library aplikaci, přestanou dostávat aktualizace, a budou odstraněni z vaší knihovny.} few {Odstraní tyto sdílené instance ze serverů Modrinthu. Lidé, kteří je používají v the mod library aplikaci, přestanou dostávat aktualizace, a budou odstraněni z vaší knihovny.} many {Odstraní tyto sdílené instance ze serverů Modrinthu. Lidé, kteří je používají v the mod library aplikaci, přestanou dostávat aktualizace, a budou odstraněni z vaší knihovny.} other {Odstraní tyto sdílené instance ze serverů Modrinthu. Lidé, kteří je používají v the mod library aplikaci, přestanou dostávat aktualizace, a budou odstraněni z vaší knihovny.}}"
   },
   "app.library.unpublish-shared-instance.modal.admonition-header": {
     "message": "{count, plural, one {Zrušení zveřejnění sdílené instance} other {Zrušení zveřejnění # sdílených instancí}}"
@@ -1395,7 +1395,7 @@
     "message": "Instalovat"
   },
   "app.modal.install-to-play.invite-warning": {
-    "message": "Tuto pozvánku vytvořil jiný uživatel platformy Modrinth, nikoliv samotný Modrinth. Přijímejte pozvánky pouze od lidí, kterým důvěřujete."
+    "message": "Tuto pozvánku vytvořil jiný uživatel platformy the mod library, nikoliv samotný Modrinth. Přijímejte pozvánky pouze od lidí, kterým důvěřujete."
   },
   "app.modal.install-to-play.invite-warning-with-creator": {
     "message": "Tuto pozvánku vytvořil/a <creator>{username}</creator>, nikoliv Modrinth. Přijímejte pozvánky pouze od lidí, kterým důvěřujete."
@@ -1473,7 +1473,7 @@
     "message": "Odesláno z jiné instalace"
   },
   "app.modal.update-to-play.owner-description": {
-    "message": "Tyto změny byly odeslány z jiné instalace Moon Rise Client. Neodeslané změny sdíleného obsahu v této instalaci budou nahrazeny."
+    "message": "Tyto změny byly odeslány z jiné instalace MoonRise Client. Neodeslané změny sdíleného obsahu v této instalaci budou nahrazeny."
   },
   "app.modal.update-to-play.owner-header": {
     "message": "Aktualizace jsou k dispozici"
@@ -1512,10 +1512,10 @@
     "message": "Načítání profilu..."
   },
   "app.nav.modrinth-account": {
-    "message": "Modrinth účet"
+    "message": "The mod library účet"
   },
   "app.nav.modrinth-hosting": {
-    "message": "Modrinth Hosting"
+    "message": "Hosting"
   },
   "app.nav.remove-account": {
     "message": "Odebrat účet"
@@ -1524,13 +1524,13 @@
     "message": "Screenshoty"
   },
   "app.nav.sign-in-to-modrinth-account": {
-    "message": "Přihlásit se do Modrinth"
+    "message": "Přihlásit se do the mod library"
   },
   "app.nav.switch-account": {
     "message": "Změnit účet"
   },
   "app.nav.upgrade-to-modrinth-plus": {
-    "message": "Upgradovat na Modrinth+"
+    "message": "Upgradovat na the mod library+"
   },
   "app.nav.view-profile": {
     "message": "Zobrazit profil"
@@ -1746,7 +1746,7 @@
     "message": "Exportovat ZIP"
   },
   "app.screenshots.selection.global-export-filename": {
-    "message": "Modrinth screenshots.zip"
+    "message": "The mod library screenshots.zip"
   },
   "app.screenshots.selection.instance-export-filename": {
     "message": "{instance} screenshots.zip"
@@ -1791,7 +1791,7 @@
     "message": "Sdílet servery s přáteli"
   },
   "app.settings.app-version": {
-    "message": "Moon Rise Client {version}"
+    "message": "MoonRise Client {version}"
   },
   "app.settings.default-instance-options.environment-variables.description": {
     "message": "Nastavení proměnného prostředí při spuštění instance."
@@ -2880,7 +2880,7 @@
     "message": "Discord Rich Presence"
   },
   "app.settings.privacy.telemetry.description": {
-    "message": "Modrinth shromažďuje anonymizované analýzy a data o používání pro zlepšení našich uživatelských zkušeností a přizpůsobení vašich zkušeností. Zakázáním této možnosti se nepřihlásíte a vaše data již nebudou shromažďována."
+    "message": "The mod library shromažďuje anonymizované analýzy a data o používání pro zlepšení našich uživatelských zkušeností a přizpůsobení vašich zkušeností. Zakázáním této možnosti se nepřihlásíte a vaše data již nebudou shromažďována."
   },
   "app.settings.privacy.telemetry.title": {
     "message": "Telemetrie"
@@ -2976,7 +2976,7 @@
     "message": "Tato nastavení se změnila jinde"
   },
   "app.settings.synced-options.game-settings.custom-empty": {
-    "message": "Nastavení přidaná mody se objeví zde poté, co je Modrinth v jedné z vašich instancí najde."
+    "message": "Nastavení přidaná mody se objeví zde poté, co je the mod library v jedné z vašich instancí najde."
   },
   "app.settings.synced-options.game-settings.description": {
     "message": "Používejte stejné možnosti hry ve vašich instancích."
@@ -3117,13 +3117,13 @@
     "message": "MINECON Earth 2017"
   },
   "app.skins.section.modrinth": {
-    "message": "Modrinth"
+    "message": "The mod library"
   },
   "app.skins.section.modrinth-pride": {
-    "message": "Modrinth Pride"
+    "message": "The mod library Pride"
   },
   "app.skins.section.modrinth-pride.tooltip": {
-    "message": "Tyto skiny jsi obdržel za přispění do sbírky Modrinth Pride behěm Pride měsíce."
+    "message": "Tyto skiny jsi obdržel za přispění do sbírky the mod library Pride behěm Pride měsíce."
   },
   "app.skins.section.mounts-of-mayhem": {
     "message": "Mounts of Mayhem"
@@ -3150,7 +3150,7 @@
     "message": "Výběr skinu"
   },
   "app.survey.body": {
-    "message": "Mohli byste prosím odpovědět na pár otázek ohledně vašich zkušeností s Moon Rise Client?"
+    "message": "Mohli byste prosím odpovědět na pár otázek ohledně vašich zkušeností s MoonRise Client?"
   },
   "app.survey.footer": {
     "message": "Tato zpětná vazba půjde přímo k týmu Modrinthu a pomůže při budoucích aktualizacích!"
@@ -3162,16 +3162,16 @@
     "message": "Zapoj se do ankety"
   },
   "app.survey.title": {
-    "message": "Ahoj Modrinth uživateli!"
+    "message": "Ahoj the mod library uživateli!"
   },
   "app.update-popup.body.download-complete": {
-    "message": "Stahování Moon Rise Client v{version} bylo dokončeno. Aktualizujte ji znovunačtením nebo se automaticky aktualizuje po zavření."
+    "message": "Stahování MoonRise Client v{version} bylo dokončeno. Aktualizujte ji znovunačtením nebo se automaticky aktualizuje po zavření."
   },
   "app.update-popup.body.linux": {
-    "message": "Moon Rise Client v{version} je k dispozici. Aktualizujte ji pomocí svého správce balíčků, abyste získali nejnovější funkce a opravy!"
+    "message": "MoonRise Client v{version} je k dispozici. Aktualizujte ji pomocí svého správce balíčků, abyste získali nejnovější funkce a opravy!"
   },
   "app.update-popup.body.metered": {
-    "message": "Moon Rise Client v{version} je nyní k dispozici! Protože jste v měřené síti, nebyla stažena automaticky."
+    "message": "MoonRise Client v{version} je nyní k dispozici! Protože jste v měřené síti, nebyla stažena automaticky."
   },
   "app.update-popup.changelog": {
     "message": "Seznam změn"
@@ -3216,7 +3216,7 @@
     "message": "Stiskněte <shortcut>N</shortcut> pro rychlé vytvoření instance"
   },
   "app.welcome-screen.title": {
-    "message": "Vítejte v Moon Rise Client"
+    "message": "Vítejte v MoonRise Client"
   },
   "app.world.server-modal.placeholder-address": {
     "message": "priklad.modrinth.gg"
@@ -3306,7 +3306,7 @@
     "message": "{title} - {count}"
   },
   "friends.sign-in-to-add-friends": {
-    "message": "<link>Přihlas se k Modrinth účtu</link>, abys mohl přidávat přátele a vidět, co hrají!"
+    "message": "<link>Přihlas se k the mod library účtu</link>, abys mohl přidávat přátele a vidět, co hrají!"
   },
   "installation-settings.shared-instance.unlinking-button": {
     "message": "Odpojování..."
@@ -3663,10 +3663,10 @@
     "message": "Znovu otevřít prohlížeč"
   },
   "modal.modrinth-account-required.sign-in-button": {
-    "message": "Přihlásit se do Modrinth"
+    "message": "Přihlásit se do the mod library"
   },
   "modal.modrinth-account-required.sign-in-heading": {
-    "message": "Přihlaste se k Modrinth účtu"
+    "message": "Přihlaste se k the mod library účtu"
   },
   "modal.modrinth-account-required.signing-in-header": {
     "message": "Přihlášení"

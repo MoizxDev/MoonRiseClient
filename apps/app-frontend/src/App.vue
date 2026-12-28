@@ -527,7 +527,7 @@ const messages = defineMessages({
 	},
 	launcherUpdateAvailableText: {
 		id: 'astralrinth.app.launcher-update.available.text',
-		defaultMessage: 'New version of Moon Rise Client is available for download.',
+		defaultMessage: 'New version of MoonRise Client is available for download.',
 	},
 	launcherUpdateAvailableAction: {
 		id: 'astralrinth.app.launcher-update.available.action',
@@ -1657,19 +1657,6 @@ provideAppUpdateDownloadProgress(appUpdateDownload)
 				<ImageIcon />
 				<span class="toolbar-label">{{ formatMessage(messages.screenshots) }}</span>
 			</NavButton>
-			<NavButton
-				v-tooltip.bottom="formatMessage(messages.modrinthHosting)"
-				to="/hosting/manage"
-				:is-primary="(r) => r.path === '/hosting/manage' || r.path === '/hosting/manage/'"
-				:is-subpage="
-					(r) =>
-						(r.path.startsWith('/hosting/manage/') && r.path !== '/hosting/manage/') ||
-						((r.path.startsWith('/browse') || r.path.startsWith('/project')) && r.query.sid)
-				"
-			>
-				<ServerStackIcon />
-				<span class="toolbar-label">{{ formatMessage(messages.modrinthHosting) }}</span>
-			</NavButton>
 			<suspense>
 				<QuickInstanceSwitcher>
 					<NavButton
@@ -1688,70 +1675,6 @@ provideAppUpdateDownloadProgress(appUpdateDownload)
 			>
 				<SettingsIcon :class="{ 'text-brand': isUpdateAvailable }" />
 				<span class="toolbar-label">{{ formatMessage(commonMessages.settingsLabel) }}</span>
-			</NavButton>
-			<IconButton
-				v-if="credentials === undefined"
-				v-tooltip.bottom="profileButtonTooltip"
-				type="quiet"
-				size="xl"
-				disabled
-				class="pointer-events-none"
-				:label="formatMessage(messages.loadingProfile)"
-			>
-				<SpinnerIcon class="animate-spin" />
-			</IconButton>
-			<TeleportOverflowMenu
-				v-else-if="credentials?.user"
-				v-tooltip.bottom="profileButtonTooltip"
-				type="quiet"
-				size="xl"
-				:label="formatMessage(messages.modrinthAccount)"
-				:options="modrinthAccountMenuOptions"
-				placement="bottom-end"
-				:distance="4"
-				class="brightness-100 hover:!brightness-100 focus-visible:!brightness-100"
-			>
-				<Avatar
-					:src="credentials?.user?.avatar_url"
-					alt=""
-					size="32px"
-					circle
-					no-shadow
-					class="pointer-events-none !size-8"
-				/>
-				<template
-					v-for="account in accountSwitcherAccounts"
-					:key="account.user_id"
-					#[account.optionId]
-				>
-					<Avatar :src="account.user.avatar_url" size="1.25rem" aria-hidden="true" circle />
-					{{ account.user.username }}
-					<UserRoleIcon :role="account.user.role" />
-				</template>
-			</TeleportOverflowMenu>
-			<TeleportOverflowMenu
-				v-else-if="accountSwitcherAccounts.length > 0"
-				v-tooltip.bottom="profileButtonTooltip"
-				type="quiet"
-				size="xl"
-				:label="formatMessage(messages.signInToModrinthAccount)"
-				:options="accountSwitcherOptions"
-				placement="bottom-end"
-				:distance="4"
-			>
-				<LogInIcon class="!text-brand" />
-				<template
-					v-for="account in accountSwitcherAccounts"
-					:key="account.user_id"
-					#[account.optionId]
-				>
-					<Avatar :src="account.user.avatar_url" size="1.25rem" aria-hidden="true" circle />
-					{{ account.user.username }}
-					<UserRoleIcon :role="account.user.role" />
-				</template>
-			</TeleportOverflowMenu>
-			<NavButton v-else v-tooltip.bottom="profileButtonTooltip" :to="() => requestSignIn()">
-				<LogInIcon class="text-brand" />
 			</NavButton>
 		</div>
 		<AppTitleBar

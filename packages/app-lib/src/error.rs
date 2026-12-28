@@ -144,7 +144,7 @@ pub enum ErrorKind {
     SharedInstancesApiError,
 
     #[error(
-        "The {provider_name} authentication library is not installed or corrupted. Install it from Moon Rise Client settings before launching Minecraft."
+        "The {provider_name} authentication library is not installed or corrupted. Install it from MoonRise Client settings before launching Minecraft."
     )]
     ExternalAuthLibraryNotInstalled {
         provider_name: String,
@@ -154,7 +154,7 @@ pub enum ErrorKind {
     SharedInstanceFileNotAllowed(String),
 
     #[error(
-        "a newer version of this shared instance was pushed from another Moon Rise Client installation"
+        "a newer version of this shared instance was pushed from another MoonRise Client installation"
     )]
     SharedInstanceOwnerBehind,
 

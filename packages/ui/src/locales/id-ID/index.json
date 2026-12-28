@@ -42,7 +42,7 @@
     "defaultMessage": "Hasil tidak ditemukan untuk pencarian Anda!"
   },
   "browse.offline": {
-    "defaultMessage": "Anda saat ini luring. Sambungkan ke internet untuk menelusuri Modrinth!"
+    "defaultMessage": "Anda saat ini luring. Sambungkan ke internet untuk menelusuri the mod library!"
   },
   "browse.search.placeholder": {
     "defaultMessage": "Cari {projectType}..."
@@ -165,7 +165,7 @@
     "defaultMessage": "Buka di folder"
   },
   "button.open-in-modrinth": {
-    "defaultMessage": "Buka di Modrinth"
+    "defaultMessage": "Buka di the mod library"
   },
   "button.play": {
     "defaultMessage": "Mainkan"
@@ -1380,16 +1380,16 @@
     "defaultMessage": "Berkas-berkas selalu diperbarui ketika server berubah"
   },
   "modal.open-in-app.get-app": {
-    "defaultMessage": "Dapatkan Moon Rise Client"
+    "defaultMessage": "Dapatkan MoonRise Client"
   },
   "modal.open-in-app.opening-automatically": {
-    "defaultMessage": "Moon Rise Client akan buka secara otomatis..."
+    "defaultMessage": "MoonRise Client akan buka secara otomatis..."
   },
   "modal.open-in-app.title": {
-    "defaultMessage": "Membuka Moon Rise Client"
+    "defaultMessage": "Membuka MoonRise Client"
   },
   "modal.open-in-app.why-use": {
-    "defaultMessage": "Mengapa harus Moon Rise Client?"
+    "defaultMessage": "Mengapa harus MoonRise Client?"
   },
   "notification.error.title": {
     "defaultMessage": "Terjadi kesalahan"
@@ -1419,7 +1419,7 @@
     "defaultMessage": "Moderator"
   },
   "omorphia.component.badge.label.modrinth-team": {
-    "defaultMessage": "Tim Modrinth"
+    "defaultMessage": "Tim the mod library"
   },
   "omorphia.component.badge.label.pending": {
     "defaultMessage": "Menunggu"
@@ -2091,7 +2091,7 @@
     "defaultMessage": "Proyek Anda memiliki beberapa lingkungan"
   },
   "project.settings.environment.notice.review-options.description": {
-    "defaultMessage": "Kamu baru saja memperbaiki sistem Lingkungan di Modrinth dan pilihan baru kini tersedia. Mohon pastikan untuk memilih pilihan yang benar dan klik 'Verifikasi' bila Anda selesai!"
+    "defaultMessage": "Kamu baru saja memperbaiki sistem Lingkungan di the mod library dan pilihan baru kini tersedia. Mohon pastikan untuk memilih pilihan yang benar dan klik 'Verifikasi' bila Anda selesai!"
   },
   "project.settings.environment.notice.review-options.title": {
     "defaultMessage": "Mohon tinjau pilihan di bawah"
@@ -2367,7 +2367,7 @@
     "defaultMessage": "Lokasi manakah yang Anda inginkan untuk server Anda?"
   },
   "servers.region.region-unsupported": {
-    "defaultMessage": "Wilayah tidak terdaftar? <link>Beri tahu kami di mana Anda ingin melihat Modrinth Hosting untuk kedepannya!</link>"
+    "defaultMessage": "Wilayah tidak terdaftar? <link>Beri tahu kami di mana Anda ingin melihat Hosting untuk kedepannya!</link>"
   },
   "settings.account.title": {
     "defaultMessage": "Akun dan keamanan"

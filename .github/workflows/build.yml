@@ -1,4 +1,4 @@
-name: Build Moon Rise Client
+name: Build MoonRise Client
 on:
   push:
     branches: [main]
@@ -10,6 +10,7 @@ jobs:
     timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
+      - run: choco install unzip -y
       - uses: jdx/mise-action@v3
       - run: cp packages/app-lib/.env.prod packages/app-lib/.env
         shell: bash

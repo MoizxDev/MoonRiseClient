@@ -122,7 +122,7 @@ const messages = defineMessages({
 	inviteFriendsDescription: {
 		id: 'servers.setup.onboarding.step.invite-friends.description',
 		defaultMessage:
-			'Invite friends to your server with a link and let them join in one click from the Moon Rise Client.',
+			'Invite friends to your server with a link and let them join in one click from the MoonRise Client.',
 	},
 })
 

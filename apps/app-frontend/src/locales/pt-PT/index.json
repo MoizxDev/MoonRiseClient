@@ -75,7 +75,7 @@
     "message": "A instalação do Minecraft falhou"
   },
   "app.action-bar.install.summary.modrinth-unreachable": {
-    "message": "Não foi possível carregar o Modrinth"
+    "message": "Não foi possível carregar o the mod library"
   },
   "app.action-bar.install.summary.no-write-permission": {
     "message": "Sem autorização para editar"
@@ -147,7 +147,7 @@
     "message": "Ocultar crachá"
   },
   "app.appearance-settings.minimize-launcher.description": {
-    "message": "Minimizar a Moon Rise Client quando o Minecraft iniciar."
+    "message": "Minimizar a MoonRise Client quando o Minecraft iniciar."
   },
   "app.appearance-settings.minimize-launcher.title": {
     "message": "Minimizar app"
@@ -171,7 +171,7 @@
     "message": "Esconder barra lateral direita"
   },
   "app.appearance-settings.unknown-pack-warning.description": {
-    "message": "Mostrar um aviso de segurança antes de instalar um Modrinth Pack (.mrpack) que não esteja alojado no Modrinth."
+    "message": "Mostrar um aviso de segurança antes de instalar um the mod library Pack (.mrpack) que não esteja alojado no Modrinth."
   },
   "app.appearance-settings.unknown-pack-warning.title": {
     "message": "Avisar-me antes de instalar modpacks desconhecidos"
@@ -189,7 +189,7 @@
     "message": "Início e conteúdo"
   },
   "app.behavior-settings.refocus-on-game-close.description": {
-    "message": "Trazer o Modrinth para primeiro plano ao sair do Minecraft."
+    "message": "Trazer o the mod library para primeiro plano ao sair do Minecraft."
   },
   "app.behavior-settings.refocus-on-game-close.title": {
     "message": "Reativar a aplicação quando o Minecraft for encerrado"
@@ -201,7 +201,7 @@
     "message": "Use estas configurações de comportamento em todos os lugares em que estiver conectado. Desative esta opção para manter configurações separadas neste dispositivo."
   },
   "app.behavior-settings.sync-across-devices.signed-out-tooltip": {
-    "message": "Registe-se com uma conta Modrinth para sincronizar as definições."
+    "message": "Registe-se com uma conta the mod library para sincronizar as definições."
   },
   "app.behavior-settings.sync-across-devices.title": {
     "message": "Sincronizar o comportamento entre dispositivos"
@@ -432,7 +432,7 @@
     "message": "Utilize estas definições de funcionalidades em todos os locais onde estiver com a sua conta iniciada. Desative esta opção para manter definições distintas neste dispositivo."
   },
   "app.features-settings.sync-across-devices.signed-out-tooltip": {
-    "message": "Inicie sessão numa conta Modrinth para sincronizar as definições."
+    "message": "Inicie sessão numa conta the mod library para sincronizar as definições."
   },
   "app.features-settings.sync-across-devices.title": {
     "message": "Funcionalidades de sincronização entre dispositivos"
@@ -465,13 +465,13 @@
     "message": "Ver instância"
   },
   "app.hosting.update-required.description": {
-    "message": "Precisas de atualizar para usar Modrinth Hosting a partir da aplicação Modrinth"
+    "message": "Precisas de atualizar para usar Hosting a partir da aplicação the mod library"
   },
   "app.hosting.update-required.download": {
     "message": "Transfere para atualizar"
   },
   "app.hosting.update-required.title": {
-    "message": "É necessária uma atualização da aplicação Modrinth"
+    "message": "É necessária uma atualização da aplicação the mod library"
   },
   "app.install.phase.downloading_content": {
     "message": "Baixando conteúdo"
@@ -741,13 +741,13 @@
     "message": "Iniciar sessão como"
   },
   "app.instance.shared-instance-wrong-account.signed-out-header": {
-    "message": "Tens de entrar na tua conta Modrinth"
+    "message": "Tens de entrar na tua conta the mod library"
   },
   "app.instance.shared-instance-wrong-account.user-admonition-body-v2": {
     "message": "para receber atualizações para esta instância partilhada"
   },
   "app.instance.shared-instance-wrong-account.warning-header": {
-    "message": "Estás a usar a conta Modrinth errada"
+    "message": "Estás a usar a conta the mod library errada"
   },
   "app.instance.shortcut.created": {
     "message": "Atalho criado"
@@ -942,7 +942,7 @@
     "message": "Instalar"
   },
   "app.modal.install-to-play.invite-warning": {
-    "message": "Este convite foi criado por outro utilizador do Modrinth, não pelo Modrinth. Aceite convites apenas de pessoas em quem confia."
+    "message": "Este convite foi criado por outro utilizador do the mod library, não pelo Modrinth. Aceite convites apenas de pessoas em quem confia."
   },
   "app.modal.install-to-play.mod-count": {
     "message": "{count, plural, one {mod} other {mods}}"
@@ -984,16 +984,16 @@
     "message": "Início"
   },
   "app.nav.modrinth-account": {
-    "message": "Conta Modrinth"
+    "message": "Conta the mod library"
   },
   "app.nav.screenshots": {
     "message": "Capturas de ecrã"
   },
   "app.nav.sign-in-to-modrinth-account": {
-    "message": "Inicie sessão no Modrinth"
+    "message": "Inicie sessão no the mod library"
   },
   "app.nav.upgrade-to-modrinth-plus": {
-    "message": "Atualizar para o Modrinth+"
+    "message": "Atualizar para o the mod library+"
   },
   "app.navigation.home": {
     "message": "Página inicial"
@@ -1137,13 +1137,13 @@
     "message": "macOS"
   },
   "app.settings.privacy.discord-rich-presence.description": {
-    "message": "Mostrar a aplicação Modrinth como a sua atividade atual no Discord. Isto não afeta o Rich Presence adicionado às instâncias pelos mods. É necessário reiniciar a aplicação."
+    "message": "Mostrar a aplicação the mod library como a sua atividade atual no Discord. Isto não afeta o Rich Presence adicionado às instâncias pelos mods. É necessário reiniciar a aplicação."
   },
   "app.settings.privacy.discord-rich-presence.title": {
     "message": "Presença avançada no Discord"
   },
   "app.settings.privacy.telemetry.description": {
-    "message": "A Modrinth recolhe dados analíticos e de utilização anonimizados para melhorar a experiência dos nossos utilizadores e personalizar a sua experiência. Ao desativar esta opção, está a optar por não participar e os seus dados deixarão de ser recolhidos."
+    "message": "A the mod library recolhe dados analíticos e de utilização anonimizados para melhorar a experiência dos nossos utilizadores e personalizar a sua experiência. Ao desativar esta opção, está a optar por não participar e os seus dados deixarão de ser recolhidos."
   },
   "app.settings.privacy.telemetry.title": {
     "message": "Telemetria"
@@ -1350,7 +1350,7 @@
     "message": "O seu pedido de skin não pôde ser guardado."
   },
   "app.skins.section.modrinth": {
-    "message": "Modrinth"
+    "message": "The mod library"
   },
   "app.skins.title": {
     "message": "Seletor de cor de pele"
@@ -1359,13 +1359,13 @@
     "message": "Pode removê-lo apenas desta instância ou de todas as instâncias sincronizadas. Se o remover apenas desta instância, as substituições serão ativadas e esta instância deixará de receber as alterações sincronizadas para estes tipos de conteúdo."
   },
   "app.update-popup.body.download-complete": {
-    "message": "Moon Rise Client v{version} acabou de ser transferida. Recarrega para atualizar agora, ou automaticamente quando fechares a Moon Rise Client."
+    "message": "MoonRise Client v{version} acabou de ser transferida. Recarrega para atualizar agora, ou automaticamente quando fechares a MoonRise Client."
   },
   "app.update-popup.body.linux": {
-    "message": "Moon Rise Client v{version} está disponível. Usa o teu gestor de pacotes para atualizar e receber as correções e recursos mais recentes!"
+    "message": "MoonRise Client v{version} está disponível. Usa o teu gestor de pacotes para atualizar e receber as correções e recursos mais recentes!"
   },
   "app.update-popup.body.metered": {
-    "message": "Moon Rise Client v{version} está disponível! Como estás numa rede com tráfego limitado, não a transferimos automaticamente."
+    "message": "MoonRise Client v{version} está disponível! Como estás numa rede com tráfego limitado, não a transferimos automaticamente."
   },
   "app.update-popup.changelog": {
     "message": "Lista de alterações"
@@ -1419,7 +1419,7 @@
     "message": "Insere o nome do utilizador no Modrinth..."
   },
   "friends.add-friend.username.title": {
-    "message": "Qual é o nome de utilizador do teu amigo no Modrinth?"
+    "message": "Qual é o nome de utilizador do teu amigo no the mod library?"
   },
   "friends.add-friends-to-share": {
     "message": "<link>Adiciona amigos</link> para ver o que estão a jogar!"
@@ -1461,10 +1461,10 @@
     "message": "{title} - {count}"
   },
   "friends.sign-in-to-add-friends": {
-    "message": "<link>Inicia a sessão com uma conta Modrinth</link> para adicionar amigos e ver o que estão a jogar!"
+    "message": "<link>Inicia a sessão com uma conta the mod library</link> para adicionar amigos e ver o que estão a jogar!"
   },
   "installation-settings.unpublish-shared-instance.modal.admonition-body": {
-    "message": "Isto elimina a instância partilhada dos servidores da Modrinth. As pessoas que a estiverem a utilizar na aplicação Modrinth deixarão de receber atualizações, mas a sua instância local e o seu conteúdo permanecerão neste dispositivo."
+    "message": "Isto elimina a instância partilhada dos servidores da Modrinth. As pessoas que a estiverem a utilizar na aplicação the mod library deixarão de receber atualizações, mas a sua instância local e o seu conteúdo permanecerão neste dispositivo."
   },
   "instance.action.create-shortcut": {
     "message": "Criar atalho"
@@ -1722,10 +1722,10 @@
     "message": "Conta necessária"
   },
   "modal.modrinth-account-required.sign-in-button": {
-    "message": "Inicie sessão no Modrinth"
+    "message": "Inicie sessão no the mod library"
   },
   "modal.modrinth-account-required.sign-in-heading": {
-    "message": "Inicie sessão numa conta Modrinth"
+    "message": "Inicie sessão numa conta the mod library"
   },
   "search.filter.locked.instance": {
     "message": "Fornecido pela instância"

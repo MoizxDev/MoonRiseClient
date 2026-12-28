@@ -65,7 +65,7 @@ const currentOS = ref('')
 const blacklistBeginPrefixes = ['dev', 'nightly']
 
 export async function fetchRemote(): Promise<void> {
-	// Moon Rise Client: update checks are turned off
+	// MoonRise Client: update checks are turned off
 	if (Date.now() > 0) return
 
 	currentOS.value = (await getOS()).toLowerCase()

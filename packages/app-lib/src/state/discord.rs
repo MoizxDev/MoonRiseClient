@@ -5,55 +5,29 @@ use std::{
 };
 
 use discord_rich_presence::{
-    activity::{Activity, Assets, Button, Timestamps}, // This code is modified by AstralRinth
+    activity::{Activity, Assets, Timestamps}, // This code is modified by AstralRinth
     DiscordIpc, DiscordIpcClient,
 };
-use rand::seq::IndexedRandom;
 use sqlx::SqlitePool;
 use tokio::sync::RwLock;
 
 use crate::state::ProcessManager;
 use crate::util::astralrinth::utils;
 
+/// Paste your Discord Application ID between the quotes
+const DISCORD_APP_ID: &str = "1587152540355797107";
+
 pub struct DiscordGuard {
     client: Arc<RwLock<DiscordIpcClient>>,
     connected: Arc<AtomicBool>,
 }
 
-pub(crate) const ACTIVE_STATE: [&str; 12] = [
-    "Explores",
-    "Travels with",
-    "Pirating",
-    "Investigating the",
-    "Engaged in",
-    "Conducting",
-    "Charting",
-    "Raiding",
-    "Navigating through",
-    "Hunting treasures in",
-    "Mapping",
-    "Uncovering secrets of",
-];
-pub(crate) const INACTIVE_STATE: [&str; 12] = [
-    "Idling...",
-    "Waiting for the pirate team...",
-    "Taking a break...",
-    "Resting...",
-    "On standby...",
-    "In a holding pattern...",
-    "Watching the stars...",
-    "Sharpening the cutlass...",
-    "Checking the compass...",
-    "Planning the next voyage...",
-    "Guarding the treasure map...",
-    "Listening to sea shanties...",
-];
 
 impl DiscordGuard {
     /// Initialize discord IPC client, and attempt to connect to it
     /// If it fails, it will still return a DiscordGuard, but the client will be unconnected
     pub fn init() -> crate::Result<DiscordGuard> {
-        let dipc = DiscordIpcClient::new("1190718475832918136");
+        let dipc = DiscordIpcClient::new(DISCORD_APP_ID);
 
         Ok(DiscordGuard {
             client: Arc::new(RwLock::new(dipc)),
@@ -65,8 +39,8 @@ impl DiscordGuard {
     /// This MUST be called first in any client method that requires a connection, because those can PANIC if the client is not connected
     /// (No connection is different than a failed connection, the latter will not panic and can be retried)
     pub async fn retry_if_not_ready(&self) -> bool {
-        // Moon Rise Client: Discord is off until a Discord app is set up
-        if true {
+        // MoonRise Client: Discord stays off until an Application ID is set
+        if DISCORD_APP_ID.is_empty() {
             return false;
         }
 
@@ -120,7 +94,7 @@ impl DiscordGuard {
         let launcher =
             utils::read_package_json().expect("Failed to read package.json");
 
-        let build_info = format!("AR • v{}", launcher.version);
+        let build_info = format!("MoonRise Client v{}", launcher.version);
 
         let time = SystemTime::now()
             .duration_since(UNIX_EPOCH)
@@ -130,16 +104,10 @@ impl DiscordGuard {
             .state(msg)
             .assets(
                 Assets::new()
-                    .large_image("astralrinth_logo")
+                    .large_image("moonrise_logo")
                     .large_text(&build_info),
             )
-            .buttons(vec![Button::new(
-                "Get launcher",
-                "",
-            ), Button::new(
-				"Support",
-				""
-			)])
+            .details("MoonRise Client")
             .timestamps(Timestamps::new().start(time));
 
         // Attempt to set the activity
@@ -200,7 +168,7 @@ impl DiscordGuard {
         }
 
 		let selected_phrase =
-			INACTIVE_STATE.choose(&mut rand::rng()).unwrap();
+			&"In the launcher";
 		self.set_activity(selected_phrase, reconnect_if_fail, pool)
 			.await?;
         Ok(())

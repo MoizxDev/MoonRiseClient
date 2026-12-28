@@ -41,11 +41,11 @@ const selectedInstallerUrl = computed(() => selectedInstaller.value?.browser_dow
 const messages = defineMessages({
 	updateHeader: {
 		id: 'astralrinth.app.launcher-update-modal.update.header',
-		defaultMessage: 'Moon Rise Client launcher update',
+		defaultMessage: 'MoonRise Client launcher update',
 	},
 	updateTitle: {
 		id: 'astralrinth.app.launcher-update-modal.update.title',
-		defaultMessage: 'A new version of the Moon Rise Client launcher is available.',
+		defaultMessage: 'A new version of the MoonRise Client launcher is available.',
 	},
 	updateDescription: {
 		id: 'astralrinth.app.launcher-update-modal.update.description',
@@ -119,7 +119,7 @@ const messages = defineMessages({
 	},
 	errorDescription: {
 		id: 'astralrinth.app.launcher-update-modal.error.description',
-		defaultMessage: 'Moon Rise Client could not download the update file from the server.',
+		defaultMessage: 'MoonRise Client could not download the update file from the server.',
 	},
 	errorHelpText: {
 		id: 'astralrinth.app.launcher-update-modal.error.help-text',
@@ -127,7 +127,7 @@ const messages = defineMessages({
 	},
 	errorHelpLink: {
 		id: 'astralrinth.app.launcher-update-modal.error.help-link',
-		defaultMessage: 'Moon Rise Client repository releases',
+		defaultMessage: 'MoonRise Client repository releases',
 	},
 	errorHelpSuffix: {
 		id: 'astralrinth.app.launcher-update-modal.error.help-suffix',
@@ -135,7 +135,7 @@ const messages = defineMessages({
 	},
 	localVersion: {
 		id: 'astralrinth.app.launcher-update-modal.error.local-version',
-		defaultMessage: 'Local Moon Rise Client:',
+		defaultMessage: 'Local MoonRise Client:',
 	},
 	closeAction: {
 		id: 'astralrinth.app.launcher-update-modal.error.close-action',
@@ -258,7 +258,7 @@ defineExpose({
 				</div>
 				<Combobox
 					v-model="selectedInstallerName"
-					name="Moon Rise Client launcher installer"
+					name="MoonRise Client launcher installer"
 					:options="
 						availableInstallers.map((installer) => ({
 							value: installer.name,

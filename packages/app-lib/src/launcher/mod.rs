@@ -27,7 +27,6 @@ use chrono::Utc;
 use minecraft_meta_manifest as d;
 use minecraft_meta_manifest::fabriclike::{LoaderVersion, Manifest};
 use minecraft_meta_manifest::minecraft::{LoggingSide, RuleAction};
-use rand::seq::IndexedRandom; // This code is modified by AstralRinth
 use serde::Deserialize;
 use sqlx::SqlitePool;
 use std::future::Future;
@@ -43,7 +42,6 @@ pub mod download;
 pub(crate) mod profile;
 pub mod quick_play_version;
 
-use crate::state::ACTIVE_STATE;
 
 // All nones -> disallowed
 // 1+ true -> allowed
@@ -1300,12 +1298,15 @@ pub async fn launch_minecraft(
     }
 
     // This code is modified by AstralRinth
-    let selected_phrase = ACTIVE_STATE.choose(&mut rand::rng()).unwrap();
-    let _ = state
+        let _ = state
         .presence
         .discord_rpc
 		.set_activity(
-			&format!("{} {}", selected_phrase, instance.name),
+			&format!(
+				"Playing Minecraft {} ({})",
+				content_set.game_version,
+				content_set.loader.as_str()
+			),
 			true,
 			&state.pool,
 		)

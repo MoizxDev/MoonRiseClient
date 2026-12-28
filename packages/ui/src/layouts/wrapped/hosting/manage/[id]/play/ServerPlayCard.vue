@@ -81,12 +81,12 @@ const copied = ref(false)
 const messages = defineMessages({
 	playWithAppTitle: {
 		id: 'servers.play.card.app.title',
-		defaultMessage: 'Play with Moon Rise Client',
+		defaultMessage: 'Play with MoonRise Client',
 	},
 	playWithAppDescription: {
 		id: 'servers.play.card.app.description',
 		defaultMessage:
-			'The easiest way to play is with the Moon Rise Client, which automatically installs all the required content for you and the players on your server.',
+			'The easiest way to play is with the MoonRise Client, which automatically installs all the required content for you and the players on your server.',
 	},
 	playServerButton: {
 		id: 'servers.play.card.app.play-button',

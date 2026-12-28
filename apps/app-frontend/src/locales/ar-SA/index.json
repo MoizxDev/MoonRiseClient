@@ -75,7 +75,7 @@
     "message": "فشل إعداد Minecraft"
   },
   "app.action-bar.install.summary.modrinth-unreachable": {
-    "message": "تعذّر الاتصال بـ Modrinth"
+    "message": "تعذّر الاتصال بـ the mod library"
   },
   "app.action-bar.install.summary.no-write-permission": {
     "message": "لا يوجد إذن للكتابة"
@@ -147,7 +147,7 @@
     "message": "إخفاء الاسم"
   },
   "app.appearance-settings.minimize-launcher.description": {
-    "message": "تصغير تطبيق Modrinth عند تشغيل Minecraft."
+    "message": "تصغير تطبيق the mod library عند تشغيل Minecraft."
   },
   "app.appearance-settings.minimize-launcher.title": {
     "message": "تصغير التطبيق"
@@ -171,7 +171,7 @@
     "message": "قم بإخفاء الشريط الجانبي الأيمن"
   },
   "app.appearance-settings.unknown-pack-warning.description": {
-    "message": "إظهار تحذير أمان قبل تثبيت مودباك Modrinth (.mrpack) غير المستضاف على Modrinth."
+    "message": "إظهار تحذير أمان قبل تثبيت مودباك the mod library (.mrpack) غير المستضاف على Modrinth."
   },
   "app.appearance-settings.unknown-pack-warning.title": {
     "message": "أخبرني قبل تثبيت المودباكات غير المعروفة"
@@ -189,7 +189,7 @@
     "message": "الصفحة الرئيسية والمحتوى"
   },
   "app.behavior-settings.refocus-on-game-close.description": {
-    "message": "اظهر تطبيق Modrinth عند الخروج من ماينكرافت."
+    "message": "اظهر تطبيق the mod library عند الخروج من ماينكرافت."
   },
   "app.behavior-settings.refocus-on-game-close.title": {
     "message": "اعد التركيز علي التطبيق عندما تغلق ماينكرافت"
@@ -444,7 +444,7 @@
     "message": "هذا الخِيار يزامن اعداداتك عبر جميع الأجهزة المسجل الدخول إليها. أطفئه لجعل اعداداتك محفوظة علي هذا الجهاز فقط."
   },
   "app.features-settings.sync-across-devices.signed-out-tooltip": {
-    "message": "تسجيل الدخول إلى حساب Modrinth لمزامنة الإعدادات."
+    "message": "تسجيل الدخول إلى حساب the mod library لمزامنة الإعدادات."
   },
   "app.features-settings.sync-across-devices.title": {
     "message": "مزامنة الإعدادات عبر الأجهزة"
@@ -486,16 +486,16 @@
     "message": "عرض النسخة"
   },
   "app.hosting.update-required.description": {
-    "message": "يجب عليك التحديث لاستخدام Modrinth Hosting بواسطة تطبيق Modrinth"
+    "message": "يجب عليك التحديث لاستخدام Hosting بواسطة تطبيق the mod library"
   },
   "app.hosting.update-required.download": {
     "message": "نزّل للتحديث"
   },
   "app.hosting.update-required.rinthbot-alt": {
-    "message": "بوت Modrinth المتحمّس"
+    "message": "بوت the mod library المتحمّس"
   },
   "app.hosting.update-required.title": {
-    "message": "يلزم تحديث تطبيق Modrinth"
+    "message": "يلزم تحديث تطبيق the mod library"
   },
   "app.install.phase.downloading_content": {
     "message": "جارٍ تنزيل المحتوى"
@@ -819,7 +819,7 @@
     "message": "لتلقي التحديثات لهذه النسخة المشتركة."
   },
   "app.instance.shared-instance-wrong-account.warning-header": {
-    "message": "أنت تستخدم حساب Modrinth الخاطئ"
+    "message": "أنت تستخدم حساب the mod library الخاطئ"
   },
   "app.instance.shortcut.created": {
     "message": "تم إنشاء الاختصار"
@@ -1236,7 +1236,7 @@
     "message": "تثبيت"
   },
   "app.modal.install-to-play.invite-warning": {
-    "message": "تم إنشاء هذه الدعوة بواسطة مستخدم Modrinth آخر، وليس Modrinth. لا تقبل الدعوات إلا من الأشخاص الذين تثق بهم فقط."
+    "message": "تم إنشاء هذه الدعوة بواسطة مستخدم the mod library آخر، وليس Modrinth. لا تقبل الدعوات إلا من الأشخاص الذين تثق بهم فقط."
   },
   "app.modal.install-to-play.invite-warning-with-creator": {
     "message": "تم إنشاء دعوة الانضمام هذه بواسطة <creator>{username}</creator>، وليس بواسطة Modrinth. لا تقبل الدعوات إلا من أشخاص تثق بهم."
@@ -1272,7 +1272,7 @@
     "message": "لطلبات الدعم، تواصل مع <support-link>فريق الدعم</support-link>. وللإبلاغ عن الأخطاء، أنشئ <github-link>بلاغًا على GitHub</github-link>."
   },
   "app.modal.install-to-play.reviewed-files": {
-    "message": "الملفات التي لم يتم نشرها على Modrinth لا يتم مراجعتها."
+    "message": "الملفات التي لم يتم نشرها على the mod library لا يتم مراجعتها."
   },
   "app.modal.install-to-play.shared-instance": {
     "message": "النماذج المشتركة"
@@ -1341,10 +1341,10 @@
     "message": "جاري تحميل الملف الشخصي..."
   },
   "app.nav.modrinth-account": {
-    "message": "حساب Modrinth"
+    "message": "حساب the mod library"
   },
   "app.nav.modrinth-hosting": {
-    "message": "استضافة Modrinth"
+    "message": "استضافة the mod library"
   },
   "app.nav.remove-account": {
     "message": "إزالة الحساب"
@@ -1359,7 +1359,7 @@
     "message": "تبديل الحساب"
   },
   "app.nav.upgrade-to-modrinth-plus": {
-    "message": "الترقية إلى Modrinth+"
+    "message": "الترقية إلى the mod library+"
   },
   "app.nav.view-profile": {
     "message": "عرض الملف الشخصي"
@@ -1575,7 +1575,7 @@
     "message": "تصدير ZIP"
   },
   "app.screenshots.selection.global-export-filename": {
-    "message": "Modrinth screenshots.zip"
+    "message": "The mod library screenshots.zip"
   },
   "app.screenshots.selection.instance-export-filename": {
     "message": "{instance} screenshots.zip"
@@ -1605,7 +1605,7 @@
     "message": "الاقدم"
   },
   "app.settings.app-version": {
-    "message": "Moon Rise Client {version}"
+    "message": "MoonRise Client {version}"
   },
   "app.settings.default-instance-options.environment-variables.description": {
     "message": "متغيرات البيئة المحددة عند تشغيل النسخة."
@@ -2706,13 +2706,13 @@
     "message": "macOS"
   },
   "app.settings.privacy.discord-rich-presence.description": {
-    "message": "إظهار تطبيق Modrinth كنشاطك الحالي على Discord. لا يؤثر هذا على الـ Rich Presence المُضاف للنسخ بواسطة المودات. يتطلب إعادة تشغيل التطبيق."
+    "message": "إظهار تطبيق the mod library كنشاطك الحالي على Discord. لا يؤثر هذا على الـ Rich Presence المُضاف للنسخ بواسطة المودات. يتطلب إعادة تشغيل التطبيق."
   },
   "app.settings.privacy.discord-rich-presence.title": {
     "message": "Discord Rich Presence"
   },
   "app.settings.privacy.telemetry.description": {
-    "message": "يجمع Modrinth بيانات تحليلات واستخدام مجهولة الهوية لتحسين تجربة المستخدم وتخصيص تجربتك. عند تعطيل هذا الخيار، فإنك تلغي الاشتراك ولن يتم جمع بياناتك بعد الآن."
+    "message": "يجمع the mod library بيانات تحليلات واستخدام مجهولة الهوية لتحسين تجربة المستخدم وتخصيص تجربتك. عند تعطيل هذا الخيار، فإنك تلغي الاشتراك ولن يتم جمع بياناتك بعد الآن."
   },
   "app.settings.privacy.telemetry.title": {
     "message": "بيانات قياس الاستخدام"
@@ -3240,13 +3240,13 @@
     "message": "MINECON Earth 2017"
   },
   "app.skins.section.modrinth": {
-    "message": "Modrinth"
+    "message": "The mod library"
   },
   "app.skins.section.modrinth-pride": {
-    "message": "فخر Modrinth"
+    "message": "فخر the mod library"
   },
   "app.skins.section.modrinth-pride.tooltip": {
-    "message": "لقد حصلت على هذه أشكال الشخصيات مقابل تبرعك لحملة جمع التبرعات التي نظمتها Modrinth Pride خلال شهر الفخر."
+    "message": "لقد حصلت على هذه أشكال الشخصيات مقابل تبرعك لحملة جمع التبرعات التي نظمتها the mod library Pride خلال شهر الفخر."
   },
   "app.skins.section.mounts-of-mayhem": {
     "message": "جبال الفوضى"
@@ -3282,10 +3282,10 @@
     "message": "تشغيل"
   },
   "app.survey.body": {
-    "message": "هل تمانع في الإجابة على بضعة أسئلة حول تجربتك مع تطبيق Modrinth؟"
+    "message": "هل تمانع في الإجابة على بضعة أسئلة حول تجربتك مع تطبيق the mod library؟"
   },
   "app.survey.footer": {
-    "message": "ستنتقل هذه الملاحظات مباشرة إلى فريق Modrinth وتساعد في توجيه التحديثات القادمة!أهلاً بك يا مستخدم Modrinth!"
+    "message": "ستنتقل هذه الملاحظات مباشرة إلى فريق the mod library وتساعد في توجيه التحديثات القادمة!أهلاً بك يا مستخدم the mod library!"
   },
   "app.survey.no-thanks": {
     "message": "لا شكراً"
@@ -3294,7 +3294,7 @@
     "message": "شارك في الاستطلاع"
   },
   "app.survey.title": {
-    "message": "أهلاً بك يا مستخدم Modrinth!"
+    "message": "أهلاً بك يا مستخدم the mod library!"
   },
   "app.sync-instances-update.choose-source.data-packs": {
     "message": "اختر النسخة التي تود نسخ أشرطة أدوات الإبداع المحفوظة منها. تُستخدم هذه الأشرطة فقط للمزامنة الأولية، ويمكنك تعديلها من أي نسخة بعد ذلك."
@@ -3381,13 +3381,13 @@
     "message": "حزم الموارد المتزامنة"
   },
   "app.update-popup.body.download-complete": {
-    "message": "انتهى تنزيل تطبيق Modrinth v{version}. أعد التحميل للتحديث الآن، أو تلقائيًا عند إغلاق تطبيق Modrinth."
+    "message": "انتهى تنزيل تطبيق the mod library v{version}. أعد التحميل للتحديث الآن، أو تلقائيًا عند إغلاق تطبيق Modrinth."
   },
   "app.update-popup.body.linux": {
-    "message": "يتوفر الآن Moon Rise Client v{version}. استخدم مدير الحزم لتحديث التطبيق والحصول على أحدث الميزات والإصلاحات!"
+    "message": "يتوفر الآن MoonRise Client v{version}. استخدم مدير الحزم لتحديث التطبيق والحصول على أحدث الميزات والإصلاحات!"
   },
   "app.update-popup.body.metered": {
-    "message": "تطبيق Modrinth v{version} متاح الآن! وبما أنك متصل بشبكة مقيّدة، لم نقم بتنزيله تلقائيًا."
+    "message": "تطبيق the mod library v{version} متاح الآن! وبما أنك متصل بشبكة مقيّدة، لم نقم بتنزيله تلقائيًا."
   },
   "app.update-popup.changelog": {
     "message": "سجل التغيير"
@@ -3432,7 +3432,7 @@
     "message": "اضغط <shortcut>N</shortcut> لإنشاء نسخة سريع"
   },
   "app.welcome-screen.title": {
-    "message": "مرحبًا بك في Moon Rise Client"
+    "message": "مرحبًا بك في MoonRise Client"
   },
   "app.world.server-modal.placeholder-address": {
     "message": "(example.modrinth.gg)"
@@ -3504,7 +3504,7 @@
     "message": "أدخل اسم مستخدم Modrinth..."
   },
   "friends.add-friend.username.title": {
-    "message": "ما اسم مستخدم صديقك في Modrinth؟"
+    "message": "ما اسم مستخدم صديقك في the mod library؟"
   },
   "friends.add-friends-to-share": {
     "message": "<link>أضف أصدقاء</link> لمعرفة ما الذي يلعبونه!"
@@ -3549,7 +3549,7 @@
     "message": "{title} - {count}"
   },
   "friends.sign-in-to-add-friends": {
-    "message": "<link>سجّل الدخول إلى حساب Modrinth</link> لإضافة الأصدقاء ومعرفة ما الذي يلعبونه!"
+    "message": "<link>سجّل الدخول إلى حساب the mod library</link> لإضافة الأصدقاء ومعرفة ما الذي يلعبونه!"
   },
   "installation-settings.shared-instance.linked-title": {
     "message": "النسخة المشتركة المرتبطة"
@@ -3564,7 +3564,7 @@
     "message": "جاري إلغاء الربط..."
   },
   "installation-settings.shared-instance.unpublish-description": {
-    "message": "إزالة هذه النسخة المُشاركة من Modrinth والتوقف عن إرسال التحديثات لأي شخص يستخدمها. لن تتأثر نسختك المحلية."
+    "message": "إزالة هذه النسخة المُشاركة من the mod library والتوقف عن إرسال التحديثات لأي شخص يستخدمها. لن تتأثر نسختك المحلية."
   },
   "installation-settings.unlink-shared-instance.modal.admonition-body": {
     "message": "هذا يؤثر فقط على نسختك المحلية. سيبقى المحتوى المثبت على هذا الجهاز، ولن تتأثر النسخة المُشاركة أو الأشخاص الآخرون الذين يستخدمونها."
@@ -3576,7 +3576,7 @@
     "message": "إلغاء ربط النسخة المُشاركة"
   },
   "installation-settings.unpublish-shared-instance.modal.admonition-body": {
-    "message": "سيؤدي هذا إلى حذف النسخة المُشاركة من خوادم Modrinth. سيتوقف الأشخاص الذين يستخدمونها على تطبيق Modrinth عن تلقي التحديثات، ولكن ستظل نسختك المحلية ومحتواها على هذا الجهاز."
+    "message": "سيؤدي هذا إلى حذف النسخة المُشاركة من خوادم Modrinth. سيتوقف الأشخاص الذين يستخدمونها على تطبيق the mod library عن تلقي التحديثات، ولكن ستظل نسختك المحلية ومحتواها على هذا الجهاز."
   },
   "instance.action.create-shortcut": {
     "message": "إنشاء اختصار"
@@ -4125,10 +4125,10 @@
     "message": "افتح المتصفح مرة أخرى"
   },
   "modal.modrinth-account-required.sign-in-button": {
-    "message": "تسجيل الدخول إلى Modrinth"
+    "message": "تسجيل الدخول إلى the mod library"
   },
   "modal.modrinth-account-required.sign-in-heading": {
-    "message": "تسجيل الدخول إلى حساب Modrinth"
+    "message": "تسجيل الدخول إلى حساب the mod library"
   },
   "modal.modrinth-account-required.signing-in-header": {
     "message": "جار تسجيل الدخول"
@@ -4146,7 +4146,7 @@
     "message": "تسجيل الدخول إلى ماين كرافت"
   },
   "onboarding-checklist.login-modrinth": {
-    "message": "تسجيل الدخول إلى Modrinth"
+    "message": "تسجيل الدخول إلى the mod library"
   },
   "onboarding-checklist.title": {
     "message": "ابدأ ألان"

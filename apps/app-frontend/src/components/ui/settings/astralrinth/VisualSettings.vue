@@ -29,7 +29,7 @@ const messages = defineMessages({
 	pageDescription: {
 		id: 'astralrinth.app.settings.visual.description',
 		defaultMessage:
-			'Customize the visual effects used by Moon Rise Client without changing the selected theme.',
+			'Customize the visual effects used by MoonRise Client without changing the selected theme.',
 	},
 	liquidGlassTitle: {
 		id: 'astralrinth.app.settings.visual.liquid-glass.title',
@@ -59,7 +59,7 @@ const messages = defineMessages({
 	note: {
 		id: 'astralrinth.app.settings.visual.note',
 		defaultMessage:
-			'Liquid Glass is an Moon Rise Client visual override. Your selected color theme and all app interactions remain unchanged.',
+			'Liquid Glass is an MoonRise Client visual override. Your selected color theme and all app interactions remain unchanged.',
 	},
 })
 

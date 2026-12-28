@@ -102,7 +102,7 @@ const tabCategories = defineMessages({
 	},
 	astralrinth: {
 		id: 'astralrinth.app.settings.sidebar.label.astralrinth',
-		defaultMessage: 'Moon Rise Client',
+		defaultMessage: 'MoonRise Client',
 	},
 })
 
@@ -397,7 +397,7 @@ const messages = defineMessages({
 	},
 	appVersion: {
 		id: 'app.settings.app-version',
-		defaultMessage: 'Moon Rise Client {version}',
+		defaultMessage: 'MoonRise Client {version}',
 	},
 	macos: {
 		id: 'app.settings.operating-system.macos',

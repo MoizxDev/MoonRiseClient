@@ -57,7 +57,7 @@ export async function fetchAstralRinthNews(
 
 	if (!response.ok) {
 		throw new AstralRinthNewsError(
-			`Moon Rise Client news request failed (HTTP ${response.status})`,
+			`MoonRise Client news request failed (HTTP ${response.status})`,
 			response.status,
 		)
 	}
@@ -69,11 +69,11 @@ export async function fetchAstralRinthNews(
 		if (signal?.aborted || !(error instanceof SyntaxError)) {
 			throw error
 		}
-		throw new AstralRinthNewsError('Moon Rise Client news response is not valid JSON', response.status)
+		throw new AstralRinthNewsError('MoonRise Client news response is not valid JSON', response.status)
 	}
 
 	if (!Array.isArray(data) || !data.every(isNewsArticle)) {
-		throw new AstralRinthNewsError('Moon Rise Client news response is invalid', response.status)
+		throw new AstralRinthNewsError('MoonRise Client news response is invalid', response.status)
 	}
 
 	return data

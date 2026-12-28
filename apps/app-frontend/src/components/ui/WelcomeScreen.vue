@@ -15,7 +15,7 @@ const { formatMessage } = useVIntl()
 const messages = defineMessages({
 	welcomeTitle: {
 		id: 'app.welcome-screen.title',
-		defaultMessage: 'Welcome to Moon Rise Client',
+		defaultMessage: 'Welcome to MoonRise Client',
 	},
 	welcomeDescription: {
 		id: 'app.welcome-screen.description',

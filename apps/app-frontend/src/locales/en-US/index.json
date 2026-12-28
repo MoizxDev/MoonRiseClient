@@ -78,7 +78,7 @@
     "message": "Minecraft setup failed"
   },
   "app.action-bar.install.summary.modrinth-unreachable": {
-    "message": "Couldn't reach Modrinth"
+    "message": "Couldn't reach the mod library"
   },
   "app.action-bar.install.summary.no-write-permission": {
     "message": "No permission to write"
@@ -150,7 +150,7 @@
     "message": "Hide nametag"
   },
   "app.appearance-settings.minimize-launcher.description": {
-    "message": "Minimize Moon Rise Client when Minecraft starts."
+    "message": "Minimize MoonRise Client when Minecraft starts."
   },
   "app.appearance-settings.minimize-launcher.title": {
     "message": "Minimize app"
@@ -174,7 +174,7 @@
     "message": "Hide right sidebar"
   },
   "app.appearance-settings.unknown-pack-warning.description": {
-    "message": "Show a safety warning before installing a Modrinth Pack (.mrpack) that isn't hosted on Modrinth."
+    "message": "Show a safety warning before installing a the mod library Pack (.mrpack) that isn't hosted on Modrinth."
   },
   "app.appearance-settings.unknown-pack-warning.title": {
     "message": "Warn me before installing unknown modpacks"
@@ -198,7 +198,7 @@
 		"message": "Close"
 	},
 	"app.icon-editor.apply-icons-modal.description": {
-		"message": "Create custom icons for your instances right in Moon Rise Client. Mix and match backgrounds with symbols from Minecraft and popular mods!"
+		"message": "Create custom icons for your instances right in MoonRise Client. Mix and match backgrounds with symbols from Minecraft and popular mods!"
 	},
 	"app.icon-editor.apply-icons-modal.instances-without-icons": {
 		"message": "{count, plural, one {# instance doesn’t} other {# instances don’t}} have icons yet. Want us to give {count, plural, one {it} other {them}} random ones to get started?"
@@ -231,7 +231,7 @@
     "message": "View update"
   },
   "astralrinth.app.launcher-update.available.text": {
-    "message": "New version of Moon Rise Client is available for download."
+    "message": "New version of MoonRise Client is available for download."
   },
   "astralrinth.app.launcher-update.fetch-unavailable.text": {
     "message": "Could not verify the launcher build commit, so update availability cannot be checked."
@@ -291,7 +291,7 @@
     "message": "Version"
   },
   "astralrinth.app.settings.sidebar.label.astralrinth": {
-    "message": "Moon Rise Client"
+    "message": "MoonRise Client"
   },
   "astralrinth.app.settings.tabs.external-auth-libraries": {
     "message": "Authentication libraries"
@@ -300,7 +300,7 @@
     "message": "Visual"
   },
   "astralrinth.app.settings.visual.description": {
-    "message": "Customize the visual effects used by Moon Rise Client without changing the selected theme."
+    "message": "Customize the visual effects used by MoonRise Client without changing the selected theme."
   },
 	"astralrinth.app.settings.visual.glass-level.matte": {
 		"message": "Matte"
@@ -321,7 +321,7 @@
     "message": "Liquid Glass"
   },
   "astralrinth.app.settings.visual.note": {
-    "message": "Liquid Glass is an Moon Rise Client visual override. Your selected color theme and all app interactions remain unchanged."
+    "message": "Liquid Glass is an MoonRise Client visual override. Your selected color theme and all app interactions remain unchanged."
   },
   "astralrinth.app.settings.visual.title": {
     "message": "Visual"
@@ -339,7 +339,7 @@
     "message": "Analytics"
   },
   "astralrinth.app.settings.updates.description": {
-    "message": "Inspect the Moon Rise Client release channel, distribution status, and update-provider diagnostics."
+    "message": "Inspect the MoonRise Client release channel, distribution status, and update-provider diagnostics."
   },
 	"astralrinth.app.settings.updates.os": {
 		"message": "Operating system"
@@ -417,13 +417,13 @@
     "message": "Close"
   },
   "astralrinth.app.launcher-update-modal.error.description": {
-    "message": "Moon Rise Client could not download the update file from the server."
+    "message": "MoonRise Client could not download the update file from the server."
   },
   "astralrinth.app.launcher-update-modal.error.header": {
     "message": "Could not download the update"
   },
   "astralrinth.app.launcher-update-modal.error.help-link": {
-    "message": "Moon Rise Client repository releases"
+    "message": "MoonRise Client repository releases"
   },
   "astralrinth.app.launcher-update-modal.error.help-suffix": {
     "message": "if a newer release is available there."
@@ -432,7 +432,7 @@
     "message": "You can try downloading it manually from"
   },
   "astralrinth.app.launcher-update-modal.error.local-version": {
-    "message": "Local Moon Rise Client:"
+    "message": "Local MoonRise Client:"
   },
   "astralrinth.app.launcher-update-modal.error.title": {
     "message": "Download failed"
@@ -447,7 +447,7 @@
     "message": "Download update"
   },
   "astralrinth.app.launcher-update-modal.update.header": {
-    "message": "Moon Rise Client launcher update"
+    "message": "MoonRise Client launcher update"
   },
   "astralrinth.app.launcher-update-modal.update.installer-description": {
     "message": "Choose the installer package you want to continue with."
@@ -486,16 +486,16 @@
     "message": "Select an installer"
   },
   "astralrinth.app.launcher-update-modal.update.title": {
-    "message": "A new version of the Moon Rise Client launcher is available."
+    "message": "A new version of the MoonRise Client launcher is available."
   },
 	"astralrinth.app.news.empty": {
-		"message": "No Moon Rise Client news yet."
+		"message": "No MoonRise Client news yet."
 	},
 	"astralrinth.app.news.error": {
-		"message": "Could not load Moon Rise Client news."
+		"message": "Could not load MoonRise Client news."
 	},
 	"astralrinth.app.news.loading": {
-		"message": "Loading Moon Rise Client news…"
+		"message": "Loading MoonRise Client news…"
 	},
 	"astralrinth.app.news.rate-limited": {
 		"message": "Too many requests."
@@ -510,7 +510,7 @@
 		"message": "Go to"
 	},
 	"astralrinth.app.news.title": {
-		"message": "Moon Rise Client news"
+		"message": "MoonRise Client news"
 	},
   "astralrinth.app.minecraft-account.error.input-offline.description": {
     "message": "An error occurred while adding the offline account. Please follow the instructions below."
@@ -573,7 +573,7 @@
     "message": "Home and content"
   },
   "app.behavior-settings.hidden-instances.description": {
-    "message": "Instances you've hidden from your library on this device. Hidden instances aren't synced with your Modrinth account."
+    "message": "Instances you've hidden from your library on this device. Hidden instances aren't synced with your the mod library account."
   },
   "app.behavior-settings.hidden-instances.empty": {
     "message": "You haven't hidden any instances yet."
@@ -588,7 +588,7 @@
     "message": "Hidden instances"
   },
   "app.behavior-settings.refocus-on-game-close.description": {
-    "message": "Bring Moon Rise Client to the foreground when Minecraft exits."
+    "message": "Bring MoonRise Client to the foreground when Minecraft exits."
   },
   "app.behavior-settings.refocus-on-game-close.title": {
     "message": "Refocus app when Minecraft closes"
@@ -600,7 +600,7 @@
     "message": "Use these behavior settings everywhere you're signed in. Turn this off to keep separate settings on this device."
   },
   "app.behavior-settings.sync-across-devices.signed-out-tooltip": {
-    "message": "Sign into a Modrinth account to sync settings."
+    "message": "Sign into an online account to sync settings."
   },
   "app.behavior-settings.sync-across-devices.title": {
     "message": "Sync behavior across devices"
@@ -861,7 +861,7 @@
     "message": "Use these feature settings everywhere you're signed in. Turn this off to keep separate settings on this device."
   },
   "app.features-settings.sync-across-devices.signed-out-tooltip": {
-    "message": "Sign into a Modrinth account to sync settings."
+    "message": "Sign into an online account to sync settings."
   },
   "app.features-settings.sync-across-devices.title": {
     "message": "Sync features across devices"
@@ -903,16 +903,16 @@
     "message": "View instance"
   },
   "app.hosting.update-required.description": {
-    "message": "You need to update to use Modrinth Hosting through Moon Rise Client"
+    "message": "You need to update to use Hosting through MoonRise Client"
   },
   "app.hosting.update-required.download": {
     "message": "Download to update"
   },
   "app.hosting.update-required.rinthbot-alt": {
-    "message": "Excited Modrinth Bot"
+    "message": "Excited the mod library Bot"
   },
   "app.hosting.update-required.title": {
-    "message": "Moon Rise Client update required"
+    "message": "MoonRise Client update required"
   },
   "app.install.phase.downloading_content": {
     "message": "Downloading content"
@@ -1020,7 +1020,7 @@
     "message": "Your changes haven't been shared yet"
   },
   "app.instance.admonitions.shared-instance.owner-update-body": {
-    "message": "You pushed an update to this shared instance from another Moon Rise Client installation. Download the latest changes to keep managing it from here."
+    "message": "You pushed an update to this shared instance from another MoonRise Client installation. Download the latest changes to keep managing it from here."
   },
   "app.instance.admonitions.shared-instance.owner-update-button": {
     "message": "Download update"
@@ -1272,13 +1272,13 @@
     "message": "Sign in as"
   },
   "app.instance.shared-instance-wrong-account.signed-out-header": {
-    "message": "You need to sign in to Modrinth"
+    "message": "You need to sign in to the mod library"
   },
   "app.instance.shared-instance-wrong-account.user-admonition-body-v2": {
     "message": "to receive updates for this shared instance."
   },
   "app.instance.shared-instance-wrong-account.warning-header": {
-    "message": "You are using the wrong Modrinth account"
+    "message": "You are using the wrong online account"
   },
   "app.instance.shortcut.created": {
     "message": "Shortcut created"
@@ -1773,7 +1773,7 @@
     "message": "Library"
   },
   "app.library.unpublish-and-leave-shared-instances.modal.admonition-body": {
-    "message": "{unpublishCount, plural, one {The # shared instance you own will be deleted from Modrinth's servers, and people using it} other {The # shared instances you own will be deleted from Modrinth's servers, and people using them}} will stop receiving updates. {leaveCount, plural, one {You'll lose access to the other shared instance and need a new invite to rejoin it.} other {You'll lose access to the other # shared instances and need a new invite to rejoin them.}} All of them will be removed from your library."
+    "message": "{unpublishCount, plural, one {The # shared instance you own will be deleted from the mod library's servers, and people using it} other {The # shared instances you own will be deleted from the mod library's servers, and people using them}} will stop receiving updates. {leaveCount, plural, one {You'll lose access to the other shared instance and need a new invite to rejoin it.} other {You'll lose access to the other # shared instances and need a new invite to rejoin them.}} All of them will be removed from your library."
   },
   "app.library.unpublish-and-leave-shared-instances.modal.admonition-header": {
     "message": "Unpublishing and leaving shared instances"
@@ -1782,7 +1782,7 @@
     "message": "Unpublish and leave {count} shared instances"
   },
   "app.library.unpublish-shared-instance.modal.admonition-body": {
-    "message": "{count, plural, one {This deletes the shared instance from Modrinth's servers. People using it in the Moon Rise Client will stop receiving updates, and it will be removed from your library.} other {This deletes these shared instances from Modrinth's servers. People using them in the Moon Rise Client will stop receiving updates, and they will be removed from your library.}}"
+    "message": "{count, plural, one {This deletes the shared instance from the mod library's servers. People using it in the MoonRise Client will stop receiving updates, and it will be removed from your library.} other {This deletes these shared instances from the mod library's servers. People using them in the MoonRise Client will stop receiving updates, and they will be removed from your library.}}"
   },
   "app.library.unpublish-shared-instance.modal.admonition-header": {
     "message": "{count, plural, one {Unpublishing shared instance} other {Unpublishing # shared instances}}"
@@ -1818,7 +1818,7 @@
     "message": "Install"
   },
   "app.modal.install-to-play.invite-warning": {
-    "message": "This invite was created by another Modrinth user, not Modrinth. Only accept invites from people you trust."
+    "message": "This invite was created by another the mod library user, not Modrinth. Only accept invites from people you trust."
   },
   "app.modal.install-to-play.invite-warning-with-creator": {
     "message": "This invite was created by <creator>{username}</creator>, not Modrinth. Only accept invites from people you trust."
@@ -1857,7 +1857,7 @@
     "message": "For support requests, contact our <support-link>support team</support-link>. For bug reports, open a <github-link>GitHub issue</github-link>."
   },
   "app.modal.install-to-play.reviewed-files": {
-    "message": "Files that aren't published to Modrinth aren't reviewed."
+    "message": "Files that aren't published to the mod library aren't reviewed."
   },
   "app.modal.install-to-play.shared-instance": {
     "message": "Shared instance"
@@ -1896,7 +1896,7 @@
     "message": "Pushed from another installation"
   },
   "app.modal.update-to-play.owner-description": {
-    "message": "These changes were pushed from another Moon Rise Client installation. Unpushed changes to shared content on this installation will be replaced."
+    "message": "These changes were pushed from another MoonRise Client installation. Unpushed changes to shared content on this installation will be replaced."
   },
   "app.modal.update-to-play.owner-header": {
     "message": "Update available"
@@ -1935,10 +1935,10 @@
     "message": "Loading profile..."
   },
   "app.nav.modrinth-account": {
-    "message": "Modrinth account"
+    "message": "online account"
   },
   "app.nav.modrinth-hosting": {
-    "message": "Modrinth Hosting"
+    "message": "Hosting"
   },
   "app.nav.remove-account": {
     "message": "Remove account"
@@ -1947,13 +1947,13 @@
     "message": "Screenshots"
   },
   "app.nav.sign-in-to-modrinth-account": {
-    "message": "Sign into Modrinth"
+    "message": "Sign into the mod library"
   },
   "app.nav.switch-account": {
     "message": "Switch account"
   },
   "app.nav.upgrade-to-modrinth-plus": {
-    "message": "Upgrade to Modrinth+"
+    "message": "Upgrade to the mod library+"
   },
   "app.nav.view-profile": {
     "message": "View profile"
@@ -2169,7 +2169,7 @@
     "message": "Export ZIP"
   },
   "app.screenshots.selection.global-export-filename": {
-    "message": "Modrinth screenshots.zip"
+    "message": "The mod library screenshots.zip"
   },
   "app.screenshots.selection.instance-export-filename": {
     "message": "{instance} screenshots.zip"
@@ -2214,7 +2214,7 @@
     "message": "Share servers with friends"
   },
   "app.settings.app-version": {
-    "message": "Moon Rise Client {version}"
+    "message": "MoonRise Client {version}"
   },
   "app.settings.default-instance-options.environment-variables.description": {
     "message": "Environment variables set when launching an instance."
@@ -2481,7 +2481,7 @@
     "message": "Some of your instances cannot use this setting"
   },
   "app.settings.game-options.compatibility.reason.launcher-controlled": {
-    "message": "This setting is managed by Modrinth’s launch settings."
+    "message": "This setting is managed by the mod library’s launch settings."
   },
   "app.settings.game-options.custom-value.placeholder": {
     "message": "Enter a value"
@@ -3315,13 +3315,13 @@
     "message": "macOS"
   },
   "app.settings.privacy.discord-rich-presence.description": {
-    "message": "Show Moon Rise Client as your current activity on Discord. This does not affect Rich Presence added to instances by mods. Requires an app restart."
+    "message": "Show MoonRise Client as your current activity on Discord. This does not affect Rich Presence added to instances by mods. Requires an app restart."
   },
   "app.settings.privacy.discord-rich-presence.title": {
     "message": "Discord Rich Presence"
   },
   "app.settings.privacy.telemetry.description": {
-    "message": "Modrinth collects anonymized analytics and usage data to improve our user experience and customize your experience. By disabling this option, you opt out and your data will no longer be collected."
+    "message": "The mod library collects anonymized analytics and usage data to improve our user experience and customize your experience. By disabling this option, you opt out and your data will no longer be collected."
   },
   "app.settings.privacy.telemetry.title": {
     "message": "Telemetry"
@@ -3360,10 +3360,10 @@
     "message": "Change to default"
   },
   "app.settings.resource-management.app-directory.description": {
-    "message": "Where Moon Rise Client stores instances and other files. Changes take effect after restarting the app."
+    "message": "Where MoonRise Client stores instances and other files. Changes take effect after restarting the app."
   },
   "app.settings.resource-management.app-directory.modal.admonition-body": {
-    "message": "You won't be able to use Moon Rise Client while we move your data. This may take a while."
+    "message": "You won't be able to use MoonRise Client while we move your data. This may take a while."
   },
   "app.settings.resource-management.app-directory.modal.admonition-header": {
     "message": "All your files will be moved"
@@ -3426,13 +3426,13 @@
     "message": "Failed to copy path"
   },
   "app.settings.resource-management.app-directory.pending": {
-    "message": "Your app directory will move to {path} the next time Moon Rise Client opens."
+    "message": "Your app directory will move to {path} the next time MoonRise Client opens."
   },
   "app.settings.resource-management.app-directory.title": {
     "message": "App directory"
   },
   "app.settings.resource-management.debug-info.description": {
-    "message": "Export app logs and diagnostic data to a ZIP file to share with Moon Rise Client support."
+    "message": "Export app logs and diagnostic data to a ZIP file to share with MoonRise Client support."
   },
   "app.settings.resource-management.debug-info.export": {
     "message": "Export debug info"
@@ -3594,7 +3594,7 @@
     "message": "These settings changed elsewhere"
   },
   "app.settings.synced-options.game-settings.custom-empty": {
-    "message": "Settings added by mods will appear here after Moon Rise Client finds them in one of your instances."
+    "message": "Settings added by mods will appear here after MoonRise Client finds them in one of your instances."
   },
   "app.settings.synced-options.game-settings.description": {
     "message": "Use the same game options across your instances."
@@ -3921,13 +3921,13 @@
     "message": "MINECON Earth 2017"
   },
   "app.skins.section.modrinth": {
-    "message": "Modrinth"
+    "message": "The mod library"
   },
   "app.skins.section.modrinth-pride": {
-    "message": "Modrinth Pride"
+    "message": "The mod library Pride"
   },
   "app.skins.section.modrinth-pride.tooltip": {
-    "message": "You received these skins for donating to a Modrinth Pride fundraiser during Pride Month."
+    "message": "You received these skins for donating to a the mod library Pride fundraiser during Pride Month."
   },
   "app.skins.section.mounts-of-mayhem": {
     "message": "Mounts of Mayhem"
@@ -3966,10 +3966,10 @@
     "message": "Moving your app directory..."
   },
   "app.survey.body": {
-    "message": "Would you mind answering a few questions about your experience with Moon Rise Client?"
+    "message": "Would you mind answering a few questions about your experience with MoonRise Client?"
   },
   "app.survey.footer": {
-    "message": "This feedback will go directly to the Modrinth team and help guide future updates!"
+    "message": "This feedback will go directly to the the mod library team and help guide future updates!"
   },
   "app.survey.no-thanks": {
     "message": "No thanks"
@@ -3978,7 +3978,7 @@
     "message": "Take survey"
   },
   "app.survey.title": {
-    "message": "Hey there Modrinth user!"
+    "message": "Hey there the mod library user!"
   },
   "app.sync-instances-update.choose-source.data-packs": {
     "message": "Choose which instance to copy your data packs from. These packs are only used for the initial sync, and you can edit them from any instance afterward."
@@ -4065,13 +4065,13 @@
     "message": "Synced resource packs"
   },
   "app.update-popup.body.download-complete": {
-    "message": "Moon Rise Client v{version} has finished downloading. Reload to update now, or automatically when you close Moon Rise Client."
+    "message": "MoonRise Client v{version} has finished downloading. Reload to update now, or automatically when you close MoonRise Client."
   },
   "app.update-popup.body.linux": {
-    "message": "Moon Rise Client v{version} is available. Use your package manager to update for the latest features and fixes!"
+    "message": "MoonRise Client v{version} is available. Use your package manager to update for the latest features and fixes!"
   },
   "app.update-popup.body.metered": {
-    "message": "Moon Rise Client v{version} is available now! Since you're on a metered network, we didn't automatically download it."
+    "message": "MoonRise Client v{version} is available now! Since you're on a metered network, we didn't automatically download it."
   },
   "app.update-popup.changelog": {
     "message": "Changelog"
@@ -4122,7 +4122,7 @@
     "message": "Skip"
   },
   "app.welcome-screen.title": {
-    "message": "Welcome to Moon Rise Client"
+    "message": "Welcome to MoonRise Client"
   },
   "app.world.server-modal.placeholder-address": {
     "message": "example.modrinth.gg"
@@ -4191,10 +4191,10 @@
     "message": "It may be different from their Minecraft username!"
   },
   "friends.add-friend.username.placeholder": {
-    "message": "Enter Modrinth username..."
+    "message": "Enter the mod library username..."
   },
   "friends.add-friend.username.title": {
-    "message": "What's your friend's Modrinth username?"
+    "message": "What's your friend's the mod library username?"
   },
   "friends.add-friends-to-share": {
     "message": "<link>Add friends</link> to see what they're playing!"
@@ -4239,10 +4239,10 @@
     "message": "{title} - {count}"
   },
   "friends.sign-in-to-add-friends": {
-    "message": "<link>Sign in to a Modrinth account</link> to add friends and see what they're playing!"
+    "message": "<link>Sign in to an online account</link> to add friends and see what they're playing!"
   },
   "hosting.play.account-changed": {
-    "message": "Your Modrinth account changed. Press Play server again to continue."
+    "message": "Your online account changed. Press Play server again to continue."
   },
   "hosting.play.no-address": {
     "message": "This server does not have a connection address yet."
@@ -4326,7 +4326,7 @@
     "message": "Unlinking..."
   },
   "installation-settings.shared-instance.unpublish-description": {
-    "message": "Remove this shared instance from Modrinth and stop sending updates to anyone using it. Your local instance will not be affected."
+    "message": "Remove this shared instance from the mod library and stop sending updates to anyone using it. Your local instance will not be affected."
   },
   "installation-settings.unlink-shared-instance.modal.admonition-body": {
     "message": "This only affects your local instance. Your installed content will stay on this device, and the shared instance and other people using it will not be affected."
@@ -4338,7 +4338,7 @@
     "message": "Unlink shared instance"
   },
   "installation-settings.unpublish-shared-instance.modal.admonition-body": {
-    "message": "This deletes the shared instance from Modrinth's servers. People using it in Moon Rise Client will stop receiving updates, but your local instance and its content will stay on this device."
+    "message": "This deletes the shared instance from the mod library's servers. People using it in MoonRise Client will stop receiving updates, but your local instance and its content will stay on this device."
   },
   "instance.action.create-shortcut": {
     "message": "Create shortcut"
@@ -4782,7 +4782,7 @@
     "message": "Network error"
   },
   "instance.shared-instance.owner-behind.text": {
-    "message": "A newer version was pushed from another Moon Rise Client installation. Download it, then try again."
+    "message": "A newer version was pushed from another MoonRise Client installation. Download it, then try again."
   },
   "instance.shared-instance.owner-behind.title": {
     "message": "Couldn't push update"
@@ -4953,7 +4953,7 @@
     "message": "Create an account"
   },
   "modal.modrinth-account-required.description": {
-    "message": "You'll need to sign into your Modrinth account before you can use this feature."
+    "message": "You'll need to sign into your online account before you can use this feature."
   },
   "modal.modrinth-account-required.header": {
     "message": "Account required"
@@ -4962,10 +4962,10 @@
     "message": "Open browser again"
   },
   "modal.modrinth-account-required.sign-in-button": {
-    "message": "Sign in to Modrinth"
+    "message": "Sign in to the mod library"
   },
   "modal.modrinth-account-required.sign-in-heading": {
-    "message": "Sign in to a Modrinth account"
+    "message": "Sign in to an online account"
   },
   "modal.modrinth-account-required.signing-in-header": {
     "message": "Signing in"
@@ -4983,7 +4983,7 @@
     "message": "Sign in to Minecraft"
   },
   "onboarding-checklist.login-modrinth": {
-    "message": "Sign in to Modrinth"
+    "message": "Sign in to the mod library"
   },
   "onboarding-checklist.title": {
     "message": "Getting started"

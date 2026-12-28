@@ -69,7 +69,7 @@ pub async fn authenticate_external_provider<R: Runtime>(
         EXTERNAL_OAUTH_WINDOW_LABEL,
         tauri::WebviewUrl::External(verification_url),
     )
-    .title("Sign into Moon Rise Client")
+    .title("Sign into MoonRise Client")
     .always_on_top(true)
     .center()
     .build()?;

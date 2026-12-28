@@ -33,7 +33,7 @@ function switchPage(page: number) {
 const messages = defineMessages({
 	title: {
 		id: 'astralrinth.app.news.title',
-		defaultMessage: 'Moon Rise Client news',
+		defaultMessage: 'MoonRise Client news',
 	},
 	recentNews: {
 		id: 'astralrinth.app.news.recent-available',

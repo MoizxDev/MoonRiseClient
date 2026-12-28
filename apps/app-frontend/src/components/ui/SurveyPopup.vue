@@ -36,7 +36,7 @@ const messages = defineMessages({
 	surveyBody: {
 		id: 'app.survey.body',
 		defaultMessage:
-			'Would you mind answering a few questions about your experience with Moon Rise Client?',
+			'Would you mind answering a few questions about your experience with MoonRise Client?',
 	},
 	surveyFooter: {
 		id: 'app.survey.footer',

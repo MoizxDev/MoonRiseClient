@@ -33,7 +33,7 @@ const messages = defineMessages({
 	pageDescription: {
 		id: 'astralrinth.app.settings.updates.description',
 		defaultMessage:
-			'Inspect the Moon Rise Client release channel, distribution status, and update-provider diagnostics.',
+			'Inspect the MoonRise Client release channel, distribution status, and update-provider diagnostics.',
 	},
 	analyticsTitle: {
 		id: 'astralrinth.app.settings.updates.analytics.title',

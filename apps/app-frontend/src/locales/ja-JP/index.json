@@ -204,7 +204,7 @@
     "message": "非表示にしたインスタンス"
   },
   "app.behavior-settings.refocus-on-game-close.description": {
-    "message": "Minecraftが終了したときに、Modrinth Appを前面に表示します。"
+    "message": "Minecraftが終了したときに、the mod library Appを前面に表示します。"
   },
   "app.behavior-settings.refocus-on-game-close.title": {
     "message": "Minecraftが閉じられたときにアプリをフォーカスする"
@@ -513,7 +513,7 @@
     "message": "インスタンスを表示"
   },
   "app.hosting.update-required.description": {
-    "message": "Modrinth Hostingを利用するには、Modrinth Appを更新してください"
+    "message": "The mod library Hostingを利用するには、the mod library Appを更新してください"
   },
   "app.hosting.update-required.download": {
     "message": "ダウンロードして更新"
@@ -522,7 +522,7 @@
     "message": "ワクワクしているModrinth Bot"
   },
   "app.hosting.update-required.title": {
-    "message": "Modrinth Appの更新が必要です"
+    "message": "The mod library Appの更新が必要です"
   },
   "app.install.phase.downloading_content": {
     "message": "コンテンツをダウンロード中"
@@ -1392,7 +1392,7 @@
     "message": "{count} 共有インスタンスを非公開にして終了"
   },
   "app.library.unpublish-shared-instance.modal.admonition-body": {
-    "message": "これにより{count, plural, =1 {} other {#件の}}共有インスタンスがModrinthのサーバーから削除されます。Modrinth Appでこれを使っている人は更新の受け取りが停止され、あなたのライブラリから削除されます。"
+    "message": "これにより{count, plural, =1 {} other {#件の}}共有インスタンスがModrinthのサーバーから削除されます。the mod library Appでこれを使っている人は更新の受け取りが停止され、あなたのライブラリから削除されます。"
   },
   "app.library.unpublish-shared-instance.modal.admonition-header": {
     "message": "{count, plural, =1 {} other {#件の}}共有インスタンスの公開を取り消す"
@@ -1548,7 +1548,7 @@
     "message": "Modrinthアカウント"
   },
   "app.nav.modrinth-hosting": {
-    "message": "Modrinth Hosting"
+    "message": "Hosting"
   },
   "app.nav.remove-account": {
     "message": "アカウントを削除"
@@ -1563,7 +1563,7 @@
     "message": "アカウントの切り替え"
   },
   "app.nav.upgrade-to-modrinth-plus": {
-    "message": "Modrinth+にアップグレード"
+    "message": "The mod library+にアップグレード"
   },
   "app.nav.view-profile": {
     "message": "プロフィールを表示"
@@ -1779,7 +1779,7 @@
     "message": "ZIPをエクスポート"
   },
   "app.screenshots.selection.global-export-filename": {
-    "message": "Modrinth screenshots.zip"
+    "message": "The mod library screenshots.zip"
   },
   "app.screenshots.selection.instance-export-filename": {
     "message": "{instance} screenshots.zip"
@@ -1824,7 +1824,7 @@
     "message": "フレンドとサーバーを共有する"
   },
   "app.settings.app-version": {
-    "message": "Moon Rise Client {version}"
+    "message": "MoonRise Client {version}"
   },
   "app.settings.default-instance-options.environment-variables.description": {
     "message": "インスタンス起動時に設定される環境変数"
@@ -2925,7 +2925,7 @@
     "message": "macOS"
   },
   "app.settings.privacy.discord-rich-presence.description": {
-    "message": "Discordの現在のプレイ中に Moon Rise Client を表示します。これはModによってインスタンスに追加されるRich Presenceには影響しません。適用にはアプリの再起動が必要です。"
+    "message": "Discordの現在のプレイ中に MoonRise Client を表示します。これはModによってインスタンスに追加されるRich Presenceには影響しません。適用にはアプリの再起動が必要です。"
   },
   "app.settings.privacy.discord-rich-presence.title": {
     "message": "Discord Rich Presence"
@@ -2970,7 +2970,7 @@
     "message": "デフォルトに戻す"
   },
   "app.settings.resource-management.app-directory.description": {
-    "message": "Modrinth Appがインスタンスやその他のファイルを保存する場所になります。"
+    "message": "The mod library Appがインスタンスやその他のファイルを保存する場所になります。"
   },
   "app.settings.resource-management.app-directory.modal.admonition-body": {
     "message": "データの移動中はModrinthアプリを使用できません。しばらく時間がかかる場合があります。"
@@ -3384,7 +3384,7 @@
     "message": "広告の詳細をコピー"
   },
   "app.settings.troubleshooting.report-ad.description": {
-    "message": "不適切または不適切な広告が表示されていますか？表示中にその詳細をコピーし、 <support>Modrinth Support</support>に送信してください。 私たちはそれを確認し削除いたします。"
+    "message": "不適切または不適切な広告が表示されていますか？表示中にその詳細をコピーし、 <support>the mod library Support</support>に送信してください。 私たちはそれを確認し削除いたします。"
   },
   "app.settings.troubleshooting.report-ad.no-ad.text": {
     "message": "広告が読み込まれるのを待ち、もう一度やり直してください。"
@@ -3549,10 +3549,10 @@
     "message": "MINECON Earth 2017"
   },
   "app.skins.section.modrinth": {
-    "message": "Modrinth"
+    "message": "The mod library"
   },
   "app.skins.section.modrinth-pride": {
-    "message": "Modrinth プライド"
+    "message": "The mod library プライド"
   },
   "app.skins.section.modrinth-pride.tooltip": {
     "message": "これらのスキンは、プライド月間中にModrinthのプライド募金活動に寄付したことで獲得したものです。"
@@ -3594,7 +3594,7 @@
     "message": "アプリディレクトリを移動しています…"
   },
   "app.survey.body": {
-    "message": "Moon Rise Client の使用感についての簡単なアンケートにご協力いただけますか？"
+    "message": "MoonRise Client の使用感についての簡単なアンケートにご協力いただけますか？"
   },
   "app.survey.footer": {
     "message": "このフィードバックはModrinthチームに直接届けられ、今後のアップデートの改善に役立てられます！"
@@ -3693,13 +3693,13 @@
     "message": "同期されたリソースパック"
   },
   "app.update-popup.body.download-complete": {
-    "message": "Moon Rise Client v{version} のダウンロードが完了しました。今すぐ更新するには再読み込みするか、Modrinth Appを閉じる際に自動更新されます。"
+    "message": "MoonRise Client v{version} のダウンロードが完了しました。今すぐ更新するには再読み込みするか、the mod library Appを閉じる際に自動更新されます。"
   },
   "app.update-popup.body.linux": {
-    "message": "Moon Rise Client v{version} が利用可能です。最新の機能と修正プログラムを入手するには、パッケージマネージャーを使用して更新してください！"
+    "message": "MoonRise Client v{version} が利用可能です。最新の機能と修正プログラムを入手するには、パッケージマネージャーを使用して更新してください！"
   },
   "app.update-popup.body.metered": {
-    "message": "Moon Rise Client v{version} が利用可能になりました！お使いのネットワークが従量制のため、自動ダウンロードは行っておりません。"
+    "message": "MoonRise Client v{version} が利用可能になりました！お使いのネットワークが従量制のため、自動ダウンロードは行っておりません。"
   },
   "app.update-popup.changelog": {
     "message": "更新履歴"

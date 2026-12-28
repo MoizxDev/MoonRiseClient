@@ -3117,13 +3117,13 @@
     "defaultMessage": "サーバーが変更したときにファイルを更新し続ける"
   },
   "modal.open-in-app.get-app": {
-    "defaultMessage": "Modrinth Appを入手する"
+    "defaultMessage": "The mod library Appを入手する"
   },
   "modal.open-in-app.opening-automatically": {
-    "defaultMessage": "Modrinth Appが自動で開きます…"
+    "defaultMessage": "The mod library Appが自動で開きます…"
   },
   "modal.open-in-app.title": {
-    "defaultMessage": "Modrinth Appを開く"
+    "defaultMessage": "The mod library Appを開く"
   },
   "modal.open-in-app.why-use": {
     "defaultMessage": "なぜModrinth Appを使うのか"
@@ -3192,7 +3192,7 @@
     "defaultMessage": "モデレーター"
   },
   "omorphia.component.badge.label.modrinth-team": {
-    "defaultMessage": "Modrinth チーム"
+    "defaultMessage": "The mod library チーム"
   },
   "omorphia.component.badge.label.pending": {
     "defaultMessage": "保留中"
@@ -3312,13 +3312,13 @@
     "defaultMessage": "Visa"
   },
   "profile.bio.fallback.creator": {
-    "defaultMessage": "Modrinth クリエイター"
+    "defaultMessage": "The mod library クリエイター"
   },
   "profile.bio.fallback.user": {
-    "defaultMessage": "Modrinth ユーザー"
+    "defaultMessage": "The mod library ユーザー"
   },
   "profile.block-user.admonition-body": {
-    "defaultMessage": "{username} はあなたにフレンドリクエストの送信、共有インスタンスへの招待、および Modrinth Hosting サーバーへの招待ができなくなります。"
+    "defaultMessage": "{username} はあなたにフレンドリクエストの送信、共有インスタンスへの招待、および Hosting サーバーへの招待ができなくなります。"
   },
   "profile.block-user.admonition-title": {
     "defaultMessage": "このユーザーをブロックしてもよろしいですか？"
@@ -3381,7 +3381,7 @@
     "defaultMessage": "アカウントのロックを解除"
   },
   "profile.details.error.github-popup-blocked": {
-    "defaultMessage": "Modrinth でのポップアップを許可してから、もう一度お試しください。"
+    "defaultMessage": "The mod library でのポップアップを許可してから、もう一度お試しください。"
   },
   "profile.details.error.github-profile-message": {
     "defaultMessage": "GitHubプロファイルを取得できませんでした。もう一度やり直してください。"
@@ -3456,7 +3456,7 @@
     "defaultMessage": "組織"
   },
   "profile.official-account": {
-    "defaultMessage": "Modrinth 公式アカウント"
+    "defaultMessage": "The mod library 公式アカウント"
   },
   "profile.reset-2fa.admonition-body": {
     "defaultMessage": "{username}の認証コードとバックアップコードが削除され、通知されます。本人確認後にのみこれを行います。"
@@ -5139,13 +5139,13 @@
     "defaultMessage": "既にサーバーをお持ちですか？"
   },
   "servers.list-empty.modrinth-hosting-label": {
-    "defaultMessage": "Modrinth Hosting"
+    "defaultMessage": "Hosting"
   },
   "servers.list-empty.new-server-button": {
     "defaultMessage": "新しいサーバー"
   },
   "servers.list-empty.no-servers-description": {
-    "defaultMessage": "Modrinth Appを使えば、Modのインストール、友達の招待、そして一緒にプレイすることなど、すべてが可能です。"
+    "defaultMessage": "The mod library Appを使えば、Modのインストール、友達の招待、そして一緒にプレイすることなど、すべてが可能です。"
   },
   "servers.list-empty.one-click-mod-installs-description": {
     "defaultMessage": "お好みのModを選んだら、あとはすべて対応いたします。"
@@ -5217,7 +5217,7 @@
     "defaultMessage": "成功"
   },
   "servers.manage.servers-title": {
-    "defaultMessage": "Modrinth ホスティング"
+    "defaultMessage": "The mod library ホスティング"
   },
   "servers.manage.shared-servers-title": {
     "defaultMessage": "共有サーバー"
@@ -5235,10 +5235,10 @@
     "defaultMessage": "Medalサーバーの試用期間が終了し、サーバーがサスペンド（停止）されました。サーバーを引き続き利用するにはアップグレードしてください。"
   },
   "servers.medal-listing.notice.suspended": {
-    "defaultMessage": "サーバーがサスペンド（停止）されました。請求情報を更新するか、詳細は Modrinth サポートにお問い合わせください。"
+    "defaultMessage": "サーバーがサスペンド（停止）されました。請求情報を更新するか、詳細は the mod library サポートにお問い合わせください。"
   },
   "servers.medal-listing.notice.suspended-with-reason": {
-    "defaultMessage": "サーバーがサスペンド（停止）されました: {reason}。請求情報を更新するか、詳細は Modrinth サポートにお問い合わせください。"
+    "defaultMessage": "サーバーがサスペンド（停止）されました: {reason}。請求情報を更新するか、詳細は the mod library サポートにお問い合わせください。"
   },
   "servers.medal-listing.notice.upgrading": {
     "defaultMessage": "サーバーのハードウェアをアップグレード中です。まもなくオンラインに戻ります。"
@@ -5373,7 +5373,7 @@
     "defaultMessage": "サーバーをどこに設置しますか？"
   },
   "servers.region.region-unsupported": {
-    "defaultMessage": "ご希望の地域が見つかりませんか？ <link>Modrinth Hostingを利用したい場所をお知らせください！</link>"
+    "defaultMessage": "ご希望の地域が見つかりませんか？ <link>the mod library Hostingを利用したい場所をお知らせください！</link>"
   },
   "servers.region.southeast-asia": {
     "defaultMessage": "シンガポール"
@@ -5475,7 +5475,7 @@
     "defaultMessage": "サーバーの準備が完了しました。プレイを開始する手順は以下の通りです！"
   },
   "servers.setup.onboarding.welcome.title": {
-    "defaultMessage": "Modrinth ホスティングへようこそ"
+    "defaultMessage": "The mod library ホスティングへようこそ"
   },
   "servers.setup.rate-limit.text": {
     "defaultMessage": "レート制限に達しました。時間をおいて再試行してください。"
@@ -5589,7 +5589,7 @@
     "defaultMessage": "検索結果"
   },
   "settings.language.coverage.app-tooltip": {
-    "defaultMessage": "Modrinth Appの約{percentage}%がこの言語で利用可能です。"
+    "defaultMessage": "The mod library Appの約{percentage}%がこの言語で利用可能です。"
   },
   "settings.language.coverage.label": {
     "defaultMessage": "{percentage}%翻訳済み"
@@ -6237,13 +6237,13 @@
     "defaultMessage": "クリックしてModrinth+のメンバーになる方法を知る"
   },
   "user.profile.badge.plus.name": {
-    "defaultMessage": "Modrinth+メンバー"
+    "defaultMessage": "The mod library+メンバー"
   },
   "user.profile.badge.staff.about.1": {
     "defaultMessage": "Modrinthのスタッフです"
   },
   "user.profile.badge.staff.name": {
-    "defaultMessage": "Modrinth Team"
+    "defaultMessage": "The mod library Team"
   },
   "version.content.name": {
     "defaultMessage": "名前"

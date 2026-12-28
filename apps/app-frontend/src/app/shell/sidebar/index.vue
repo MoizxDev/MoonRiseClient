@@ -7,7 +7,6 @@ import { useTheme } from '@/composables/use-theme'
 import FriendsList from '@/features/friends/friends-list/index.vue'
 import AccountsCard from '@/features/minecraft-accounts/accounts-card.vue'
 import type { MinecraftAccountsActions } from '@/features/minecraft-accounts/context'
-import NewsSidebar from '@/features/news/news-sidebar.vue'
 import type { ModrinthCredentials } from '@/helpers/mr_auth'
 
 defineProps<{
@@ -97,18 +96,6 @@ const messages = defineMessages({
 							<AccountsCard ref="accounts" />
 						</Suspense>
 					</div>
-					<div class="p-4 border-0 border-b-[1px] border-[--brand-gradient-border] border-solid">
-						<Suspense>
-							<FriendsList
-								ref="friends"
-								:credentials="credentials ?? null"
-								:sign-in="requestSignIn"
-							/>
-						</Suspense>
-					</div>
-					<div class="px-4 pt-4">
-					</div>
-					<NewsSidebar />
 				</div>
 			</div>
 			<div
