@@ -206,7 +206,7 @@ export type AppSettings = {
 	max_concurrent_downloads: number
 	max_concurrent_writes: number
 
-	theme: 'moon' | 'nebula' | 'mars' | 'dark' | 'light' | 'oled' | 'retro' | 'system'
+	theme: 'moon' | 'nebula' | 'mars' | 'aurora' | 'sunset' | 'dark' | 'light' | 'oled' | 'retro' | 'system'
 	default_page: 'Home' | 'Library'
 	collapsed_navigation: boolean
 	advanced_rendering: boolean

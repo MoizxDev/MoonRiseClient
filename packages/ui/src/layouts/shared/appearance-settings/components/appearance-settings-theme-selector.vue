@@ -38,6 +38,14 @@ const themeLabels = defineMessages({
 		id: 'settings.display.theme.mars',
 		defaultMessage: 'Mars',
 	},
+	aurora: {
+		id: 'settings.display.theme.aurora',
+		defaultMessage: 'Aurora',
+	},
+	sunset: {
+		id: 'settings.display.theme.sunset',
+		defaultMessage: 'Sunset',
+	},
 	dark: {
 		id: 'settings.display.theme.dark',
 		defaultMessage: 'Dark',
@@ -138,6 +146,14 @@ function getPreviewClass(option: T): string {
 
 		&.mars-mode {
 			@extend .mars-mode;
+		}
+
+		&.aurora-mode {
+			@extend .aurora-mode;
+		}
+
+		&.sunset-mode {
+			@extend .sunset-mode;
 		}
 
 		&.dark-mode {

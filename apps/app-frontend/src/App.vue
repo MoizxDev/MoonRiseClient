@@ -539,7 +539,7 @@ const messages = defineMessages({
 	},
 	modrinthHosting: {
 		id: 'app.nav.modrinth-hosting',
-		defaultMessage: 'Modrinth Hosting',
+		defaultMessage: 'Hosting',
 	},
 	screenshots: {
 		id: 'app.nav.screenshots',
@@ -551,7 +551,7 @@ const messages = defineMessages({
 	},
 	modrinthAccount: {
 		id: 'app.nav.modrinth-account',
-		defaultMessage: 'Modrinth account',
+		defaultMessage: 'online account',
 	},
 	viewProfile: {
 		id: 'app.nav.view-profile',
@@ -563,7 +563,7 @@ const messages = defineMessages({
 	},
 	signInToModrinthAccount: {
 		id: 'app.nav.sign-in-to-modrinth-account',
-		defaultMessage: 'Sign into Modrinth',
+		defaultMessage: 'Sign into the mod library',
 	},
 	loadingProfile: {
 		id: 'app.nav.loading-profile',

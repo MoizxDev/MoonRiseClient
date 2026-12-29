@@ -1,4 +1,7 @@
 <script setup lang="ts">
+import { ref } from 'vue'
+
+import { getAccent, setAccent } from '@/helpers/accent-color'
 import {
 	AppearanceSettingsLayout,
 	injectAuth,
@@ -155,9 +158,28 @@ provideAppearanceSettings({
 			: undefined,
 	updatePreferences,
 })
+
+const accent = ref(getAccent())
+
+function pick(event: Event) {
+	accent.value = (event.target as HTMLInputElement).value
+	setAccent(accent.value)
+}
+
+function resetAccent() {
+	accent.value = ''
+	setAccent('')
+}
 </script>
 
 <template>
+	<div class="mb-6 flex items-center gap-3">
+		<label for="moonrise-accent" class="font-semibold text-contrast">Your own colour</label>
+		<input id="moonrise-accent" type="color" :value="accent || '#b9c8ff'" @input="pick" />
+		<button type="button" class="cursor-pointer" :disabled="!accent" @click="resetAccent">
+			Use theme colour
+		</button>
+	</div>
 	<AppearanceSettingsLayout class="app-appearance-settings" />
 </template>
 

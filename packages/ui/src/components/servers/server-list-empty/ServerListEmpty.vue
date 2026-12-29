@@ -102,7 +102,7 @@ const { formatMessage } = useVIntl()
 const messages = defineMessages({
 	modrinthHostingLabel: {
 		id: 'servers.list-empty.modrinth-hosting-label',
-		defaultMessage: 'Modrinth Hosting',
+		defaultMessage: 'Hosting',
 	},
 	noServersDescription: {
 		id: 'servers.list-empty.no-servers-description',
@@ -146,7 +146,7 @@ const messages = defineMessages({
 	},
 	signInButton: {
 		id: 'servers.list-empty.sign-in-button',
-		defaultMessage: 'Sign in to Modrinth',
+		defaultMessage: 'Sign in to the mod library',
 	},
 })
 

@@ -1,3 +1,4 @@
+import { applyAccent } from '@/helpers/accent-color'
 import 'overlayscrollbars/overlayscrollbars.css'
 
 import { installTooltipDirective } from '@modrinth/ui'
@@ -46,3 +47,5 @@ async function mount() {
 }
 
 void mount()
+
+applyAccent()

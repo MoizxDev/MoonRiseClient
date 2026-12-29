@@ -4,7 +4,9 @@ A space-themed Minecraft launcher.
 
 ## Features
 
-- Moon, Nebula and Mars themes
+- Moon, Nebula, Mars, Aurora and Sunset themes
+- Your own accent colour
+- Automatic updates
 - Home screen with a **Launch game** button
 - Top toolbar
 - Discord status with your Minecraft version and loader
@@ -12,8 +14,6 @@ A space-themed Minecraft launcher.
 
 ## Planned
 
-- Automatic updates
-- Custom colours and more themes
 - Built-in mod: HUD, FPS boost, Spotify controls, capes and cosmetics
 
 ## Credits and license

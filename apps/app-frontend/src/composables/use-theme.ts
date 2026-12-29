@@ -1,11 +1,11 @@
 import { prepareThemeColorTransition } from '@modrinth/ui'
 import { computed, reactive, ref, watch } from 'vue'
 
-export const THEME_OPTIONS = ['moon', 'nebula', 'mars', 'dark', 'light', 'oled', 'retro', 'system'] as const
+export const THEME_OPTIONS = ['moon', 'nebula', 'mars', 'aurora', 'sunset', 'dark', 'light', 'oled', 'retro', 'system'] as const
 export const GLASS_LEVEL_OPTIONS = ['matte', 'standard', 'transparent'] as const
 export type GlassLevel = (typeof GLASS_LEVEL_OPTIONS)[number]
 
-export const DARK_THEMES = ['moon', 'nebula', 'mars', 'dark', 'oled', 'retro'] as const
+export const DARK_THEMES = ['moon', 'nebula', 'mars', 'aurora', 'sunset', 'dark', 'oled', 'retro'] as const
 
 export type ColorTheme = (typeof THEME_OPTIONS)[number]
 export type DarkTheme = (typeof DARK_THEMES)[number]

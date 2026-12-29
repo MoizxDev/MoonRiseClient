@@ -43,7 +43,7 @@ const versionRef = ref<HTMLElement | null>(null)
 		class="relative flex w-full min-w-0 select-none overflow-clip border border-solid bg-surface-3 text-left transition-[background-color,border-color,filter]"
 		:class="{
 			'flex-row items-center justify-start gap-2.5 rounded-xl p-2.5': compactMode,
-			'flex-col items-start justify-end gap-3 rounded-[20px] p-3': !compactMode,
+			'flex-col items-start justify-end gap-3 rounded-md p-3': !compactMode,
 			'[border-color:color-mix(in_srgb,var(--color-text-primary)_40%,transparent)] brightness-110':
 				selected,
 			'border-surface-4': !selected,
@@ -52,13 +52,13 @@ const versionRef = ref<HTMLElement | null>(null)
 		<div
 			class="relative flex shrink-0 items-center max-w-full overflow-clip"
 			:class="[
-				compactMode ? 'size-10 rounded-lg' : 'aspect-square min-w-full rounded-2xl',
+				compactMode ? 'size-10 rounded-lg' : 'aspect-square min-w-full rounded',
 				{ 'bg-surface-1': dimmed },
 			]"
 		>
 			<Avatar
 				class="pointer-events-none outline-none"
-				:class="[compactMode ? '!rounded-lg' : '!rounded-2xl', { 'opacity-25': dimmed }]"
+				:class="[compactMode ? '!rounded-lg' : '!rounded', { 'opacity-25': dimmed }]"
 				size="100%"
 				:src="iconSrc"
 				cache-icon

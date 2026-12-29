@@ -28,7 +28,7 @@ const { formatMessage } = useVIntl()
 const messages = defineMessages({
 	modrinthTeamLabel: {
 		id: 'user.role.modrinth-team',
-		defaultMessage: 'Modrinth Team',
+		defaultMessage: 'The mod library Team',
 	},
 	moderatorLabel: {
 		id: 'user.role.moderator',

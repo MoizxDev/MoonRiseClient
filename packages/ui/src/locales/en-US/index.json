@@ -8689,5 +8689,11 @@
 	},
 	"settings.display.theme.mars": {
 		"defaultMessage": "Mars"
+	},
+	"settings.display.theme.aurora": {
+		"defaultMessage": "Aurora"
+	},
+	"settings.display.theme.sunset": {
+		"defaultMessage": "Sunset"
 	}
 }

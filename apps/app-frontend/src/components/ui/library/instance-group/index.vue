@@ -147,7 +147,7 @@ watch(
 const remSize = ref(16)
 const gap = computed(() => remSize.value * 0.75)
 const columnCount = computed(() => {
-	const minWidth = remSize.value * (compactMode.value ? 15 : windowWidth.value < 1280 ? 8 : 10)
+	const minWidth = remSize.value * (compactMode.value ? 15 : windowWidth.value < 1280 ? 6.5 : 7.5)
 	return Math.max(1, Math.floor((gridWidth.value + gap.value) / (minWidth + gap.value)))
 })
 const cardWidth = computed(

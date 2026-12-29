@@ -522,3 +522,33 @@ html {
 	--color-accent-contrast: #200b04;
 	--color-button-bg: #3a231e;
 }
+
+.aurora-mode {
+	@extend .dark-mode;
+	--surface-1: #07161a;
+	--surface-2: #0a1c21;
+	--surface-3: #0f262c;
+	--surface-4: #16353d;
+	--surface-5: #235059;
+	--surface-1-5: #07161a;
+	--surface-2-5: #0a1c21;
+	--color-brand: #5ff0c0;
+	--color-brand-highlight: #14483b;
+	--color-accent-contrast: #03211a;
+	--color-button-bg: #16353d;
+}
+
+.sunset-mode {
+	@extend .dark-mode;
+	--surface-1: #1a0f1c;
+	--surface-2: #211324;
+	--surface-3: #2b1930;
+	--surface-4: #3c2342;
+	--surface-5: #5a3560;
+	--surface-1-5: #1a0f1c;
+	--surface-2-5: #211324;
+	--color-brand: #ffb45e;
+	--color-brand-highlight: #5a3420;
+	--color-accent-contrast: #261100;
+	--color-button-bg: #3c2342;
+}
