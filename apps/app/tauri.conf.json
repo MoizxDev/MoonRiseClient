@@ -61,7 +61,7 @@
 	"identifier": "MoonRiseClient",
 	"plugins": {
 		"updater": {
-			"pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IENEOTRFMUNGQjA4MkI4MkEKUldRcXVJS3d6K0dVemNsTGRXVXpzQWFMRjFMZktVRlFyT1NQcXdsY015VjNtUWZxcnYxRDdhWDIK",
+			"pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDE2M0VDOURENjU2N0QxMEYKUldRUDBXZGwzY2srRmdwdFpzRnVVOFpQaXZ4OEo2OVVuSkJ5UUhZSnFLWWh0eDZENlhDSDBZRmgK",
 			"endpoints": ["https://github.com/MoizxDev/MoonRiseClient/releases/latest/download/latest.json"]
 		},
 		"deep-link": {
