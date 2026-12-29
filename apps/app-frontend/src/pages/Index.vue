@@ -11,13 +11,14 @@ import {
 import { useQuery, useQueryClient } from '@tanstack/vue-query'
 import dayjs from 'dayjs'
 import { computed, inject, ref, watch } from 'vue'
-import { onBeforeRouteLeave } from 'vue-router'
+import { onBeforeRouteLeave, RouterLink } from 'vue-router'
 
 import LibrarySection from '@/components/ui/library/index.vue'
 import { libraryScrollTop } from '@/components/ui/library/view-state'
 import WelcomeScreen from '@/components/ui/WelcomeScreen.vue'
 import RecentWorldsList from '@/components/ui/world/RecentWorldsList.vue'
 import { useAppSettings } from '@/composables/use-app-settings.ts'
+import AccountsCard from '@/features/minecraft-accounts/accounts-card.vue'
 import { useHiddenInstances } from '@/features/library/hidden-instances/use-hidden-instances'
 import { prefetchSharedInstanceLibrary } from '@/features/library/shared-instances/queries'
 import { run } from '@/helpers/instance'
@@ -97,7 +98,17 @@ const recentInstances = computed(() =>
 		.sort((a, b) => dayjs(b.last_played ?? b.created).diff(dayjs(a.last_played ?? a.created))),
 )
 
-const lastInstance = computed(() => recentInstances.value[0])
+const pickedId = ref<string>()
+const homeInstances = computed(() => recentInstances.value.slice(0, 4))
+const lastInstance = computed(
+	() =>
+		homeInstances.value.find((instance) => instance.id === pickedId.value) ??
+		homeInstances.value[0],
+)
+
+function showLibrary() {
+	document.querySelector('[data-moon-library]')?.scrollIntoView({ behavior: 'smooth' })
+}
 const launching = ref(false)
 
 async function launchLast() {
@@ -142,61 +153,151 @@ function openPageContextMenu(event: MouseEvent) {
 		class="flex flex-col gap-3 p-6"
 		@contextmenu="openPageContextMenu"
 	>
-		<section class="moon-hero">
-			<h1>MoonRise Client</h1>
+		<section class="moon-home">
+			<svg class="moon-shape" viewBox="0 0 100 100" aria-hidden="true">
+				<path d="M62 10 A40 40 0 1 0 89 68 A33 33 0 0 1 62 10 Z" />
+			</svg>
+			<h1>MOONRISE</h1>
+			<div class="moon-column moon-left">
+				<button
+					v-for="instance in homeInstances"
+					:key="instance.id"
+					type="button"
+					class="moon-glass"
+					:class="{ picked: instance.id === lastInstance?.id }"
+					@click="pickedId = instance.id"
+				>
+					{{ instance.name }}
+				</button>
+				<button type="button" class="moon-glass" @click="showCreationModal?.()">
+					+ New instance
+				</button>
+			</div>
+			<div class="moon-column moon-right">
+				<Suspense>
+					<AccountsCard />
+				</Suspense>
+				<RouterLink class="moon-glass" to="/browse/mod">Mods</RouterLink>
+				<button type="button" class="moon-glass" @click="showLibrary">All instances</button>
+			</div>
 			<button v-if="lastInstance" class="moon-launch" :disabled="launching" @click="launchLast">
-				<strong>{{ launching ? 'Starting…' : 'Launch game' }}</strong>
-				<span>{{ lastInstance.name }} · {{ lastInstance.game_version }} {{ lastInstance.loader }}</span>
+				<strong>{{ launching ? 'STARTING…' : 'LAUNCH' }}</strong>
+				<span>{{ lastInstance.loader }} {{ lastInstance.game_version }}</span>
 			</button>
 		</section>
 		<RecentWorldsList
 			v-if="recentInstances?.length > 0 && appSettings.showJumpIn"
 			:recent-instances="recentInstances"
 		/>
-		<LibrarySection :instances="instances" />
+		<div data-moon-library>
+			<LibrarySection :instances="instances" />
+		</div>
 		<ContextMenu ref="pageOptions" :label="formatMessage(messages.libraryActionsLabel)" />
 	</div>
 </template>
 
 <style scoped>
-.moon-hero {
-	display: flex;
-	flex-direction: column;
-	align-items: center;
-	gap: 1.5rem;
-	padding: 3rem 1rem;
-	border-radius: var(--radius-lg);
-	color: #fff;
+.moon-home {
+	position: relative;
+	display: grid;
+	grid-template-columns: minmax(10rem, 14rem) 1fr minmax(10rem, 15rem);
+	grid-template-rows: 1fr auto;
+	gap: 1rem;
+	min-height: calc(100vh - var(--top-bar-height) - 3rem);
+	padding: 1.5rem;
+	overflow: hidden;
+	border-radius: var(--radius-xl);
+	color: #eef1ff;
 	background:
-		radial-gradient(circle at 82% 28%, #dfe6ff 0 34px, transparent 35px),
-		radial-gradient(circle at 79% 23%, #243067 0 32px, transparent 33px),
-		radial-gradient(1px 1px at 20% 30%, #fff 99%, transparent),
-		radial-gradient(1px 1px at 65% 70%, #fff 99%, transparent),
-		radial-gradient(2px 2px at 35% 80%, #ffd9a0 99%, transparent),
-		linear-gradient(180deg, #070a17, #243067);
+		radial-gradient(2px 2px at 12% 14%, #fff 99%, transparent),
+		radial-gradient(2px 2px at 34% 8%, #fff 99%, transparent),
+		radial-gradient(2px 2px at 66% 16%, #fff 99%, transparent),
+		radial-gradient(2px 2px at 90% 9%, #fff 99%, transparent),
+		radial-gradient(ellipse 60% 22% at 10% 104%, #10152e 99%, transparent),
+		radial-gradient(ellipse 70% 24% at 90% 106%, #0b0f22 99%, transparent),
+		linear-gradient(180deg, #070a17 0%, #1b2452 60%, #3a3f7a 100%);
 }
 
-.moon-hero h1 {
-	margin: 0;
-	font-size: 2rem;
+.moon-shape {
+	position: absolute;
+	top: 6%;
+	left: 50%;
+	width: 13rem;
+	transform: translateX(-50%);
+	fill: #e8edff;
+	filter: drop-shadow(0 0 30px #8c9eff);
+}
+
+.moon-home h1 {
+	grid-column: 2;
+	grid-row: 1;
+	align-self: center;
+	justify-self: center;
+	margin: 6rem 0 0;
+	font-size: 2.75rem;
+	letter-spacing: 0.4rem;
 	color: #fff;
+}
+
+.moon-column {
+	z-index: 1;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	gap: 0.75rem;
+	min-width: 0;
+}
+
+.moon-left {
+	grid-column: 1;
+	grid-row: 1;
+}
+
+.moon-right {
+	grid-column: 3;
+	grid-row: 1;
+}
+
+.moon-glass {
+	min-height: 3rem;
+	padding: 0.75rem 1rem;
+	overflow: hidden;
+	border: 1px solid #2b3760;
+	border-radius: var(--radius-lg);
+	background: rgb(12 16 34 / 80%);
+	color: #eef1ff;
+	font-weight: 600;
+	text-align: left;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+	cursor: pointer;
+}
+
+.moon-glass:hover,
+.moon-glass.picked {
+	border-color: #b9c8ff;
 }
 
 .moon-launch {
+	z-index: 1;
+	grid-column: 2;
+	grid-row: 2;
+	justify-self: center;
 	display: flex;
 	flex-direction: column;
 	align-items: center;
-	min-width: 18rem;
-	padding: 0.9rem 2rem;
+	width: min(100%, 24rem);
+	padding: 1rem;
 	border: 0;
-	border-radius: var(--radius-md);
-	background: #dfe6ff;
+	border-radius: var(--radius-xl);
+	background: #e8edff;
 	color: #0b1020;
+	box-shadow: 0 0 40px #6f7fe0;
 	cursor: pointer;
 }
 
 .moon-launch strong {
-	font-size: 1.5rem;
+	font-size: 1.9rem;
 }
 
 .moon-launch:disabled {

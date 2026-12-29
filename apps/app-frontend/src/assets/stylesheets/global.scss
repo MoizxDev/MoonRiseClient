@@ -267,3 +267,14 @@ body {
 	border-color: var(--color-brand);
 	box-shadow: 0 0 1rem var(--color-brand-highlight);
 }
+
+/* MoonRise panels */
+.app-grid-navbar,
+.app-grid-statusbar {
+	background-color: #070a17 !important;
+}
+
+.app-contents .bg-bg-raised {
+	border: 1px solid var(--surface-5);
+	border-radius: var(--radius-lg);
+}

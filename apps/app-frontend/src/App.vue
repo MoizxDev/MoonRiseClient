@@ -219,7 +219,9 @@ const forceSidebar = computed(
 		route.path.startsWith('/project') ||
 		route.path.startsWith('/user'),
 )
-const sidebarVisible = computed(() => sidebarToggled.value || forceSidebar.value)
+const sidebarVisible = computed(
+	() => route.path !== '/' && (sidebarToggled.value || forceSidebar.value),
+)
 const hostingRouteActive = computed(() => route.path.startsWith('/hosting'))
 
 const hostingIntercomIdentityKey = computed(() => {
@@ -1616,10 +1618,10 @@ provideAppUpdateDownloadProgress(appUpdateDownload)
 		<InstanceActionModals ref="instanceActionModals" />
 		<SharedInstanceModals ref="sharedInstanceModals" />
 		<div
-			class="app-grid-navbar bg-bg-raised flex flex-row items-center px-2 gap-1"
+			class="app-grid-navbar bg-bg-raised flex flex-col items-center py-2 gap-1 w-[--left-bar-width]"
 		>
 			<NavButton
-				v-tooltip.bottom="formatMessage(messages.home)"
+				v-tooltip.right="formatMessage(messages.home)"
 				to="/"
 				:is-primary="(route) => route.path === '/'"
 				:is-subpage="
@@ -1631,7 +1633,7 @@ provideAppUpdateDownloadProgress(appUpdateDownload)
 				<span class="toolbar-label">{{ formatMessage(messages.home) }}</span>
 			</NavButton>
 			<NavButton
-				v-tooltip.bottom="formatMessage(commonMessages.discoverContentLabel)"
+				v-tooltip.right="formatMessage(commonMessages.discoverContentLabel)"
 				to="/browse/modpack"
 				:is-primary="() => route.path.startsWith('/browse') && !route.query.i && !route.query.sid"
 				:is-subpage="
@@ -1643,7 +1645,7 @@ provideAppUpdateDownloadProgress(appUpdateDownload)
 			</NavButton>
 			<NavButton
 				v-if="appSettings.showSkinSelectorInSidebar"
-				v-tooltip.bottom="formatMessage(appMessages.skinSelectorLabel)"
+				v-tooltip.right="formatMessage(appMessages.skinSelectorLabel)"
 				to="/skins"
 			>
 				<ShirtIcon />
@@ -1651,7 +1653,7 @@ provideAppUpdateDownloadProgress(appUpdateDownload)
 			</NavButton>
 			<NavButton
 				v-if="globalSyncedOptionsQuery.data.value?.screenshots"
-				v-tooltip.bottom="formatMessage(messages.screenshots)"
+				v-tooltip.right="formatMessage(messages.screenshots)"
 				to="/screenshots"
 			>
 				<ImageIcon />
@@ -1660,7 +1662,7 @@ provideAppUpdateDownloadProgress(appUpdateDownload)
 			<suspense>
 				<QuickInstanceSwitcher>
 					<NavButton
-						v-tooltip.bottom="formatMessage(messages.createNewInstance)"
+						v-tooltip.right="formatMessage(messages.createNewInstance)"
 						:to="() => installationModal?.show()"
 						:disabled="offline"
 					>
@@ -1670,7 +1672,7 @@ provideAppUpdateDownloadProgress(appUpdateDownload)
 				</QuickInstanceSwitcher>
 			</suspense>
 			<NavButton
-				v-tooltip.bottom="formatMessage(commonMessages.settingsLabel)"
+				v-tooltip.right="formatMessage(commonMessages.settingsLabel)"
 				:to="settingsActions.openSettings"
 			>
 				<SettingsIcon :class="{ 'text-brand': isUpdateAvailable }" />
@@ -1814,16 +1816,16 @@ provideAppUpdateDownloadProgress(appUpdateDownload)
 .app-grid-layout,
 .app-contents {
 	--top-bar-height: 3rem;
-	--left-bar-width: 0px;
-	--tool-bar-height: 3.5rem;
+	--left-bar-width: 5rem;
+	--tool-bar-height: 0px;
 	--right-bar-width: 300px;
 }
 
 .app-grid-layout {
 	display: grid;
-	grid-template: 'status' 'nav' 'dummy';
-	grid-template-columns: minmax(0, 1fr);
-	grid-template-rows: auto var(--tool-bar-height) minmax(0, 1fr);
+	grid-template: 'status status' 'nav dummy';
+	grid-template-columns: auto 1fr;
+	grid-template-rows: auto minmax(0, 1fr);
 	position: relative;
 	//z-index: 0;
 	background-color: var(--color-raised-bg);
@@ -1842,21 +1844,24 @@ provideAppUpdateDownloadProgress(appUpdateDownload)
 }
 
 .app-grid-navbar :deep(.nav-button) {
-	width: auto;
-	height: 2.5rem;
-	min-width: 2.5rem;
-	padding: 0 0.75rem;
-	gap: 0.5rem;
-	border-radius: var(--radius-md);
+	flex-direction: column;
+	width: 4.25rem;
+	height: 3.5rem;
+	gap: 0.15rem;
+	border-radius: var(--radius-lg);
 	font-size: 1.25rem;
 
 	&::before {
-		border-radius: var(--radius-md);
+		border-radius: var(--radius-lg);
 	}
 }
 
 .toolbar-label {
-	font-size: 0.875rem;
+	max-width: 4rem;
+	overflow: hidden;
+	font-size: 0.65rem;
+	line-height: 1;
+	text-overflow: ellipsis;
 	white-space: nowrap;
 }
 
