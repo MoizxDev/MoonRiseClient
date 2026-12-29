@@ -120,6 +120,41 @@ async fn set_restart_after_pending_update(
     Ok(())
 }
 
+// MoonRise Client: offer the newest GitHub release when the app starts
+async fn offer_update(app: tauri::AppHandle) {
+    if let Err(error) = try_update(app).await {
+        tracing::warn!("Update failed: {error}");
+    }
+}
+
+async fn try_update(app: tauri::AppHandle) -> anyhow::Result<()> {
+    use tauri_plugin_updater::UpdaterExt;
+
+    let Some(update) = app.updater()?.check().await? else {
+        return Ok(());
+    };
+
+    let text = format!(
+        "Version {} is ready. Update now?\n\nThe app will close and install it. Downloading can take a minute.",
+        update.version
+    );
+    let accepted = tokio::task::spawn_blocking(move || {
+        DialogBuilder::message()
+            .set_title("MoonRise Client update")
+            .set_text(text)
+            .confirm()
+            .show()
+    })
+    .await??;
+
+    if accepted {
+        update.download_and_install(|_, _| {}, || {}).await?;
+        app.restart();
+    }
+
+    Ok(())
+}
+
 // if Tauri app is called with arguments, then those arguments will be treated as commands
 // ie: deep links or filepaths for .mrpacks
 fn main() {
@@ -187,7 +222,8 @@ fn main() {
         .plugin(tauri_plugin_dialog::init())
         .plugin(tauri_plugin_deep_link::init())
         .plugin(tauri_plugin_fs::init())
-        .plugin(tauri_plugin_opener::init());
+        .plugin(tauri_plugin_opener::init())
+        .plugin(tauri_plugin_updater::Builder::new().build());
 
     #[cfg(target_os = "windows")]
     {
@@ -251,6 +287,10 @@ fn main() {
                 .build(),
 		)
         .setup(|app| {
+            if !cfg!(debug_assertions) {
+                tauri::async_runtime::spawn(offer_update(app.handle().clone()));
+            }
+
             #[cfg(target_os = "macos")]
             {
                 let payload = macos::deep_link::get_or_init_payload(app);

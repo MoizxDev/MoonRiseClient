@@ -4,10 +4,15 @@ on:
     branches: [main]
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   windows:
     runs-on: windows-latest
     timeout-minutes: 120
+    env:
+      VERSION: 1.0.${{ github.run_number }}
     steps:
       - uses: actions/checkout@v4
       - run: choco install unzip -y
@@ -15,9 +20,22 @@ jobs:
       - run: cp packages/app-lib/.env.prod packages/app-lib/.env
         shell: bash
       - run: mise exec -- pnpm install --frozen-lockfile
-      - run: mise exec -- pnpm --filter @modrinth/app tauri build --bundles nsis
-      - uses: actions/upload-artifact@v4
-        with:
-          name: MoonRiseClient-Windows
-          path: target/release/bundle/nsis/*.exe
-          if-no-files-found: error
+      - name: Set the version number
+        shell: bash
+        run: echo "{\"version\":\"$VERSION\",\"bundle\":{\"createUpdaterArtifacts\":true}}" > apps/app/release.json
+      - name: Build and sign
+        run: mise exec -- pnpm --filter @modrinth/app tauri build --bundles nsis --config release.json
+        env:
+          TAURI_SIGNING_PRIVATE_KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY }}
+          TAURI_SIGNING_PRIVATE_KEY_PASSWORD: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY_PASSWORD }}
+      - name: Publish the release
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir out
+          cp target/release/bundle/nsis/*-setup.exe out/MoonRiseClient-setup.exe
+          SIG=$(cat target/release/bundle/nsis/*-setup.exe.sig)
+          URL="https://github.com/$GITHUB_REPOSITORY/releases/download/v$VERSION/MoonRiseClient-setup.exe"
+          printf '{"version":"%s","platforms":{"windows-x86_64":{"signature":"%s","url":"%s"}}}\n' "$VERSION" "$SIG" "$URL" > out/latest.json
+          gh release create "v$VERSION" out/* --target "$GITHUB_SHA" --title "MoonRise Client $VERSION" --notes "Source code for this version is attached below." --latest
