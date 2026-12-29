@@ -45,7 +45,7 @@ type LauncherRelease = {
 
 // import.meta.env uses `vite.config.ts`
 // Environments can be configured in `packages/app-lib/` directory.
-export const LAUNCHER_REPOSITORY_URL = `https://github.com/moizbaloch2007/MoonRiseClient/`
+export const LAUNCHER_REPOSITORY_URL = `https://github.com/MoizxDev/MoonRiseClient/`
 export const LAUNCHER_RELEASE_API = `${import.meta.env.XORISON_API_URL}public/product/astralrinth`
 
 export const isUpdateInstalling = ref(false)
