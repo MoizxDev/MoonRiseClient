@@ -205,13 +205,13 @@ defineExpose({
 					<p class="m-0 text-sm">
 						{{ formatMessage(messages.updateNoticeWindows) }}
 						<code class="break-words rounded bg-surface-4 px-1 py-0.5 text-contrast">
-							%appdata%\Roaming\AstralRinthApp
+							%appdata%\Roaming\MoonRiseClient
 						</code>
 					</p>
 					<p class="m-0 text-sm">
 						{{ formatMessage(messages.updateNoticeMacos) }}
 						<code class="break-words rounded bg-surface-4 px-1 py-0.5 text-contrast">
-							~/Library/Application Support/AstralRinthApp
+							~/Library/Application Support/MoonRiseClient
 						</code>
 					</p>
 					<p class="m-0 text-sm">{{ formatMessage(messages.updateNoticeOutro) }}</p>

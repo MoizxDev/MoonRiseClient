@@ -101,13 +101,12 @@ impl DiscordGuard {
             .expect("Failed to get system time")
             .as_secs() as i64;
         let activity = Activity::new()
-            .state(msg)
+            .details(msg)
             .assets(
                 Assets::new()
                     .large_image("moonrise_logo")
                     .large_text(&build_info),
             )
-            .details("MoonRise Client")
             .timestamps(Timestamps::new().start(time));
 
         // Attempt to set the activity
@@ -168,7 +167,7 @@ impl DiscordGuard {
         }
 
 		let selected_phrase =
-			&"In the launcher";
+			&"Choosing a world under the moon";
 		self.set_activity(selected_phrase, reconnect_if_fail, pool)
 			.await?;
         Ok(())
