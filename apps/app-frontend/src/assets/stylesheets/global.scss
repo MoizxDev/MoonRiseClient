@@ -271,10 +271,77 @@ body {
 /* MoonRise panels */
 .app-grid-navbar,
 .app-grid-statusbar {
-	background-color: #070a17 !important;
+	background-color: var(--surface-1) !important;
 }
 
 .app-contents .bg-bg-raised {
 	border: 1px solid var(--surface-5);
 	border-radius: var(--radius-lg);
+}
+
+/* MoonRise: instance, Discover and Settings pages */
+.app-contents .card,
+.app-contents [class*='bg-surface-3'],
+.modal-body [class*='bg-surface-3'] {
+	border: 1px solid var(--surface-5);
+	border-radius: var(--radius-lg);
+}
+
+.app-contents h1,
+.modal-body h2 {
+	letter-spacing: 0.04em;
+}
+
+.app-contents input:not([type='checkbox']):not([type='range']):not([type='color']),
+.app-contents textarea {
+	border: 1px solid var(--surface-5);
+}
+
+.app-contents input:focus,
+.app-contents textarea:focus {
+	border-color: var(--color-brand);
+}
+
+.app-contents .card:hover {
+	border-color: var(--color-brand);
+}
+
+::-webkit-scrollbar-thumb {
+	background: var(--surface-5);
+	border-radius: 999px;
+}
+
+::selection {
+	background: var(--color-brand);
+	color: var(--color-accent-contrast);
+}
+
+/* MoonRise: Discover cards */
+.project-card-container > div {
+	border-color: var(--surface-5);
+	border-radius: var(--radius-xl);
+	background: linear-gradient(160deg, var(--surface-3), var(--surface-2));
+}
+
+.project-card-container:hover > div {
+	border-color: var(--color-brand);
+	box-shadow: 0 0 1.25rem var(--color-brand-highlight);
+}
+
+/* MoonRise loading and first-start screens */
+.splash-screen .gradient-bg,
+.splash-screen .cube-bg {
+	display: none;
+}
+
+.splash-screen .base-bg {
+	background:
+		radial-gradient(2px 2px at 20% 25%, #fff 99%, transparent),
+		radial-gradient(2px 2px at 75% 18%, #fff 99%, transparent),
+		radial-gradient(2px 2px at 60% 80%, #ffd9a0 99%, transparent),
+		linear-gradient(180deg, #070a17, #243067) !important;
+}
+
+.dot-pattern {
+	display: none;
 }

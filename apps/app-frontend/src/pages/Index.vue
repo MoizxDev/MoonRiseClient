@@ -21,6 +21,7 @@ import { useAppSettings } from '@/composables/use-app-settings.ts'
 import AccountsCard from '@/features/minecraft-accounts/accounts-card.vue'
 import { useHiddenInstances } from '@/features/library/hidden-instances/use-hidden-instances'
 import { prefetchSharedInstanceLibrary } from '@/features/library/shared-instances/queries'
+import { boostInstance } from '@/helpers/fps-boost'
 import { run } from '@/helpers/instance'
 import { traceStartupStep } from '@/helpers/startup-debug'
 import { instanceListQueryOptions } from '@/pages/instance/query-options'
@@ -106,6 +107,29 @@ const lastInstance = computed(
 		homeInstances.value[0],
 )
 
+const boosting = ref(false)
+const boostMessage = ref('')
+
+async function boost() {
+	const instance = lastInstance.value
+	if (!instance || boosting.value) return
+	if (instance.loader !== 'fabric' && instance.loader !== 'quilt') {
+		boostMessage.value = 'FPS Boost needs a Fabric or Quilt instance.'
+		return
+	}
+	boosting.value = true
+	boostMessage.value = `Adding mods to ${instance.name}…`
+	try {
+		const { added, present, skipped } = await boostInstance(instance)
+		boostMessage.value = `Added ${added}, already there ${present}, skipped ${skipped.length}.`
+	} catch (error) {
+		boostMessage.value = ''
+		handleError(error as Error)
+	} finally {
+		boosting.value = false
+	}
+}
+
 function showLibrary() {
 	document.querySelector('[data-moon-library]')?.scrollIntoView({ behavior: 'smooth' })
 }
@@ -177,6 +201,10 @@ function openPageContextMenu(event: MouseEvent) {
 				<Suspense>
 					<AccountsCard />
 				</Suspense>
+				<button type="button" class="moon-glass" :disabled="boosting || !lastInstance" @click="boost">
+					{{ boosting ? 'Boosting…' : 'FPS Boost' }}
+				</button>
+				<small v-if="boostMessage" role="status">{{ boostMessage }}</small>
 				<RouterLink class="moon-glass" to="/browse/mod">Mods</RouterLink>
 				<button type="button" class="moon-glass" @click="showLibrary">All instances</button>
 			</div>
@@ -207,25 +235,31 @@ function openPageContextMenu(event: MouseEvent) {
 	padding: 1.5rem;
 	overflow: hidden;
 	border-radius: var(--radius-xl);
-	color: #eef1ff;
+	color: var(--color-text-primary);
 	background:
-		radial-gradient(2px 2px at 12% 14%, #fff 99%, transparent),
-		radial-gradient(2px 2px at 34% 8%, #fff 99%, transparent),
-		radial-gradient(2px 2px at 66% 16%, #fff 99%, transparent),
-		radial-gradient(2px 2px at 90% 9%, #fff 99%, transparent),
-		radial-gradient(ellipse 60% 22% at 10% 104%, #10152e 99%, transparent),
-		radial-gradient(ellipse 70% 24% at 90% 106%, #0b0f22 99%, transparent),
-		linear-gradient(180deg, #070a17 0%, #1b2452 60%, #3a3f7a 100%);
+		radial-gradient(2px 2px at 12% 14%, var(--color-text-primary) 99%, transparent),
+		radial-gradient(2px 2px at 34% 8%, var(--color-text-primary) 99%, transparent),
+		radial-gradient(2px 2px at 66% 16%, var(--color-text-primary) 99%, transparent),
+		radial-gradient(2px 2px at 90% 9%, var(--color-text-primary) 99%, transparent),
+		radial-gradient(ellipse 60% 22% at 10% 104%, var(--surface-1) 99%, transparent),
+		radial-gradient(ellipse 70% 24% at 90% 106%, var(--surface-1) 99%, transparent),
+		linear-gradient(
+			180deg,
+			var(--surface-1) 0%,
+			var(--surface-3) 55%,
+			color-mix(in srgb, var(--color-brand) 35%, var(--surface-3)) 100%
+		);
 }
 
 .moon-shape {
 	position: absolute;
 	top: 6%;
 	left: 50%;
-	width: 13rem;
+	width: 13rem !important;
+	height: 13rem !important;
 	transform: translateX(-50%);
-	fill: #e8edff;
-	filter: drop-shadow(0 0 30px #8c9eff);
+	fill: var(--surface-1);
+	filter: drop-shadow(0 0 30px var(--color-brand));
 }
 
 .moon-home h1 {
@@ -236,7 +270,7 @@ function openPageContextMenu(event: MouseEvent) {
 	margin: 6rem 0 0;
 	font-size: 2.75rem;
 	letter-spacing: 0.4rem;
-	color: #fff;
+	color: var(--color-text-primary);
 }
 
 .moon-column {
@@ -262,10 +296,10 @@ function openPageContextMenu(event: MouseEvent) {
 	min-height: 3rem;
 	padding: 0.75rem 1rem;
 	overflow: hidden;
-	border: 1px solid #2b3760;
+	border: 1px solid var(--surface-5);
 	border-radius: var(--radius-lg);
-	background: rgb(12 16 34 / 80%);
-	color: #eef1ff;
+	background: var(--surface-2);
+	color: var(--color-text-primary);
 	font-weight: 600;
 	text-align: left;
 	text-overflow: ellipsis;
@@ -275,7 +309,7 @@ function openPageContextMenu(event: MouseEvent) {
 
 .moon-glass:hover,
 .moon-glass.picked {
-	border-color: #b9c8ff;
+	border-color: var(--color-brand);
 }
 
 .moon-launch {
@@ -289,10 +323,10 @@ function openPageContextMenu(event: MouseEvent) {
 	width: min(100%, 24rem);
 	padding: 1rem;
 	border: 0;
-	border-radius: var(--radius-xl);
-	background: #e8edff;
-	color: #0b1020;
-	box-shadow: 0 0 40px #6f7fe0;
+	border-radius: 999px;
+	background: var(--color-brand);
+	color: var(--color-accent-contrast);
+	box-shadow: 0 0 40px var(--color-brand-highlight);
 	cursor: pointer;
 }
 

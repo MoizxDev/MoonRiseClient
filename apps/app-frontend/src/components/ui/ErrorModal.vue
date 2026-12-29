@@ -69,7 +69,7 @@ defineExpose({
 			title.value = 'Unable to sign in to Minecraft'
 			errorType.value = 'minecraft_auth'
 			supportLink.value =
-				'https://support.modrinth.com/en/articles/9038231-minecraft-sign-in-issues'
+				'https://github.com/MoizxDev/MoonRiseClient/issues'
 
 			if (errorVal.code === 'minecraft_auth_network') {
 				metadata.value.network = true
@@ -80,7 +80,7 @@ defineExpose({
 		} else if (errorVal.code?.startsWith('directory_move_')) {
 			title.value = 'Could not change app directory'
 			errorType.value = 'directory_move'
-			supportLink.value = 'https://support.modrinth.com'
+			supportLink.value = 'https://github.com/MoizxDev/MoonRiseClient/issues'
 
 			if (errorVal.code === 'directory_move_permission_denied') {
 				metadata.value.readOnly = true
@@ -92,7 +92,7 @@ defineExpose({
 		} else if (errorVal.code === 'no_loader_version') {
 			title.value = 'No loader selected'
 			errorType.value = 'no_loader_version'
-			supportLink.value = 'https://support.modrinth.com'
+			supportLink.value = 'https://github.com/MoizxDev/MoonRiseClient/issues'
 			metadata.value.instanceId = context.instanceId
 		} else if (errorVal.code === 'external_auth_library_not_installed') {
 			title.value = 'Authentication library required'
@@ -102,11 +102,11 @@ defineExpose({
 		} else if (source === 'state_init') {
 			title.value = 'Error initializing MoonRise Client'
 			errorType.value = 'state_init'
-			supportLink.value = 'https://support.modrinth.com'
+			supportLink.value = 'https://github.com/MoizxDev/MoonRiseClient/issues'
 		} else {
 			title.value = 'An error occurred'
 			errorType.value = 'unknown'
-			supportLink.value = 'https://support.modrinth.com'
+			supportLink.value = 'https://github.com/MoizxDev/MoonRiseClient/issues'
 			metadata.value = {}
 		}
 
@@ -204,7 +204,7 @@ async function inspectDebugInfo(text) {
 							servers. This is often the result of a poor connection, so we recommend trying again
 							to see if it works. If issues continue to persist, follow the steps in
 							<a
-								href="https://support.modrinth.com/en/articles/9038231-minecraft-sign-in-issues#h_e71a5f805f"
+								href="https://github.com/MoizxDev/MoonRiseClient/issues"
 							>
 								our support article
 							</a>
@@ -218,7 +218,7 @@ async function inspectDebugInfo(text) {
 							remote server rejected the connection. This may indicate that these services are
 							blocked by the hosts file. Please visit
 							<a
-								href="https://support.modrinth.com/en/articles/9038231-minecraft-sign-in-issues#h_d694a29256"
+								href="https://github.com/MoizxDev/MoonRiseClient/issues"
 							>
 								our support article
 							</a>

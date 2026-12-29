@@ -23,7 +23,7 @@
 			<div class="flex justify-end gap-2">
 				<ButtonLink
 					class="min-w-0 flex-1"
-					href="https://support.modrinth.com"
+					href="https://github.com/MoizxDev/MoonRiseClient/issues"
 					@click="modal?.hide()"
 				>
 					<MessagesSquareIcon />

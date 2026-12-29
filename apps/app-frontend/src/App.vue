@@ -1641,7 +1641,7 @@ provideAppUpdateDownloadProgress(appUpdateDownload)
 				"
 			>
 				<CompassIcon />
-				<span class="toolbar-label">{{ formatMessage(commonMessages.discoverContentLabel) }}</span>
+				<span class="toolbar-label">Discover</span>
 			</NavButton>
 			<NavButton
 				v-if="appSettings.showSkinSelectorInSidebar"
@@ -1649,7 +1649,7 @@ provideAppUpdateDownloadProgress(appUpdateDownload)
 				to="/skins"
 			>
 				<ShirtIcon />
-				<span class="toolbar-label">{{ formatMessage(appMessages.skinSelectorLabel) }}</span>
+				<span class="toolbar-label">Skins</span>
 			</NavButton>
 			<NavButton
 				v-if="globalSyncedOptionsQuery.data.value?.screenshots"
@@ -1657,7 +1657,7 @@ provideAppUpdateDownloadProgress(appUpdateDownload)
 				to="/screenshots"
 			>
 				<ImageIcon />
-				<span class="toolbar-label">{{ formatMessage(messages.screenshots) }}</span>
+				<span class="toolbar-label">Photos</span>
 			</NavButton>
 			<suspense>
 				<QuickInstanceSwitcher>
@@ -1667,7 +1667,7 @@ provideAppUpdateDownloadProgress(appUpdateDownload)
 						:disabled="offline"
 					>
 						<PlusIcon />
-						<span class="toolbar-label">{{ formatMessage(messages.createNewInstance) }}</span>
+						<span class="toolbar-label">New</span>
 					</NavButton>
 				</QuickInstanceSwitcher>
 			</suspense>

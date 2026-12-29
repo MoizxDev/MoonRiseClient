@@ -154,11 +154,8 @@ export function useBrowseSearch(options: UseBrowseSearchOptions): BrowseSearchSt
 	})
 
 	const effectiveDisplayMode = computed(() => options.displayMode?.value ?? 'list')
-	const effectiveLayout = computed<'list' | 'grid'>(() =>
-		effectiveDisplayMode.value === 'grid' || effectiveDisplayMode.value === 'gallery'
-			? 'grid'
-			: 'list',
-	)
+	// MoonRise Client: Discover shows cards in a grid
+	const effectiveLayout = computed<'list' | 'grid'>(() => 'grid')
 
 	const selectedFilterTags = computed(() =>
 		currentFilters.value

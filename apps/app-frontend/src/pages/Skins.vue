@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import MoonRiseStyles from '@/components/ui/MoonRiseStyles.vue'
 import {
 	CheckIcon,
 	EditIcon,
@@ -1310,6 +1311,11 @@ if (isMicrosoftAccount.value) {
 			</Button>
 		</div>
 	</div>
+	<MoonRiseStyles
+		v-if="currentUser"
+		:can-use="!isSkinManagementReadOnly"
+		@use="processSkinFileBuffer"
+	/>
 </template>
 
 <style lang="scss" scoped>
