@@ -39,8 +39,11 @@
 				ref="sharedInstanceReportModal"
 				@reported="handleSharedInstanceReported"
 			/>
-			<div class="moon-banner">
-				<strong>{{ instance.name }}</strong>
+			<div class="moon-hero-instance">
+				<div>
+					<h1>{{ instance.name }}</h1>
+					<span>{{ instance.loader }} {{ instance.game_version }}</span>
+				</div>
 				<button
 					type="button"
 					class="moon-play"
@@ -59,6 +62,20 @@
 					}}
 				</button>
 			</div>
+			<div class="moon-actions">
+				<button type="button" :disabled="instance.content_locked" @click="browseContent()">
+					+ Add mods
+				</button>
+				<button type="button" @click="openSettings()">Settings</button>
+				<button type="button" @click="showInstanceInFolder(instance.id)">Open folder</button>
+				<button type="button" :disabled="moonBoosting || instance.content_locked" @click="moonBoost">
+					{{ moonBoosting ? 'Boosting…' : 'FPS Boost' }}
+				</button>
+				<button type="button" @click="requestInstanceDeletion">Delete</button>
+			</div>
+			<p v-if="moonBoostMessage" role="status">{{ moonBoostMessage }}</p>
+			<details class="moon-more">
+				<summary>More options</summary>
 			<InstancePageHeader
 				:instance="instance"
 				:icon-src="icon"
@@ -87,6 +104,7 @@
 				@toggle-hidden="() => toggleHiddenFromLibrary()"
 				@report="reportSharedInstance"
 			/>
+			</details>
 		</div>
 		<div :class="['px-6', { 'shrink-0': isFixedRender }]">
 			<NavTabs :links="tabs" />
@@ -152,6 +170,8 @@ import dayjs from 'dayjs'
 import relativeTime from 'dayjs/plugin/relativeTime'
 import { computed, type ComputedRef, onUnmounted, ref, shallowRef, watch } from 'vue'
 import { onBeforeRouteUpdate, useRoute, useRouter } from 'vue-router'
+
+import { boostInstance } from '@/helpers/fps-boost'
 
 import ExportModal from '@/components/ui/ExportModal.vue'
 import ConfirmDeleteInstanceModal from '@/components/ui/modal/ConfirmDeleteInstanceModal.vue'
@@ -826,6 +846,29 @@ const handlePlayServer = async () => {
 	} finally {
 		await refreshPlayState()
 		loading.value = false
+	}
+}
+
+const moonBoosting = ref(false)
+const moonBoostMessage = ref('')
+
+async function moonBoost() {
+	const current = instance.value
+	if (!current || moonBoosting.value) return
+	if (current.loader !== 'fabric' && current.loader !== 'quilt') {
+		moonBoostMessage.value = 'FPS Boost needs a Fabric or Quilt instance.'
+		return
+	}
+	moonBoosting.value = true
+	moonBoostMessage.value = 'Adding performance mods…'
+	try {
+		const { added, present, skipped } = await boostInstance(current)
+		moonBoostMessage.value = `Added ${added}, already there ${present}, skipped ${skipped.length}.`
+	} catch (error) {
+		moonBoostMessage.value = ''
+		handleError(toError(error))
+	} finally {
+		moonBoosting.value = false
 	}
 }
 
