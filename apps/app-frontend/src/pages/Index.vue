@@ -21,6 +21,7 @@ import { useAppSettings } from '@/composables/use-app-settings.ts'
 import AccountsCard from '@/features/minecraft-accounts/accounts-card.vue'
 import { useHiddenInstances } from '@/features/library/hidden-instances/use-hidden-instances'
 import { prefetchSharedInstanceLibrary } from '@/features/library/shared-instances/queries'
+import HomeSkin from '@/components/ui/HomeSkin.vue'
 import { boostInstance } from '@/helpers/fps-boost'
 import { run } from '@/helpers/instance'
 import { traceStartupStep } from '@/helpers/startup-debug'
@@ -185,7 +186,10 @@ function openPageContextMenu(event: MouseEvent) {
 				<i v-for="star in 5" :key="star" :style="{ '--turn': `${star * 72}deg` }">✦</i>
 			</div>
 			<div class="moon-twinkle" aria-hidden="true" />
-			<h1>MOONRISE</h1>
+			<div class="moon-center">
+				<HomeSkin />
+				<h1>MOONRISE</h1>
+			</div>
 			<div class="moon-column moon-left">
 				<button
 					v-for="instance in homeInstances"
@@ -433,5 +437,24 @@ function openPageContextMenu(event: MouseEvent) {
 .moon-library :deep([data-library-instance-card]:hover) {
 	translate: 0 -4px;
 	border-color: var(--color-brand);
+}
+
+.moon-center {
+	z-index: 1;
+	grid-column: 2;
+	grid-row: 1;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: flex-end;
+}
+
+.moon-center h1 {
+	margin: 0;
+}
+
+/* let the taller server cards show in full */
+.moon-jump :deep(.jump-back-in-item) {
+	height: auto;
 }
 </style>
