@@ -24,6 +24,7 @@ onActivated(breadcrumb.reset)
 
 <template>
 	<div class="box-border h-full p-6">
+		<div class="moon-banner"><strong>Your moments under the moon</strong></div>
 		<ScreenshotsPage show-heading />
 	</div>
 </template>

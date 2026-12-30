@@ -1692,6 +1692,7 @@ provideAppUpdateDownloadProgress(appUpdateDownload)
 		class="app-contents"
 		:class="{
 			'sidebar-enabled': sidebarVisible,
+			'moon-filters-left': sidebarVisible && route.path.startsWith('/browse'),
 			'disable-advanced-rendering': !appTheme.advancedRendering,
 		}"
 	>
@@ -2004,6 +2005,21 @@ provideAppUpdateDownloadProgress(appUpdateDownload)
 
 	.profile-card {
 		right: 8rem;
+	}
+}
+
+.app-contents.sidebar-enabled.moon-filters-left {
+	grid-template-columns: 300px 1fr;
+
+	:deep(.app-sidebar) {
+		order: -1;
+		border-left-width: 0;
+		border-right-width: 1px;
+	}
+
+	#background-teleport-target,
+	.loading-indicator-container {
+		margin-left: 300px;
 	}
 }
 </style>

@@ -181,6 +181,10 @@ function openPageContextMenu(event: MouseEvent) {
 			<svg class="moon-shape" viewBox="0 0 100 100" aria-hidden="true">
 				<path d="M62 10 A40 40 0 1 0 89 68 A33 33 0 0 1 62 10 Z" />
 			</svg>
+			<div class="moon-orbit" aria-hidden="true">
+				<i v-for="star in 5" :key="star" :style="{ '--turn': `${star * 72}deg` }">✦</i>
+			</div>
+			<div class="moon-twinkle" aria-hidden="true" />
 			<h1>MOONRISE</h1>
 			<div class="moon-column moon-left">
 				<button
@@ -213,11 +217,13 @@ function openPageContextMenu(event: MouseEvent) {
 				<span>{{ lastInstance.loader }} {{ lastInstance.game_version }}</span>
 			</button>
 		</section>
-		<RecentWorldsList
+		<div class="moon-jump">
+			<RecentWorldsList
 			v-if="recentInstances?.length > 0 && appSettings.showJumpIn"
 			:recent-instances="recentInstances"
 		/>
-		<div data-moon-library>
+		</div>
+		<div data-moon-library class="moon-library">
 			<LibrarySection :instances="instances" />
 		</div>
 		<ContextMenu ref="pageOptions" :label="formatMessage(messages.libraryActionsLabel)" />
@@ -337,5 +343,95 @@ function openPageContextMenu(event: MouseEvent) {
 .moon-launch:disabled {
 	opacity: 0.6;
 	cursor: wait;
+}
+
+.moon-orbit {
+	position: absolute;
+	top: calc(6% + 6.5rem);
+	left: 50%;
+	width: 0;
+	height: 0;
+	animation: moon-spin 40s linear infinite;
+}
+
+.moon-orbit i {
+	position: absolute;
+	color: var(--color-brand);
+	font-style: normal;
+	transform: rotate(var(--turn)) translateY(-8.5rem);
+	animation: moon-blink 3s ease-in-out infinite;
+}
+
+.moon-orbit i:nth-child(even) {
+	font-size: 0.7rem;
+	animation-delay: 1.5s;
+}
+
+.moon-twinkle {
+	position: absolute;
+	inset: 0;
+	pointer-events: none;
+	background:
+		radial-gradient(1.5px 1.5px at 22% 30%, var(--color-text-primary) 99%, transparent),
+		radial-gradient(1.5px 1.5px at 78% 24%, var(--color-text-primary) 99%, transparent),
+		radial-gradient(2px 2px at 70% 62%, var(--color-brand) 99%, transparent),
+		radial-gradient(1.5px 1.5px at 29% 72%, var(--color-brand) 99%, transparent);
+	animation: moon-blink 4s ease-in-out infinite;
+}
+
+@keyframes moon-spin {
+	to {
+		rotate: 360deg;
+	}
+}
+
+@keyframes moon-blink {
+	50% {
+		opacity: 0.25;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.moon-orbit,
+	.moon-orbit i,
+	.moon-twinkle {
+		animation: none;
+	}
+}
+
+/* server and world cards side by side */
+.moon-jump :deep(.grid-when-huge) {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr));
+}
+
+.moon-jump :deep(.clickable-card) {
+	display: flex;
+	flex-direction: column;
+	height: 100%;
+	text-align: center;
+	border-color: var(--surface-4);
+	border-radius: var(--radius-xl);
+	background: var(--surface-2);
+}
+
+.moon-library {
+	padding: 1.25rem;
+	border: 1px solid var(--surface-4);
+	border-radius: var(--radius-xl);
+	background: var(--surface-2);
+}
+
+.moon-jump :deep(.clickable-card),
+.moon-library :deep([data-library-instance-card]) {
+	transition:
+		translate 0.2s,
+		border-color 0.2s;
+}
+
+.moon-jump :deep(.clickable-card:hover),
+.moon-library :deep([data-library-instance-card]:hover) {
+	translate: 0 -4px;
+	border-color: var(--color-brand);
 }
 </style>

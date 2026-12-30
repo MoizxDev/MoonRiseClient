@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { openUrl } from '@tauri-apps/plugin-opener'
+import { ref, watch } from 'vue'
 
 import auroraCape from '@/assets/moonrise/moonrise_cape_aurora.png?url'
 import marsCape from '@/assets/moonrise/moonrise_cape_mars.png?url'
@@ -10,7 +11,7 @@ import auroraSkin from '@/assets/moonrise/moonrise_skin_aurora.png?url'
 import midnightSkin from '@/assets/moonrise/moonrise_skin_midnight.png?url'
 import nebulaSkin from '@/assets/moonrise/moonrise_skin_nebula.png?url'
 
-defineProps<{ canUse?: boolean }>()
+const props = defineProps<{ canUse?: boolean; elyName?: string }>()
 const emit = defineEmits<{ use: [buffer: ArrayBuffer] }>()
 
 const skins = [
@@ -26,6 +27,47 @@ const capes = [
 	{ name: 'Sunset', url: sunsetCape },
 ]
 
+const preview = ref<HTMLCanvasElement>()
+const previewState = ref('')
+const reload = ref(0)
+
+// front view of a skin texture: [source x, source y, width, height, target x, target y]
+const PARTS = [
+	[8, 8, 8, 8, 4, 0],
+	[20, 20, 8, 12, 4, 8],
+	[44, 20, 4, 12, 0, 8],
+	[36, 52, 4, 12, 12, 8],
+	[4, 20, 4, 12, 4, 20],
+	[20, 52, 4, 12, 8, 20],
+]
+
+watch(
+	[() => props.elyName, preview, reload],
+	([name, canvas]) => {
+		if (!name || !canvas) return
+		previewState.value = 'Loading your Ely.by skin…'
+		const image = new Image()
+		image.onload = () => {
+			const context = canvas.getContext('2d')
+			if (!context) return
+			context.clearRect(0, 0, 16, 32)
+			const oldFormat = image.height < 64
+			for (const [sx, sy, w, h, dx, dy] of PARTS) {
+				// old 64x32 skins reuse the right arm and leg for the left side
+				const x = oldFormat && sy === 52 ? (sx === 36 ? 44 : 4) : sx
+				const y = oldFormat && sy === 52 ? 20 : sy
+				context.drawImage(image, x, y, w, h, dx, dy, w, h)
+			}
+			previewState.value = ''
+		}
+		image.onerror = () => {
+			previewState.value = 'No Ely.by skin found for this name.'
+		}
+		image.src = `https://skinsystem.ely.by/skins/${encodeURIComponent(name)}.png?t=${Date.now()}`
+	},
+	{ immediate: true },
+)
+
 async function use(url: string) {
 	const response = await fetch(url)
 	emit('use', await response.arrayBuffer())
@@ -34,6 +76,12 @@ async function use(url: string) {
 
 <template>
 	<section class="moon-styles">
+		<div v-if="elyName" class="moon-item">
+			<h2>Your Ely.by skin</h2>
+			<canvas ref="preview" width="16" height="32" class="moon-preview" />
+			<span role="status">{{ previewState }}</span>
+			<button type="button" @click="reload++">Reload skin</button>
+		</div>
 		<h2>MoonRise skins</h2>
 		<div class="moon-row">
 			<div v-for="skin in skins" :key="skin.name" class="moon-item">
@@ -81,6 +129,12 @@ async function use(url: string) {
 	flex-direction: column;
 	align-items: center;
 	gap: 0.5rem;
+}
+
+.moon-preview {
+	width: 8rem;
+	height: 16rem;
+	image-rendering: pixelated;
 }
 
 .moon-skin {

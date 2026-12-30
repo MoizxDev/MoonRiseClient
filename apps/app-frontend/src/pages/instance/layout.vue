@@ -39,6 +39,26 @@
 				ref="sharedInstanceReportModal"
 				@reported="handleSharedInstanceReported"
 			/>
+			<div class="moon-banner">
+				<strong>{{ instance.name }}</strong>
+				<button
+					type="button"
+					class="moon-play"
+					:disabled="
+						!playing &&
+						(loading || checkingSharedInstanceLaunch || instanceLaunch.isStarting(instance.id))
+					"
+					@click="playing ? stopInstance('InstancePage') : startInstance('InstancePage')"
+				>
+					{{
+						playing
+							? 'STOP'
+							: loading || instanceLaunch.isStarting(instance.id)
+								? 'STARTING…'
+								: 'PLAY'
+					}}
+				</button>
+			</div>
 			<InstancePageHeader
 				:instance="instance"
 				:icon-src="icon"

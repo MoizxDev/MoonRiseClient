@@ -1314,6 +1314,9 @@ if (isMicrosoftAccount.value) {
 	<MoonRiseStyles
 		v-if="currentUser"
 		:can-use="!isSkinManagementReadOnly"
+		:ely-name="
+			String(currentUser.account_type).toLowerCase().includes('ely') ? username : undefined
+		"
 		@use="processSkinFileBuffer"
 	/>
 </template>
