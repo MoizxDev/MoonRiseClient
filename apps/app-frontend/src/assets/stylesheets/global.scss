@@ -460,3 +460,37 @@ body {
 	margin-bottom: 0.75rem;
 	cursor: pointer;
 }
+
+/* Discover: filters on the left, results fill the rest of the window */
+.app-contents.sidebar-enabled.moon-filters-left {
+	grid-template-columns: 300px minmax(0, 1fr) !important;
+}
+
+.app-contents.moon-filters-left > .app-viewport {
+	grid-column: 2;
+	grid-row: 1;
+}
+
+.app-contents.moon-filters-left > :not(.app-viewport) {
+	grid-column: 1;
+	grid-row: 1;
+}
+
+.app-contents.moon-filters-left .app-sidebar {
+	border-left-width: 0;
+	border-right-width: 1px;
+}
+
+/* Settings fills the whole window, with a moon sky */
+.modal-body.moon-settings {
+	height: calc(100vh - 2rem);
+	max-height: calc(100vh - 2rem) !important;
+	background-image:
+		radial-gradient(1.5px 1.5px at 62% 4%, var(--color-text-primary) 99%, transparent),
+		radial-gradient(1.5px 1.5px at 84% 7%, var(--color-brand) 99%, transparent),
+		linear-gradient(180deg, color-mix(in srgb, var(--color-brand) 18%, transparent), transparent 14rem);
+}
+
+.modal-body.moon-settings [class*='h-[min(65vh'] {
+	height: calc(100vh - 7rem);
+}
