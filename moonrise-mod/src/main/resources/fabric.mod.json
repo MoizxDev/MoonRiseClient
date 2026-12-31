@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "moonrise",
+  "version": "0.1.0",
+  "name": "MoonRise",
+  "description": "MoonRise menu, FPS, keystrokes and moon capes.",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.moizx.moonrise.MoonRise"] },
+  "mixins": ["moonrise.mixins.json"],
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
+}

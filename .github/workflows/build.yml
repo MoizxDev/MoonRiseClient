@@ -16,6 +16,18 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: choco install unzip -y
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '9.9.4'
+      - name: Build the MoonRise mod
+        shell: bash
+        run: |
+          gradle -p moonrise-mod build
+          cp moonrise-mod/build/libs/moonrise-mod-0.1.0.jar apps/app/moonrise-mod.jar
       - uses: jdx/mise-action@v3
       - uses: Swatinem/rust-cache@v2
       - run: cp packages/app-lib/.env.prod packages/app-lib/.env
@@ -23,7 +35,7 @@ jobs:
       - run: mise exec -- pnpm install --frozen-lockfile
       - name: Set the version number
         shell: bash
-        run: echo "{\"version\":\"$VERSION\",\"bundle\":{\"createUpdaterArtifacts\":true}}" > apps/app/release.json
+        run: echo "{\"version\":\"$VERSION\",\"bundle\":{\"createUpdaterArtifacts\":true,\"resources\":{\"moonrise-mod.jar\":\"moonrise-mod.jar\"}}}" > apps/app/release.json
       - name: Build and sign
         run: mise exec -- pnpm --filter @modrinth/app tauri build --bundles nsis --config release.json
         env:

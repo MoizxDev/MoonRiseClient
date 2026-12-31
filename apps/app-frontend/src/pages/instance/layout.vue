@@ -71,6 +71,9 @@
 				<button type="button" :disabled="moonBoosting || instance.content_locked" @click="moonBoost">
 					{{ moonBoosting ? 'Boosting…' : 'FPS Boost' }}
 				</button>
+				<button type="button" :disabled="moonAdding || instance.content_locked" @click="moonAddMod">
+					{{ moonAdding ? 'Adding…' : 'Add MoonRise Client' }}
+				</button>
 				<button type="button" @click="requestInstanceDeletion">Delete</button>
 			</div>
 			<p v-if="moonBoostMessage" role="status">{{ moonBoostMessage }}</p>
@@ -172,6 +175,7 @@ import { computed, type ComputedRef, onUnmounted, ref, shallowRef, watch } from 
 import { onBeforeRouteUpdate, useRoute, useRouter } from 'vue-router'
 
 import { boostInstance } from '@/helpers/fps-boost'
+import { addMoonRiseMod, MOD_GAME_VERSION } from '@/helpers/moonrise-mod'
 
 import ExportModal from '@/components/ui/ExportModal.vue'
 import ConfirmDeleteInstanceModal from '@/components/ui/modal/ConfirmDeleteInstanceModal.vue'
@@ -869,6 +873,28 @@ async function moonBoost() {
 		handleError(toError(error))
 	} finally {
 		moonBoosting.value = false
+	}
+}
+
+const moonAdding = ref(false)
+
+async function moonAddMod() {
+	const current = instance.value
+	if (!current || moonAdding.value) return
+	if (current.loader !== 'fabric' || current.game_version !== MOD_GAME_VERSION) {
+		moonBoostMessage.value = `MoonRise Client needs a Fabric ${MOD_GAME_VERSION} instance.`
+		return
+	}
+	moonAdding.value = true
+	moonBoostMessage.value = 'Adding MoonRise Client…'
+	try {
+		await addMoonRiseMod(current.id)
+		moonBoostMessage.value = 'Added. In the game, press Right Shift.'
+	} catch (error) {
+		moonBoostMessage.value = ''
+		handleError(toError(error))
+	} finally {
+		moonAdding.value = false
 	}
 }
 
